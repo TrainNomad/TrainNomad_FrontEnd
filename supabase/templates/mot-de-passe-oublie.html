@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr">
+  <body style="margin:0;padding:24px;background:#f8fafc;font-family:Arial,Helvetica,sans-serif;color:#1a2b3c">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;margin:0 auto;background:#ffffff;border-radius:16px;border:1px solid #e2e8f0">
+      <tr>
+        <td style="padding:32px">
+          <p style="margin:0 0 4px;font-size:20px;font-weight:800">TrainNomad<span style="color:#1d7a5a">.eu</span></p>
+          <p style="margin:0 0 24px;font-size:14px;color:#64748b">Mes voyages</p>
+          <p style="margin:0 0 20px;font-size:15px">Vous avez demandé à choisir un nouveau mot de passe :</p>
+          <p style="margin:0 0 24px"><a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#1d7a5a;color:#ffffff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px">Choisir un nouveau mot de passe</a></p>
+          <p style="margin:0 0 4px;font-size:13px;color:#64748b">Le bouton ne fonctionne pas ? Copiez ce lien dans votre navigateur :</p>
+          <p style="margin:0 0 24px;font-size:12px;word-break:break-all"><a href="{{ .ConfirmationURL }}" style="color:#1d7a5a">{{ .ConfirmationURL }}</a></p>
+          <p style="margin:0;font-size:13px;color:#64748b">Ce lien ne sert qu'une fois. Vous n'avez rien demandé ? Ignorez ce message : votre mot de passe actuel reste valable.</p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

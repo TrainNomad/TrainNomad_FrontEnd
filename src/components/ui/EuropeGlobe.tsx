@@ -14,9 +14,13 @@ interface City {
   labelSide?: string;
 }
 
+/** Couleur des liaisons à venir (pointillés) et des villes qui n'ont que celles-là */
+const SOON_COLOR = "#f59e0b";
+
 interface GlobeProps {
   /** path : parcours réel sur les voies, en [lat, lng] du départ à l'arrivée ; sans lui, une courbe relie les deux villes */
-  dots?: Array<{ start: City; end: City; path?: Array<[number, number]> }>;
+  /** soon : liaison à venir, tracée en pointillés orange (ses villes aussi, si elles n'ont pas d'autre liaison) */
+  dots?: Array<{ start: City; end: City; path?: Array<[number, number]>; soon?: boolean }>;
   lineColor?: string;
   /** Rayon du globe par rapport au cadre : plus grand = plus zoomé, horizon moins visible */
   zoom?: number;
@@ -126,16 +130,19 @@ export function EuropeGlobe({
   const hoverRef = useRef<HTMLSpanElement>(null);
 
   const { cities, routes, center, extent } = useMemo(() => {
-    const byKey = new Map<string, City & { index: number; links: number }>();
-    const indexOf = (c: City) => {
+    const byKey = new Map<string, City & { index: number; links: number; soon: boolean }>();
+    const indexOf = (c: City, soon: boolean) => {
       const key = `${c.lat}-${c.lng}`;
-      if (!byKey.has(key)) byKey.set(key, { ...c, index: byKey.size, links: 0 });
+      if (!byKey.has(key)) byKey.set(key, { ...c, index: byKey.size, links: 0, soon: true });
       const city = byKey.get(key)!;
       city.links++;
+      // Une ville reste « à venir » tant qu'aucune liaison ouverte ne la dessert
+      if (!soon) city.soon = false;
       return city.index;
     };
     const routes = dots.map((d) => {
-      const route = { from: indexOf(d.start), to: indexOf(d.end), geo: null as Float64Array | null, cum: null as Float64Array | null };
+      const soon = !!d.soon;
+      const route = { from: indexOf(d.start, soon), to: indexOf(d.end, soon), soon, geo: null as Float64Array | null, cum: null as Float64Array | null };
       if (d.path && d.path.length > 1) {
         // Points du parcours en triplets [sin(lat), cos(lat), lng], et part du chemin faite à chaque point
         const geo = new Float64Array(d.path.length * 3);
@@ -335,9 +342,14 @@ export function EuropeGlobe({
       ctx.lineCap = "round";
       ctx.shadowColor = lineColor;
       ctx.shadowBlur = 5;
-      routes.forEach(({ from, to, geo, cum }, i) => {
+      routes.forEach(({ from, to, geo, cum, soon }, i) => {
         const progress = Math.max(0, Math.min(1, (elapsed - i * LINE_STAGGER) / LINE_DURATION));
         if (!progress) return;
+        // Liaison à venir : pointillés orange
+        const color = soon ? SOON_COLOR : lineColor;
+        ctx.strokeStyle = color;
+        ctx.shadowColor = color;
+        ctx.setLineDash(soon ? [4, 5] : []);
         if (geo && cum) {
           // Parcours réel sur les voies, tracé jusqu'à la part du chemin atteinte
           ctx.beginPath();
@@ -378,22 +390,28 @@ export function EuropeGlobe({
         }
         ctx.stroke();
       });
+      ctx.setLineDash([]);
 
-      // Les villes et leurs étiquettes
+      // Les villes (orange pour celles qui n'ont que des liaisons à venir) et leurs étiquettes
       ctx.globalAlpha = 1;
-      ctx.fillStyle = lineColor;
-      ctx.beginPath();
-      screen.forEach((p) => {
-        ctx.moveTo(p.x + 3.5, p.y);
-        ctx.arc(p.x, p.y, 3.5, 0, Math.PI * 2);
-      });
-      ctx.fill();
+      for (const soon of [false, true]) {
+        const color = soon ? SOON_COLOR : lineColor;
+        ctx.fillStyle = color;
+        ctx.shadowColor = color;
+        ctx.beginPath();
+        screen.forEach((p, i) => {
+          if (cities[i].soon !== soon) return;
+          ctx.moveTo(p.x + 3.5, p.y);
+          ctx.arc(p.x, p.y, 3.5, 0, Math.PI * 2);
+        });
+        ctx.fill();
+      }
       ctx.shadowBlur = 0;
       const hover = hoverRef.current;
       if (hovered >= 0) {
         // Anneau autour du point survolé, et son nom au-dessus quand il n'a pas déjà son étiquette
         const p = screen[hovered];
-        ctx.strokeStyle = lineColor;
+        ctx.strokeStyle = cities[hovered]?.soon ? SOON_COLOR : lineColor;
         ctx.lineWidth = 1.5;
         ctx.beginPath();
         ctx.arc(p.x, p.y, 7, 0, Math.PI * 2);
@@ -446,7 +464,8 @@ export function EuropeGlobe({
       const city = cities[index];
       const hover = hoverRef.current;
       // Une ville dont l'étiquette est déjà affichée garde la sienne : seul l'anneau apparaît
-      const name = city && labelSide[index] < 0 ? city.label ?? city.name : undefined;
+      const base = city && labelSide[index] < 0 ? city.label ?? city.name : undefined;
+      const name = base && city.soon ? `${base} · bientôt` : base;
       if (hover) {
         hover.textContent = name ?? "";
         hover.style.opacity = name ? "1" : "0";
@@ -533,7 +552,9 @@ export function EuropeGlobe({
           <span
             key={city.index}
             ref={(el) => (labelRefs.current[city.index] = el)}
-            className="absolute top-0 left-0 opacity-0 transition-opacity duration-500 pointer-events-none whitespace-nowrap text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-900/95 text-emerald-300 border border-emerald-500/40 shadow-sm"
+            className={`absolute top-0 left-0 opacity-0 transition-opacity duration-500 pointer-events-none whitespace-nowrap text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-900/95 shadow-sm border ${
+              city.soon ? "text-amber-300 border-amber-500/50" : "text-emerald-300 border-emerald-500/40"
+            }`}
           >
             {city.label}
           </span>

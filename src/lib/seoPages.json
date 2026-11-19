@@ -1,5 +1,5 @@
 {
-  "_lisez-moi": "Réglages des pages générées par scripts/seo-pages.mjs à chaque build. Les liaisons du globe (globeNetwork.json) ont toutes leur page. « liaisonsDepuis » : une page de chaque ville listée vers chaque ville qui a un guide. « liaisonsEntre » : pour chaque groupe, une page par paire de villes, dans l'ordre de la liste (Lyon → Bordeaux). « liaisons » : des pages une à une, [départ, arrivée]. « guideDepuis » : villes de départ de l'encart « Venir en train » des guides. « tgvmaxDepuis » : une page TGVmax par ville. Noms en français, tels que la recherche du site les trouve.",
+  "_lisez-moi": "Réglages des pages générées par scripts/seo-pages.mjs à chaque build. Les liaisons du globe (globeNetwork.json) ont toutes leur page. « liaisonsDepuis » : une page de chaque ville listée vers chaque ville qui a un guide. « liaisonsEntre » : pour chaque groupe, une page par paire de villes, dans l'ordre de la liste (Lyon → Bordeaux). « liaisons » : des pages une à une, [départ, arrivée]. « guideDepuis » : villes de départ de l'encart « Venir en train » des guides. « tgvmaxDepuis » : une page TGVmax par ville. « carteVilles » : villes ajoutées à la carte des trains de /train/ (traces/cartes_villes.py), sans page de liaison. Noms en français, tels que la recherche du site les trouve.",
   "liaisonsDepuis": ["Paris"],
   "liaisonsEntre": {
     "France": ["Paris", "Lyon", "Marseille", "Lille", "Bordeaux", "Toulouse", "Nantes", "Strasbourg", "Montpellier", "Nice", "Rennes"]
@@ -31,5 +31,16 @@
     ["Bilbao", "Plymouth"]
   ],
   "guideDepuis": ["Paris", "Lyon", "Marseille"],
-  "tgvmaxDepuis": ["Paris", "Lyon", "Marseille", "Lille", "Bordeaux", "Nantes", "Rennes", "Toulouse", "Strasbourg", "Montpellier", "Nice"]
+  "tgvmaxDepuis": ["Paris", "Lyon", "Marseille", "Lille", "Bordeaux", "Nantes", "Rennes", "Toulouse", "Strasbourg", "Montpellier", "Nice"],
+  "carteVilles": [
+    "Ljubljana", "Maribor", "Zagreb", "Villach", "Graz", "Salzbourg", "Innsbruck", "Linz",
+    "Bratislava", "Košice", "Brno", "Ostrava", "Gdańsk", "Wrocław", "Poznań", "Debrecen",
+    "Francfort-sur-le-Main", "Cologne", "Stuttgart", "Düsseldorf", "Leipzig", "Dresde", "Nuremberg", "Hanovre", "Brême",
+    "Genève", "Bâle", "Berne", "Lausanne", "Lucerne", "Lugano",
+    "Florence", "Turin", "Bologne", "Vérone", "Gênes", "Pise", "Trieste", "Trente",
+    "Saragosse", "Cordoue", "Grenade", "Alicante", "Coimbra", "Faro",
+    "Anvers", "Gand", "Bruges", "Liège", "Rotterdam", "La Haye", "Utrecht", "Luxembourg",
+    "Belfast", "Galway", "Limerick", "Cardiff", "Aberdeen",
+    "Grenoble", "Dijon", "Tours", "Avignon", "Annecy", "Biarritz", "Brest"
+  ]
 }

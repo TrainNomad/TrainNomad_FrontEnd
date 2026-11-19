@@ -223,7 +223,7 @@ function SuggestionRow({ station, isChild, query, isActive, onMouseDown }: Sugge
   return (
     <div ref={rowRef} className={rowClass} role="option" aria-selected={isActive} onMouseDown={onMouseDown}>
       <span className="material-symbols-outlined ac-icon">
-        {isAnywhere ? 'explore' : isCity ? 'location_city' : 'train'}
+        {isAnywhere ? 'explore' : isCity ? 'location_city' : station.kind === 'port' ? 'directions_boat' : 'train'}
       </span>
       <div className="ac-details">
         <span className="ac-title-main">

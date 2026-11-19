@@ -76,6 +76,10 @@ const BY_TYPE: Record<string, string> = {
 
   // --- European Sleeper ---
   'European Sleeper': 'european_sleeper.png',
+  'Öresundståg': 'oresundstag.png', // fichiers à ajouter : le nom du train s'affiche en attendant
+  'Snälltåget': 'snalltaget.png',
+  'ZOU! Intermétropole': 'zou.png', // fichier à ajouter : le nom du train s'affiche en attendant
+  'Travelski Night Express': 'travelski.png', // fichier à ajouter : le nom du train s'affiche en attendant
 
   // --- Trenitalia (avec préfixe compagnie) ---
   'Trenitalia Frecciarossa': 'frecciarossa.png',
@@ -218,6 +222,10 @@ const BY_OPERATOR: Record<string, string> = {
   EUROSTAR: 'eurostar.png',
   RENFE: 'renfe.png',
   EUROPEAN_SLEEPER: 'european_sleeper.png',
+  TRAVELSKI: 'travelski.png',
+  ZOU: 'zou.png',
+  SKANETRAFIKEN: 'oresundstag.png',
+  SNALLTAGET: 'snalltaget.png',
   NATIONAL_RAIL: '',
   TRENITALIA: 'trenitalia.png',
   ITALO: 'italo.png',
@@ -233,6 +241,7 @@ const BY_OPERATOR: Record<string, string> = {
   TRANSMANCHE: 'transmanche.png',
   GW_TRAIN: 'gw_train.png',
   IRISH_RAIL: 'irish_rail.png',
+  NI_RAILWAYS: 'ni_railways.png',
   // compagnies étrangères des flux allemands (opérateurs créés par build_network.py)
   OBB: 'obb.png',
   PKP: 'pkp.svg',
@@ -242,7 +251,7 @@ const BY_OPERATOR: Record<string, string> = {
   CFL: 'cfl.png',
   ZSSK: 'zssk.png',
   HZPP: 'hzpp.svg',
-  SZ: 'sz.png',
+  SZ: 'sz.svg',
   // compagnies du flux tchèque (opérateurs créés par build_network.py, CZ_AGENCY_OPERATOR)
   REGIOJET: 'regiojet.png',
   LEO_EXPRESS: 'leo_express.png',
@@ -286,7 +295,7 @@ const BY_CATEGORY: [RegExp, string][] = [
   [/^CFL /, 'cfl.png'],
   [/^ZSSK /, 'zssk.png'],
   [/^HŽPP /, 'hzpp.svg'],
-  [/^SŽ /, 'sz.png'],
+  [/^SŽ /, 'sz.svg'],
   [/^WESTbahn/, 'westbahn.png'],
   [/^Leo Express/i, 'leo_express.png'],
   // compagnies du flux tchèque ("RegioJet Rychlík", "Arriva Osobní vlak", "GW Train Osobní vlak")

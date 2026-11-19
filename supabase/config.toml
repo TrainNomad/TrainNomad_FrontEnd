@@ -1,0 +1,72 @@
+# Configuration Supabase de l'espace « Mes voyages » (base locale : `supabase start`).
+# Le projet en ligne se règle dans le tableau de bord Supabase avec les mêmes valeurs (voir supabase/README.md).
+project_id = "trainnomad"
+# Projet en ligne : lrzxumpanqczzzvdmghg (supabase link --project-ref lrzxumpanqczzzvdmghg)
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = false
+
+[storage]
+enabled = true
+file_size_limit = "10MiB"  # stockage inutilisé tant que les billets ne sont pas activés
+
+[auth]
+enabled = true
+site_url = "http://localhost:5174"
+additional_redirect_urls = ["http://localhost:5174/**", "https://trainnomad.eu/**"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.rate_limit]
+# e-mails de connexion envoyés par heure (tout le projet)
+email_sent = 30
+# vérifications de code par tranche de 5 minutes et par adresse IP
+token_verifications = 30
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = true
+secure_password_change = true
+max_frequency = "60s"
+# connexion par code à 6 chiffres saisi dans la même page (fonctionne aussi dans une application installée)
+otp_length = 6
+otp_expiry = 900
+
+[auth.email.template.magic_link]
+subject = "Votre code de connexion TrainNomad"
+content_path = "./supabase/templates/code-connexion.html"
+
+[auth.email.template.confirmation]
+subject = "Confirmez votre compte TrainNomad"
+content_path = "./supabase/templates/confirmation-inscription.html"
+
+[auth.email.template.recovery]
+subject = "Nouveau mot de passe TrainNomad"
+content_path = "./supabase/templates/mot-de-passe-oublie.html"
+
+[auth.external.google]
+enabled = false
+client_id = "env(GOOGLE_CLIENT_ID)"
+secret = "env(GOOGLE_CLIENT_SECRET)"
+
+[auth.external.facebook]
+enabled = false
+client_id = "env(FACEBOOK_CLIENT_ID)"
+secret = "env(FACEBOOK_CLIENT_SECRET)"
+
+# Aucune fonction serveur dans cette version (les fonctions des billets sont dans supabase/billets).

@@ -85,13 +85,52 @@ export interface CarteLayer {
 export type CarteLayers = Partial<Record<CarteMode, CarteLayer>> & { proj?: string };
 
 /** proj : signature du cadrage de la carte ; un calque d'un autre cadrage (calculé avant l'ajout de villes) est décalé */
-const raw = data as unknown as { built_at: string; width: number; height: number; proj?: string; cities: CarteCity[] };
+/** margin : fond dessiné autour du cadre (europe.svg couvre -margin … width + margin), pour les destinations hors cadre */
+const raw = data as unknown as { built_at: string; width: number; height: number; margin?: number; proj?: string; cities: CarteCity[] };
 
 /** Sans les villes masquées temporairement (src/lib/masques.json) : ni point, ni carte, ni destination */
 export const CARTES = {
   ...raw,
   cities: raw.cities.filter((c) => !isHiddenPlace(c)).map((c) => (c.dests ? { ...c, dests: c.dests.filter((d) => !isHiddenPlace(d)) } : c)),
 };
+
+/**
+ * Calques calculés avec un autre cadrage (ville pas encore recalculée après l'ajout de villes au site) ramenés sur
+ * le cadrage actuel. La projection est linéaire (x = u·k + tx, y = v·k + ty) et sa signature « k/tx/ty » est dans
+ * chaque fichier : un changement d'échelle et un décalage suffisent. Signature illisible : calques inchangés (la page
+ * les dit alors en cours de mise à jour).
+ */
+export function reproject(layers: CarteLayers): CarteLayers {
+  const parse = (sig?: string) => {
+    const v = (sig ?? '').split('/').map(Number);
+    return v.length === 3 && v.every(Number.isFinite) && v[0] > 0 ? v : null;
+  };
+  const from = parse(layers.proj);
+  const to = parse(CARTES.proj);
+  if (!from || !to || layers.proj === CARTES.proj) return layers;
+  const s = to[0] / from[0];
+  const fx = (x: number) => Math.round(((x - from[1]) * s + to[1]) * 10) / 10;
+  const fy = (y: number) => Math.round(((y - from[2]) * s + to[2]) * 10) / 10;
+  const fl = ([a, x, y]: CarteLabel): CarteLabel => [a, fx(x), fy(y)];
+  const out: CarteLayers = { ...layers, proj: CARTES.proj };
+  for (const { mode } of CARTE_MODES) {
+    const layer = layers[mode];
+    if (!layer) continue;
+    out[mode] = {
+      ...layer,
+      origin: { x: fx(layer.origin.x), y: fy(layer.origin.y), label: fl(layer.origin.label) },
+      lines: layer.lines.map((l) => ({
+        ...l,
+        points: l.points.split(' ').map((p) => {
+          const [x, y] = p.split(',').map(Number);
+          return `${fx(x)},${fy(y)}`;
+        }).join(' '),
+      })),
+      nodes: layer.nodes.map((n) => ({ ...n, x: fx(n.x), y: fy(n.y), label: fl(n.label) })),
+    };
+  }
+  return out;
+}
 
 /** Calques d'une ville sans les lignes ni les points des villes masquées */
 export function withoutHidden(layers: CarteLayers): CarteLayers {
@@ -116,5 +155,8 @@ export const CARTE_MODES: { mode: CarteMode; label: string }[] = [
   { mode: 'nuit', label: 'Trains de nuit' },
 ];
 
-export const carteLayerUrl = (c: CarteCity) => `/cartes/reseau/${c.slug}.json`;
+// ?v= : un recalcul des cartes change l'adresse, le navigateur ne garde pas l'ancien fichier en cache
+export const carteLayerUrl = (c: CarteCity) => `/cartes/reseau/${c.slug}.json?v=${encodeURIComponent(CARTES.built_at)}`;
+/** Fond de carte, propre à chaque cadrage */
+export const carteFondUrl = () => `/cartes/europe.svg?v=${encodeURIComponent(CARTES.proj ?? '')}`;
 export const carteImage = (file: string) => `/cartes/${file}.webp`;

@@ -17,6 +17,8 @@ export interface Place {
   lon: number;
   /** Nombre de gares (villes uniquement) */
   stations?: number;
+  /** "port" pour un port de ferry (gares uniquement) ; absent pour une gare */
+  kind?: 'port';
 }
 
 export interface StopRef {

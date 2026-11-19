@@ -23,6 +23,10 @@ const OPERATORS: Record<string, { label: string; logo?: string; size?: string }>
   CP: { label: 'CP', logo: 'Comboios-de-Portugal.png', size: 'h-9 w-auto max-w-[120px] object-contain' },
   OUIGO_ES: { label: 'Ouigo España', logo: 'ouigo.png' },
   EUROPEAN_SLEEPER: { label: 'European Sleeper', logo: 'european_sleeper.png' },
+  TRAVELSKI: { label: 'Travelski Night Express', logo: 'travelski.png' },
+  ZOU: { label: 'ZOU !', logo: 'zou.png' },
+  SKANETRAFIKEN: { label: 'Öresundståg', logo: 'oresundstag.png' },
+  SNALLTAGET: { label: 'Snälltåget', logo: 'snalltaget.png' },
   FLIXTRAIN: { label: 'FlixTrain', logo: 'FlixTrain.png' },
   NATIONAL_RAIL: { label: 'National Rail', logo: 'national rail.png' },
   // Réseaux en cours d'intégration : affichés dès que l'API les annonce dans /health
@@ -38,7 +42,7 @@ const OPERATORS: Record<string, { label: string; logo?: string; size?: string }>
   CFL: { label: 'CFL', logo: 'cfl.png' },
   ZSSK: { label: 'ZSSK', logo: 'zssk.png' },
   HZPP: { label: 'HŽPP', logo: 'hzpp.svg' },
-  SZ: { label: 'SŽ', logo: 'sz.png' },
+  SZ: { label: 'SŽ', logo: 'sz.svg' },
   // Compagnies du flux tchèque (build_network.py, CZ_AGENCY_OPERATOR)
   REGIOJET: { label: 'RegioJet', logo: 'regiojet.png' },
   LEO_EXPRESS: { label: 'Leo Express', logo: 'leo_express.png' },
@@ -59,6 +63,7 @@ const OPERATORS: Record<string, { label: string; logo?: string; size?: string }>
   DFDS: { label: 'DFDS', logo: 'dfds.png' },
   TRANSMANCHE: { label: 'Transmanche', logo: 'transmanche.png' },
   IRISH_RAIL: { label: 'Irish Rail', logo: 'irish_rail.png' },
+  NI_RAILWAYS: { label: 'NI Railways', logo: 'ni_railways.png' },
 };
 
 /** Flux distincts dans l'API, une seule compagnie pour le visiteur : grandes lignes et régional de la DB. */

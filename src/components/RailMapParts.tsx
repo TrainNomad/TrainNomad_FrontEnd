@@ -1,7 +1,7 @@
 // Morceaux de la carte des trains de /train/, communs à l'ordinateur (CityRailMap) et au téléphone (CityRailMapMobile)
 import { useEffect, useState, type MouseEvent } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { CARTES, CARTE_MODES, carteLayerUrl, withoutHidden, type CarteCity, type CarteLabel, type CarteLayer, type CarteLayers, type CarteLine, type CarteMode } from '../lib/cartes';
+import { CARTES, CARTE_MODES, carteFondUrl, carteLayerUrl, reproject, withoutHidden, type CarteCity, type CarteLabel, type CarteLayer, type CarteLayers, type CarteLine, type CarteMode } from '../lib/cartes';
 import { typicalDay } from '../lib/liaisons';
 import { liaisonPath, tripsPath } from '../lib/seoPages';
 
@@ -47,7 +47,8 @@ export function useRailMap() {
     const ctrl = new AbortController();
     fetch(carteLayerUrl(selected), { signal: ctrl.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
-      .then((data: CarteLayers) => setLayers({ city: selected.name, data: withoutHidden(data) }))
+      // calques d'un ancien cadrage (ville pas encore recalculée) : ramenés sur le cadrage actuel
+      .then((data: CarteLayers) => setLayers({ city: selected.name, data: withoutHidden(reproject(data)) }))
       .catch(() => {});
     return () => ctrl.abort();
   }, [selected]);
@@ -81,6 +82,22 @@ export function useRailMap() {
 export const lineHref = (from: CarteCity, line: Pick<CarteLine, 'slug' | 'id' | 'dest'>) =>
   line.slug ? liaisonPath(line.slug) : tripsPath('/trajets', { id: from.id, name: from.name }, { id: line.id, name: line.dest }, typicalDay(new Date()));
 
+/**
+ * Emprise des destinations de la ville choisie, avec leurs noms (jusqu'à ~160 px du côté où ils sont écrits) :
+ * la carte de l'ordinateur s'y cadre, y compris hors du cadre de l'Europe du site (train de nuit Budapest → Kiev).
+ */
+export function layerFrame(layer: CarteLayer) {
+  let [x0, y0, x1, y1] = [layer.origin.x - 60, layer.origin.y - 40, layer.origin.x + 60, layer.origin.y + 40];
+  for (const n of layer.nodes) {
+    const [anchor, lx] = n.label;
+    x0 = Math.min(x0, anchor === 'start' ? n.x - 20 : anchor === 'middle' ? lx - 80 : lx - 160);
+    x1 = Math.max(x1, anchor === 'end' ? n.x + 20 : anchor === 'middle' ? lx + 80 : lx + 160);
+    y0 = Math.min(y0, n.y - 30);
+    y1 = Math.max(y1, n.y + 30);
+  }
+  return { x0, y0, x1, y1 };
+}
+
 interface RailSvgProps {
   viewBox: string;
   selected: CarteCity | null;
@@ -99,6 +116,7 @@ interface RailSvgProps {
 export function RailSvg({ viewBox, selected, layer, hover, k = 1, onHover, onSelect, onOpen, className, interactive = true }: RailSvgProps) {
   const { cities } = CARTES;
   const { width: W, height: H } = CARTES;
+  const M = CARTES.margin ?? 0;
   const leave = () => onHover?.(null);
 
   const cityDot = (c: CarteCity) => {
@@ -131,7 +149,8 @@ export function RailSvg({ viewBox, selected, layer, hover, k = 1, onHover, onSel
           <stop offset="1" stopColor={MINT} stopOpacity="0" />
         </radialGradient>
       </defs>
-      <image href="/cartes/europe.svg" width={W} height={H} />
+      {/* le fond déborde du cadre de CARTES.margin de chaque côté */}
+      <image href={carteFondUrl()} x={-M} y={-M} width={W + 2 * M} height={H + 2 * M} />
 
       {layer && (
         <>

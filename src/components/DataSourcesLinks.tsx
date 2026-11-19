@@ -15,6 +15,8 @@ interface DataSource {
 // compagnies tirées d'un autre flux : une seule source (le flux tchèque pour RegioJet, Leo Express...)
 const SAME_COMPANY: Record<string, string> = {
   DB_REGIO: 'DB',
+  SKANETRAFIKEN: 'DSB',
+  SNALLTAGET: 'DSB',
   REGIOJET: 'CD',
   LEO_EXPRESS: 'CD',
   ARRIVA_CZ: 'CD',
@@ -58,6 +60,14 @@ const OPERATOR_SOURCES: Record<string, Omit<DataSource, 'operatorName'>> = {
   EUROSTAR: {
     license: 'Données ouvertes',
   },
+  ZOU: {
+    url: 'https://transport.data.gouv.fr/datasets/zou',
+    license: 'Données ouvertes',
+  },
+  TRAVELSKI: {
+    url: 'https://www.data.gouv.fr',
+    license: 'GTFS communautaire',
+  },
   EUROPEAN_SLEEPER: {
     license: 'Données ouvertes',
   },
@@ -88,6 +98,7 @@ const OPERATOR_SOURCES: Record<string, Omit<DataSource, 'operatorName'>> = {
     license: 'Données ouvertes',
   },
   DSB: {
+    url: 'https://www.rejseplanen.info/labs',
     license: 'Données ouvertes',
   },
   CFL: {
@@ -98,6 +109,18 @@ const OPERATOR_SOURCES: Record<string, Omit<DataSource, 'operatorName'>> = {
   },
   HZPP: {
     license: 'Données ouvertes',
+  },
+  SZ: {
+    url: 'https://www.nap.si',
+    license: 'Données ouvertes',
+  },
+  IRISH_RAIL: {
+    url: 'https://www.transportforireland.ie',
+    license: 'Données ouvertes',
+  },
+  NI_RAILWAYS: {
+    url: 'https://www.opendatani.gov.uk',
+    license: 'Open Government Licence',
   },
 };
 

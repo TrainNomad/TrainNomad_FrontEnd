@@ -4,39 +4,39 @@
    "name": "Paris",
    "slug": "paris",
    "id": "city:Q90",
-   "x": 809.6,
-   "y": 574.2,
+   "x": 783.4,
+   "y": 575.6,
    "label": [
     "start",
-    819.6,
-    579.5
+    793.4,
+    580.9
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 20,
-     "other": 22,
-     "lines": 49,
+     "direct": 39,
+     "other": 51,
+     "lines": 99,
      "title": "Trains au départ de Paris",
-     "alt": "Carte des trains au départ de Paris : Amsterdam, Angers, Barcelone, Berlin, Bordeaux, Bruxelles, Hambourg, Lille, Londres, Lyon, Marseille, Milan, Montpellier, Munich, Nantes, Nice, Rennes, Strasbourg, Toulouse, Zurich, Bath, Birmingham, Brighton, Bristol, Cambridge, Glasgow, Inverness, Leeds, Liverpool, Madrid, Manchester, Naples, Nottingham, Oxford, Plymouth, Rome, Sheffield, Séville, Venise, Vienne, York, Édimbourg",
+     "alt": "Carte des trains au départ de Paris : Amsterdam, Angers, Annecy, Anvers, Avignon, Barcelone, Berlin, Biarritz, Bordeaux, Brest, Bruxelles, Bâle, Cologne, Dijon, Düsseldorf, Francfort-sur-le-Main, Genève, Grenoble, Hambourg, Lausanne, Lille, Liège, Londres, Luxembourg, Lyon, Marseille, Milan, Montpellier, Munich, Nantes, Nice, Rennes, Rotterdam, Strasbourg, Stuttgart, Toulouse, Tours, Turin, Zurich, Aberdeen, Alicante, Bari, Bath, Berne, Birmingham, Bologne, Brighton, Bristol, Bruges, Brême, Cambridge, Cardiff, Cordoue, Dresde, Florence, Gand, Glasgow, Graz, Gênes, Hanovre, Innsbruck, Inverness, La Haye, Leeds, Leipzig, Liverpool, Lucerne, Lugano, Madrid, Manchester, Naples, Nottingham, Nuremberg, Oxford, Pise, Plymouth, Rome, Salzbourg, Saragosse, Sheffield, Séville, Trente, Trieste, Utrecht, Venise, Vienne, Villach, Vérone, York, Édimbourg",
      "image": "depuis-paris"
     },
     {
      "mode": "direct",
-     "direct": 20,
+     "direct": 39,
      "other": 0,
-     "lines": 25,
+     "lines": 47,
      "title": "Trains directs au départ de Paris",
-     "alt": "Carte des trains directs au départ de Paris : Amsterdam, Angers, Barcelone, Berlin, Bordeaux, Bruxelles, Hambourg, Lille, Londres, Lyon, Marseille, Milan, Montpellier, Munich, Nantes, Nice, Rennes, Strasbourg, Toulouse, Zurich",
+     "alt": "Carte des trains directs au départ de Paris : Amsterdam, Angers, Annecy, Anvers, Avignon, Barcelone, Berlin, Biarritz, Bordeaux, Brest, Bruxelles, Bâle, Cologne, Dijon, Düsseldorf, Francfort-sur-le-Main, Genève, Grenoble, Hambourg, Lausanne, Lille, Liège, Londres, Luxembourg, Lyon, Marseille, Milan, Montpellier, Munich, Nantes, Nice, Rennes, Rotterdam, Strasbourg, Stuttgart, Toulouse, Tours, Turin, Zurich",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 9,
-     "other": 0,
-     "lines": 10,
+     "direct": 17,
+     "other": 2,
+     "lines": 21,
      "title": "À moins de 3 heures de Paris",
-     "alt": "Carte des à moins de 3 heures de Paris : Angers, Bordeaux, Bruxelles, Lille, Londres, Lyon, Nantes, Rennes, Strasbourg",
+     "alt": "Carte des à moins de 3 heures de Paris : Angers, Anvers, Avignon, Bordeaux, Bruxelles, Dijon, Grenoble, Lille, Liège, Londres, Luxembourg, Lyon, Nantes, Rennes, Rotterdam, Strasbourg, Tours, Bruges, Gand",
      "image": null
     },
     {
@@ -56,6 +56,12 @@
      "direct": true,
      "id": "city:Q648",
      "slug": "paris-lille"
+    },
+    {
+     "name": "Tours",
+     "min": 71,
+     "direct": true,
+     "id": "station:8757100"
     },
     {
      "name": "Angers",
@@ -79,6 +85,12 @@
      "slug": "paris-rennes"
     },
     {
+     "name": "Dijon",
+     "min": 92,
+     "direct": true,
+     "id": "city:Q7003"
+    },
+    {
      "name": "Strasbourg",
      "min": 105,
      "direct": true,
@@ -100,11 +112,35 @@
      "slug": "paris-nantes"
     },
     {
+     "name": "Anvers",
+     "min": 122,
+     "direct": true,
+     "id": "city:Q12892"
+    },
+    {
      "name": "Bordeaux",
      "min": 122,
      "direct": true,
      "id": "city:Q1479",
      "slug": "paris-bordeaux"
+    },
+    {
+     "name": "Gand",
+     "min": 129,
+     "direct": false,
+     "id": "city:Q1296"
+    },
+    {
+     "name": "Luxembourg",
+     "min": 131,
+     "direct": true,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Liège",
+     "min": 135,
+     "direct": true,
+     "id": "city:Q3992"
     },
     {
      "name": "Londres",
@@ -114,11 +150,47 @@
      "slug": "paris-londres"
     },
     {
+     "name": "Bruges",
+     "min": 156,
+     "direct": false,
+     "id": "city:Q12994"
+    },
+    {
+     "name": "Avignon",
+     "min": 157,
+     "direct": true,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 157,
+     "direct": true,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "Grenoble",
+     "min": 179,
+     "direct": true,
+     "id": "city:Q1289"
+    },
+    {
+     "name": "Bâle",
+     "min": 181,
+     "direct": true,
+     "id": "city:Q78"
+    },
+    {
      "name": "Marseille",
      "min": 183,
      "direct": true,
      "id": "city:Q23482",
      "slug": "paris-marseille"
+    },
+    {
+     "name": "La Haye",
+     "min": 191,
+     "direct": false,
+     "id": "city:Q36600"
     },
     {
      "name": "Montpellier",
@@ -128,6 +200,24 @@
      "slug": "paris-montpellier"
     },
     {
+     "name": "Genève",
+     "min": 198,
+     "direct": true,
+     "id": "city:Q71"
+    },
+    {
+     "name": "Stuttgart",
+     "min": 198,
+     "direct": true,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Cologne",
+     "min": 201,
+     "direct": true,
+     "id": "city:Q365"
+    },
+    {
      "name": "Amsterdam",
      "min": 205,
      "direct": true,
@@ -135,10 +225,46 @@
      "slug": "paris-amsterdam"
     },
     {
+     "name": "Brest",
+     "min": 205,
+     "direct": true,
+     "id": "station:8747400"
+    },
+    {
      "name": "Cambridge",
      "min": 208,
      "direct": false,
      "id": "city:Q21713103"
+    },
+    {
+     "name": "Utrecht",
+     "min": 212,
+     "direct": false,
+     "id": "city:Q39297398"
+    },
+    {
+     "name": "Annecy",
+     "min": 223,
+     "direct": true,
+     "id": "city:Q50189"
+    },
+    {
+     "name": "Lausanne",
+     "min": 223,
+     "direct": true,
+     "id": "city:Q807"
+    },
+    {
+     "name": "Düsseldorf",
+     "min": 230,
+     "direct": true,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 233,
+     "direct": true,
+     "id": "city:Q1794"
     },
     {
      "name": "Oxford",
@@ -158,6 +284,12 @@
      "direct": true,
      "id": "city:Q72",
      "slug": "paris-zurich"
+    },
+    {
+     "name": "Biarritz",
+     "min": 246,
+     "direct": true,
+     "id": "station:8767340"
     },
     {
      "name": "Birmingham",
@@ -191,6 +323,12 @@
      "id": "city:Q22889"
     },
     {
+     "name": "Berne",
+     "min": 274,
+     "direct": false,
+     "id": "city:Q70"
+    },
+    {
      "name": "York",
      "min": 276,
      "direct": false,
@@ -203,10 +341,22 @@
      "id": "city:Q39121"
     },
     {
+     "name": "Lucerne",
+     "min": 283,
+     "direct": false,
+     "id": "city:Q4191"
+    },
+    {
      "name": "Sheffield",
      "min": 291,
      "direct": false,
      "id": "city:Q42448"
+    },
+    {
+     "name": "Cardiff",
+     "min": 293,
+     "direct": false,
+     "id": "city:Q10690"
     },
     {
      "name": "Manchester",
@@ -221,6 +371,12 @@
      "id": "city:Q21665571"
     },
     {
+     "name": "Turin",
+     "min": 329,
+     "direct": true,
+     "id": "city:Q495"
+    },
+    {
      "name": "Nice",
      "min": 342,
      "direct": true,
@@ -229,15 +385,27 @@
     },
     {
      "name": "Munich",
-     "min": 351,
+     "min": 360,
      "direct": true,
      "id": "city:Q1726"
+    },
+    {
+     "name": "Nuremberg",
+     "min": 383,
+     "direct": false,
+     "id": "city:Q2090"
     },
     {
      "name": "Plymouth",
      "min": 384,
      "direct": false,
      "id": "city:Q43382"
+    },
+    {
+     "name": "Hanovre",
+     "min": 394,
+     "direct": false,
+     "id": "city:Q1715"
     },
     {
      "name": "Milan",
@@ -261,16 +429,88 @@
      "slug": "paris-edimbourg"
     },
     {
+     "name": "Lugano",
+     "min": 426,
+     "direct": false,
+     "id": "city:Q7024"
+    },
+    {
+     "name": "Brême",
+     "min": 440,
+     "direct": false,
+     "id": "city:Q24879"
+    },
+    {
+     "name": "Leipzig",
+     "min": 441,
+     "direct": false,
+     "id": "city:Q2079"
+    },
+    {
      "name": "Glasgow",
      "min": 442,
      "direct": false,
      "id": "city:Q4093"
     },
     {
+     "name": "Vérone",
+     "min": 487,
+     "direct": false,
+     "id": "city:Q2028"
+    },
+    {
+     "name": "Salzbourg",
+     "min": 489,
+     "direct": false,
+     "id": "city:Q34713"
+    },
+    {
+     "name": "Dresde",
+     "min": 508,
+     "direct": false,
+     "id": "city:Q1731"
+    },
+    {
+     "name": "Innsbruck",
+     "min": 512,
+     "direct": false,
+     "id": "city:Q1735"
+    },
+    {
+     "name": "Bologne",
+     "min": 518,
+     "direct": false,
+     "id": "city:Q1891"
+    },
+    {
+     "name": "Gênes",
+     "min": 522,
+     "direct": false,
+     "id": "city:Q1449"
+    },
+    {
+     "name": "Saragosse",
+     "min": 524,
+     "direct": false,
+     "id": "city:Q10305"
+    },
+    {
      "name": "Venise",
      "min": 554,
      "direct": false,
      "id": "city:Q641"
+    },
+    {
+     "name": "Florence",
+     "min": 558,
+     "direct": false,
+     "id": "city:Q2044"
+    },
+    {
+     "name": "Aberdeen",
+     "min": 627,
+     "direct": false,
+     "id": "city:Q36405"
     },
     {
      "name": "Madrid",
@@ -299,6 +539,24 @@
      "id": "city:Q160493"
     },
     {
+     "name": "Trieste",
+     "min": 659,
+     "direct": false,
+     "id": "city:Q546"
+    },
+    {
+     "name": "Villach",
+     "min": 711,
+     "direct": false,
+     "id": "city:Q483522"
+    },
+    {
+     "name": "Pise",
+     "min": 714,
+     "direct": false,
+     "id": "city:Q13375"
+    },
+    {
      "name": "Naples",
      "min": 747,
      "direct": false,
@@ -311,11 +569,41 @@
      "id": "city:Q1055"
     },
     {
+     "name": "Graz",
+     "min": 795,
+     "direct": false,
+     "id": "city:Q13298"
+    },
+    {
+     "name": "Cordoue",
+     "min": 797,
+     "direct": false,
+     "id": "city:Q5818"
+    },
+    {
+     "name": "Trente",
+     "min": 809,
+     "direct": false,
+     "id": "city:Q3376"
+    },
+    {
+     "name": "Alicante",
+     "min": 831,
+     "direct": false,
+     "id": "city:Q11959"
+    },
+    {
      "name": "Séville",
      "min": 867,
      "direct": false,
      "id": "city:Q8717",
      "slug": "paris-seville"
+    },
+    {
+     "name": "Bari",
+     "min": 884,
+     "direct": false,
+     "id": "city:Q3519"
     },
     {
      "name": "Berlin",
@@ -331,39 +619,39 @@
    "name": "Londres",
    "slug": "londres",
    "id": "city:Q84",
-   "x": 748.9,
-   "y": 438.2,
+   "x": 722.9,
+   "y": 440.0,
    "label": [
     "start",
-    758.9,
-    443.5
+    732.9,
+    445.2
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 20,
-     "other": 18,
-     "lines": 39,
+     "direct": 23,
+     "other": 42,
+     "lines": 66,
      "title": "Trains au départ de Londres",
-     "alt": "Carte des trains au départ de Londres : Amsterdam, Bath, Birmingham, Brighton, Bristol, Bruxelles, Cambridge, Glasgow, Inverness, Leeds, Lille, Liverpool, Manchester, Nottingham, Oxford, Paris, Plymouth, Sheffield, York, Édimbourg, Angers, Barcelone, Berlin, Bordeaux, Dublin, Hambourg, Lyon, Marseille, Milan, Montpellier, Munich, Nantes, Nice, Rennes, Strasbourg, Toulouse, Vienne, Zurich",
+     "alt": "Carte des trains au départ de Londres : Aberdeen, Amsterdam, Bath, Birmingham, Brighton, Bristol, Bruxelles, Cambridge, Cardiff, Glasgow, Inverness, Leeds, Lille, Liverpool, Manchester, Nottingham, Oxford, Paris, Plymouth, Rotterdam, Sheffield, York, Édimbourg, Angers, Annecy, Anvers, Avignon, Barcelone, Berlin, Biarritz, Bilbao, Bordeaux, Brest, Bruges, Bâle, Cologne, Dijon, Düsseldorf, Francfort-sur-le-Main, Gand, Genève, Grenoble, Hambourg, Hanovre, Innsbruck, La Haye, Lausanne, Liège, Luxembourg, Lyon, Marseille, Milan, Montpellier, Munich, Nantes, Nice, Rennes, Strasbourg, Stuttgart, Toulouse, Tours, Turin, Utrecht, Vienne, Zurich",
      "image": "depuis-londres"
     },
     {
      "mode": "direct",
-     "direct": 20,
+     "direct": 23,
      "other": 0,
-     "lines": 20,
+     "lines": 23,
      "title": "Trains directs au départ de Londres",
-     "alt": "Carte des trains directs au départ de Londres : Amsterdam, Bath, Birmingham, Brighton, Bristol, Bruxelles, Cambridge, Glasgow, Inverness, Leeds, Lille, Liverpool, Manchester, Nottingham, Oxford, Paris, Plymouth, Sheffield, York, Édimbourg",
+     "alt": "Carte des trains directs au départ de Londres : Aberdeen, Amsterdam, Bath, Birmingham, Brighton, Bristol, Bruxelles, Cambridge, Cardiff, Glasgow, Inverness, Leeds, Lille, Liverpool, Manchester, Nottingham, Oxford, Paris, Plymouth, Rotterdam, Sheffield, York, Édimbourg",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 16,
-     "other": 0,
-     "lines": 16,
+     "direct": 17,
+     "other": 2,
+     "lines": 19,
      "title": "À moins de 3 heures de Londres",
-     "alt": "Carte des à moins de 3 heures de Londres : Bath, Birmingham, Brighton, Bristol, Bruxelles, Cambridge, Leeds, Lille, Liverpool, Manchester, Nottingham, Oxford, Paris, Plymouth, Sheffield, York",
+     "alt": "Carte des à moins de 3 heures de Londres : Bath, Birmingham, Brighton, Bristol, Bruxelles, Cambridge, Cardiff, Leeds, Lille, Liverpool, Manchester, Nottingham, Oxford, Paris, Plymouth, Sheffield, York, Anvers, Gand",
      "image": null
     },
     {
@@ -433,6 +721,12 @@
      "slug": "londres-nottingham"
     },
     {
+     "name": "Cardiff",
+     "min": 104,
+     "direct": true,
+     "id": "city:Q10690"
+    },
+    {
      "name": "York",
      "min": 106,
      "direct": true,
@@ -479,10 +773,46 @@
      "id": "city:Q90"
     },
     {
+     "name": "Gand",
+     "min": 161,
+     "direct": false,
+     "id": "city:Q1296"
+    },
+    {
+     "name": "Anvers",
+     "min": 176,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
      "name": "Plymouth",
      "min": 180,
      "direct": true,
      "id": "city:Q43382"
+    },
+    {
+     "name": "Liège",
+     "min": 188,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
+     "name": "Bruges",
+     "min": 190,
+     "direct": false,
+     "id": "city:Q12994"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 196,
+     "direct": true,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "La Haye",
+     "min": 230,
+     "direct": false,
+     "id": "city:Q36600"
     },
     {
      "name": "Amsterdam",
@@ -496,6 +826,24 @@
      "min": 246,
      "direct": true,
      "id": "city:Q23436"
+    },
+    {
+     "name": "Cologne",
+     "min": 251,
+     "direct": false,
+     "id": "city:Q365"
+    },
+    {
+     "name": "Utrecht",
+     "min": 251,
+     "direct": false,
+     "id": "city:Q39297398"
+    },
+    {
+     "name": "Tours",
+     "min": 270,
+     "direct": false,
+     "id": "station:8757100"
     },
     {
      "name": "Glasgow",
@@ -516,6 +864,12 @@
      "id": "city:Q38380"
     },
     {
+     "name": "Luxembourg",
+     "min": 290,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
      "name": "Lyon",
      "min": 294,
      "direct": false,
@@ -526,6 +880,18 @@
      "min": 294,
      "direct": false,
      "id": "city:Q647"
+    },
+    {
+     "name": "Dijon",
+     "min": 295,
+     "direct": false,
+     "id": "city:Q7003"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 309,
+     "direct": false,
+     "id": "city:Q1794"
     },
     {
      "name": "Bordeaux",
@@ -540,10 +906,46 @@
      "id": "city:Q12191"
     },
     {
+     "name": "Düsseldorf",
+     "min": 338,
+     "direct": false,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Avignon",
+     "min": 346,
+     "direct": false,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Grenoble",
+     "min": 372,
+     "direct": false,
+     "id": "city:Q1289"
+    },
+    {
      "name": "Marseille",
      "min": 373,
      "direct": false,
      "id": "city:Q23482"
+    },
+    {
+     "name": "Stuttgart",
+     "min": 373,
+     "direct": false,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Bâle",
+     "min": 382,
+     "direct": false,
+     "id": "city:Q78"
+    },
+    {
+     "name": "Genève",
+     "min": 395,
+     "direct": false,
+     "id": "city:Q71"
     },
     {
      "name": "Montpellier",
@@ -552,17 +954,40 @@
      "id": "city:Q6441"
     },
     {
+     "name": "Brest",
+     "min": 418,
+     "direct": false,
+     "id": "station:8747400"
+    },
+    {
+     "name": "Annecy",
+     "min": 421,
+     "direct": false,
+     "id": "city:Q50189"
+    },
+    {
+     "name": "Aberdeen",
+     "min": 423,
+     "direct": true,
+     "id": "city:Q36405"
+    },
+    {
+     "name": "Lausanne",
+     "min": 428,
+     "direct": false,
+     "id": "city:Q807"
+    },
+    {
+     "name": "Biarritz",
+     "min": 440,
+     "direct": false,
+     "id": "station:8767340"
+    },
+    {
      "name": "Zurich",
      "min": 445,
      "direct": false,
      "id": "city:Q72"
-    },
-    {
-     "name": "Dublin",
-     "min": 465,
-     "direct": false,
-     "id": "station:7003500",
-     "slug": "londres-dublin"
     },
     {
      "name": "Inverness",
@@ -575,6 +1000,18 @@
      "min": 489,
      "direct": false,
      "id": "city:Q7880"
+    },
+    {
+     "name": "Hanovre",
+     "min": 525,
+     "direct": false,
+     "id": "city:Q1715"
+    },
+    {
+     "name": "Turin",
+     "min": 532,
+     "direct": false,
+     "id": "city:Q495"
     },
     {
      "name": "Nice",
@@ -595,22 +1032,34 @@
      "id": "city:Q1492"
     },
     {
-     "name": "Munich",
-     "min": 615,
-     "direct": false,
-     "id": "city:Q1726"
-    },
-    {
      "name": "Milan",
      "min": 622,
      "direct": false,
      "id": "city:Q490"
     },
     {
+     "name": "Munich",
+     "min": 624,
+     "direct": false,
+     "id": "city:Q1726"
+    },
+    {
      "name": "Berlin",
      "min": 682,
      "direct": false,
      "id": "city:Q64"
+    },
+    {
+     "name": "Bilbao",
+     "min": 690,
+     "direct": false,
+     "id": "city:Q8692"
+    },
+    {
+     "name": "Innsbruck",
+     "min": 1245,
+     "direct": false,
+     "id": "city:Q1735"
     },
     {
      "name": "Vienne",
@@ -625,39 +1074,39 @@
    "name": "Rennes",
    "slug": "rennes",
    "id": "city:Q647",
-   "x": 677.5,
-   "y": 593.2,
+   "x": 651.7,
+   "y": 594.6,
    "label": [
     "start",
-    687.5,
-    598.5
+    661.7,
+    599.8
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 8,
-     "other": 12,
-     "lines": 20,
+     "direct": 10,
+     "other": 31,
+     "lines": 42,
      "title": "Trains au départ de Rennes",
-     "alt": "Carte des trains au départ de Rennes : Angers, Bruxelles, Lille, Lyon, Marseille, Nantes, Paris, Strasbourg, Amsterdam, Barcelone, Berlin, Bordeaux, Hambourg, Londres, Milan, Montpellier, Munich, Nice, Toulouse, Zurich",
+     "alt": "Carte des trains au départ de Rennes : Angers, Avignon, Brest, Bruxelles, Lille, Lyon, Marseille, Nantes, Paris, Strasbourg, Amsterdam, Annecy, Anvers, Barcelone, Berlin, Biarritz, Bordeaux, Bruges, Bâle, Cologne, Dijon, Düsseldorf, Francfort-sur-le-Main, Gand, Genève, Grenoble, Hambourg, Lausanne, Liège, Londres, Luxembourg, Milan, Montpellier, Munich, Nice, Rotterdam, Stuttgart, Toulouse, Tours, Turin, Zurich",
      "image": "depuis-rennes"
     },
     {
      "mode": "direct",
-     "direct": 8,
+     "direct": 10,
      "other": 0,
-     "lines": 8,
+     "lines": 10,
      "title": "Trains directs au départ de Rennes",
-     "alt": "Carte des trains directs au départ de Rennes : Angers, Bruxelles, Lille, Lyon, Marseille, Nantes, Paris, Strasbourg",
+     "alt": "Carte des trains directs au départ de Rennes : Angers, Avignon, Brest, Bruxelles, Lille, Lyon, Marseille, Nantes, Paris, Strasbourg",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 3,
-     "other": 0,
-     "lines": 3,
+     "direct": 4,
+     "other": 1,
+     "lines": 6,
      "title": "À moins de 3 heures de Rennes",
-     "alt": "Carte des à moins de 3 heures de Rennes : Angers, Nantes, Paris",
+     "alt": "Carte des à moins de 3 heures de Rennes : Angers, Brest, Nantes, Paris, Tours",
      "image": null
     }
    ],
@@ -681,6 +1130,18 @@
      "id": "city:Q90"
     },
     {
+     "name": "Brest",
+     "min": 116,
+     "direct": true,
+     "id": "station:8747400"
+    },
+    {
+     "name": "Tours",
+     "min": 135,
+     "direct": false,
+     "id": "station:8757100"
+    },
+    {
      "name": "Bordeaux",
      "min": 224,
      "direct": false,
@@ -691,6 +1152,12 @@
      "min": 231,
      "direct": true,
      "id": "city:Q648"
+    },
+    {
+     "name": "Dijon",
+     "min": 233,
+     "direct": false,
+     "id": "city:Q7003"
     },
     {
      "name": "Lyon",
@@ -705,16 +1172,70 @@
      "id": "city:Q239"
     },
     {
+     "name": "Anvers",
+     "min": 292,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
      "name": "Strasbourg",
      "min": 301,
      "direct": true,
      "id": "city:Q6602"
     },
     {
+     "name": "Luxembourg",
+     "min": 303,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Liège",
+     "min": 309,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
+     "name": "Avignon",
+     "min": 312,
+     "direct": true,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Gand",
+     "min": 324,
+     "direct": false,
+     "id": "city:Q1296"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 327,
+     "direct": false,
+     "id": "city:Q34370"
+    },
+    {
      "name": "Montpellier",
      "min": 333,
      "direct": false,
      "id": "city:Q6441"
+    },
+    {
+     "name": "Grenoble",
+     "min": 338,
+     "direct": false,
+     "id": "city:Q1289"
+    },
+    {
+     "name": "Stuttgart",
+     "min": 338,
+     "direct": false,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Bâle",
+     "min": 348,
+     "direct": false,
+     "id": "city:Q78"
     },
     {
      "name": "Marseille",
@@ -729,6 +1250,24 @@
      "id": "city:Q84"
     },
     {
+     "name": "Bruges",
+     "min": 361,
+     "direct": false,
+     "id": "city:Q12994"
+    },
+    {
+     "name": "Genève",
+     "min": 361,
+     "direct": false,
+     "id": "city:Q71"
+    },
+    {
+     "name": "Lausanne",
+     "min": 364,
+     "direct": false,
+     "id": "city:Q807"
+    },
+    {
      "name": "Toulouse",
      "min": 370,
      "direct": false,
@@ -741,14 +1280,44 @@
      "id": "city:Q727"
     },
     {
+     "name": "Cologne",
+     "min": 375,
+     "direct": false,
+     "id": "city:Q365"
+    },
+    {
+     "name": "Biarritz",
+     "min": 376,
+     "direct": false,
+     "id": "station:8767340"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 388,
+     "direct": false,
+     "id": "city:Q1794"
+    },
+    {
+     "name": "Annecy",
+     "min": 389,
+     "direct": false,
+     "id": "city:Q50189"
+    },
+    {
      "name": "Zurich",
      "min": 411,
      "direct": false,
      "id": "city:Q72"
     },
     {
+     "name": "Düsseldorf",
+     "min": 486,
+     "direct": false,
+     "id": "city:Q1718"
+    },
+    {
      "name": "Munich",
-     "min": 491,
+     "min": 500,
      "direct": false,
      "id": "city:Q1726"
     },
@@ -757,6 +1326,12 @@
      "min": 509,
      "direct": false,
      "id": "city:Q33959"
+    },
+    {
+     "name": "Turin",
+     "min": 520,
+     "direct": false,
+     "id": "city:Q495"
     },
     {
      "name": "Milan",
@@ -789,43 +1364,61 @@
    "name": "Lyon",
    "slug": "lyon",
    "id": "city:Q456",
-   "x": 877.9,
-   "y": 729.4,
+   "x": 851.6,
+   "y": 730.4,
    "label": [
-    "start",
-    887.9,
-    734.7
+    "end",
+    841.6,
+    735.7
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 13,
-     "other": 15,
-     "lines": 34,
+     "direct": 21,
+     "other": 47,
+     "lines": 75,
      "title": "Trains au départ de Lyon",
-     "alt": "Carte des trains au départ de Lyon : Angers, Barcelone, Bruxelles, Lille, Marseille, Milan, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulouse, Amsterdam, Bari, Berlin, Bilbao, Bordeaux, Hambourg, Londres, Madrid, Malaga, Munich, Naples, Rome, Séville, Venise, Zurich",
+     "alt": "Carte des trains au départ de Lyon : Angers, Annecy, Avignon, Barcelone, Bruxelles, Dijon, Francfort-sur-le-Main, Genève, Grenoble, Lille, Luxembourg, Marseille, Milan, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulouse, Turin, Alicante, Amsterdam, Anvers, Bari, Berlin, Berne, Biarritz, Bilbao, Bologne, Bordeaux, Brest, Bruges, Brême, Bâle, Cologne, Cordoue, Dresde, Düsseldorf, Florence, Gand, Gênes, Hambourg, Hanovre, Lausanne, Leipzig, Liège, Londres, Lucerne, Lugano, Madrid, Malaga, Munich, Naples, Nuremberg, Pise, Rome, Rotterdam, Salzbourg, Saragosse, Stuttgart, Séville, Tours, Trente, Trieste, Venise, Vérone, Zurich",
      "image": "depuis-lyon"
     },
     {
      "mode": "direct",
-     "direct": 13,
+     "direct": 21,
      "other": 0,
-     "lines": 15,
+     "lines": 23,
      "title": "Trains directs au départ de Lyon",
-     "alt": "Carte des trains directs au départ de Lyon : Angers, Barcelone, Bruxelles, Lille, Marseille, Milan, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulouse",
+     "alt": "Carte des trains directs au départ de Lyon : Angers, Annecy, Avignon, Barcelone, Bruxelles, Dijon, Francfort-sur-le-Main, Genève, Grenoble, Lille, Luxembourg, Marseille, Milan, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulouse, Turin",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 4,
+     "direct": 9,
      "other": 0,
-     "lines": 6,
+     "lines": 11,
      "title": "À moins de 3 heures de Lyon",
-     "alt": "Carte des à moins de 3 heures de Lyon : Lille, Marseille, Montpellier, Paris",
+     "alt": "Carte des à moins de 3 heures de Lyon : Annecy, Avignon, Dijon, Genève, Grenoble, Lille, Marseille, Montpellier, Paris",
      "image": null
     }
    ],
    "dests": [
+    {
+     "name": "Avignon",
+     "min": 61,
+     "direct": true,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Grenoble",
+     "min": 83,
+     "direct": true,
+     "id": "city:Q1289"
+    },
+    {
+     "name": "Dijon",
+     "min": 85,
+     "direct": true,
+     "id": "city:Q7003"
+    },
     {
      "name": "Marseille",
      "min": 99,
@@ -841,10 +1434,22 @@
      "slug": "lyon-montpellier"
     },
     {
+     "name": "Annecy",
+     "min": 111,
+     "direct": true,
+     "id": "city:Q50189"
+    },
+    {
      "name": "Paris",
      "min": 114,
      "direct": true,
      "id": "city:Q90"
+    },
+    {
+     "name": "Genève",
+     "min": 122,
+     "direct": true,
+     "id": "city:Q71"
     },
     {
      "name": "Lille",
@@ -852,6 +1457,24 @@
      "direct": true,
      "id": "city:Q648",
      "slug": "lyon-lille"
+    },
+    {
+     "name": "Lausanne",
+     "min": 201,
+     "direct": false,
+     "id": "city:Q807"
+    },
+    {
+     "name": "Bâle",
+     "min": 206,
+     "direct": false,
+     "id": "city:Q78"
+    },
+    {
+     "name": "Tours",
+     "min": 208,
+     "direct": false,
+     "id": "station:8757100"
     },
     {
      "name": "Angers",
@@ -878,6 +1501,12 @@
      "direct": true,
      "id": "city:Q647",
      "slug": "lyon-rennes"
+    },
+    {
+     "name": "Turin",
+     "min": 237,
+     "direct": true,
+     "id": "city:Q495"
     },
     {
      "name": "Toulouse",
@@ -907,6 +1536,12 @@
      "id": "city:Q72"
     },
     {
+     "name": "Gand",
+     "min": 267,
+     "direct": false,
+     "id": "city:Q1296"
+    },
+    {
      "name": "Nice",
      "min": 277,
      "direct": true,
@@ -927,10 +1562,58 @@
      "id": "city:Q1492"
     },
     {
+     "name": "Anvers",
+     "min": 289,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
+     "name": "Bruges",
+     "min": 299,
+     "direct": false,
+     "id": "city:Q12994"
+    },
+    {
+     "name": "Liège",
+     "min": 304,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 324,
+     "direct": false,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "Stuttgart",
+     "min": 342,
+     "direct": false,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Luxembourg",
+     "min": 343,
+     "direct": true,
+     "id": "city:Q1842"
+    },
+    {
      "name": "Londres",
      "min": 352,
      "direct": false,
      "id": "city:Q84"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 359,
+     "direct": true,
+     "id": "city:Q1794"
+    },
+    {
+     "name": "Cologne",
+     "min": 371,
+     "direct": false,
+     "id": "city:Q365"
     },
     {
      "name": "Amsterdam",
@@ -939,10 +1622,70 @@
      "id": "city:Q727"
     },
     {
+     "name": "Brest",
+     "min": 381,
+     "direct": false,
+     "id": "station:8747400"
+    },
+    {
+     "name": "Düsseldorf",
+     "min": 397,
+     "direct": false,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Lugano",
+     "min": 401,
+     "direct": false,
+     "id": "city:Q7024"
+    },
+    {
+     "name": "Bologne",
+     "min": 412,
+     "direct": false,
+     "id": "city:Q1891"
+    },
+    {
+     "name": "Vérone",
+     "min": 414,
+     "direct": false,
+     "id": "city:Q2028"
+    },
+    {
+     "name": "Gênes",
+     "min": 421,
+     "direct": false,
+     "id": "city:Q1449"
+    },
+    {
+     "name": "Saragosse",
+     "min": 431,
+     "direct": false,
+     "id": "city:Q10305"
+    },
+    {
+     "name": "Biarritz",
+     "min": 433,
+     "direct": false,
+     "id": "station:8767340"
+    },
+    {
+     "name": "Florence",
+     "min": 452,
+     "direct": false,
+     "id": "city:Q2044"
+    },
+    {
      "name": "Venise",
      "min": 478,
      "direct": false,
      "id": "city:Q641"
+    },
+    {
+     "name": "Nuremberg",
+     "min": 497,
+     "direct": false,
+     "id": "city:Q2090"
     },
     {
      "name": "Munich",
@@ -957,10 +1700,40 @@
      "id": "city:Q220"
     },
     {
+     "name": "Hanovre",
+     "min": 544,
+     "direct": false,
+     "id": "city:Q1715"
+    },
+    {
+     "name": "Leipzig",
+     "min": 548,
+     "direct": false,
+     "id": "city:Q2079"
+    },
+    {
      "name": "Madrid",
      "min": 549,
      "direct": false,
      "id": "city:Q2807"
+    },
+    {
+     "name": "Pise",
+     "min": 592,
+     "direct": false,
+     "id": "city:Q13375"
+    },
+    {
+     "name": "Berne",
+     "min": 593,
+     "direct": false,
+     "id": "city:Q70"
+    },
+    {
+     "name": "Brême",
+     "min": 613,
+     "direct": false,
+     "id": "city:Q24879"
     },
     {
      "name": "Berlin",
@@ -981,10 +1754,52 @@
      "id": "city:Q2634"
     },
     {
+     "name": "Trieste",
+     "min": 655,
+     "direct": false,
+     "id": "city:Q546"
+    },
+    {
+     "name": "Dresde",
+     "min": 697,
+     "direct": false,
+     "id": "city:Q1731"
+    },
+    {
+     "name": "Trente",
+     "min": 703,
+     "direct": false,
+     "id": "city:Q3376"
+    },
+    {
+     "name": "Salzbourg",
+     "min": 720,
+     "direct": false,
+     "id": "city:Q34713"
+    },
+    {
      "name": "Bari",
      "min": 778,
      "direct": false,
      "id": "city:Q3519"
+    },
+    {
+     "name": "Lucerne",
+     "min": 803,
+     "direct": false,
+     "id": "city:Q4191"
+    },
+    {
+     "name": "Alicante",
+     "min": 1324,
+     "direct": false,
+     "id": "city:Q11959"
+    },
+    {
+     "name": "Cordoue",
+     "min": 1380,
+     "direct": false,
+     "id": "city:Q5818"
     },
     {
      "name": "Séville",
@@ -1011,43 +1826,55 @@
    "name": "Bordeaux",
    "slug": "bordeaux",
    "id": "city:Q1479",
-   "x": 691.1,
-   "y": 755.0,
+   "x": 665.3,
+   "y": 755.9,
    "label": [
     "start",
-    701.1,
-    760.2
+    675.3,
+    761.2
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 7,
-     "other": 14,
-     "lines": 24,
+     "direct": 8,
+     "other": 34,
+     "lines": 45,
      "title": "Trains au départ de Bordeaux",
-     "alt": "Carte des trains au départ de Bordeaux : Lille, Marseille, Montpellier, Nantes, Paris, Strasbourg, Toulouse, Amsterdam, Angers, Barcelone, Berlin, Bruxelles, Hambourg, Londres, Lyon, Madrid, Milan, Munich, Nice, Rennes, Zurich",
+     "alt": "Carte des trains au départ de Bordeaux : Biarritz, Lille, Marseille, Montpellier, Nantes, Paris, Strasbourg, Toulouse, Amsterdam, Angers, Annecy, Anvers, Avignon, Barcelone, Berlin, Brest, Bruxelles, Bâle, Cologne, Dijon, Düsseldorf, Francfort-sur-le-Main, Gand, Genève, Grenoble, Hambourg, Lausanne, Liège, Londres, Luxembourg, Lyon, Madrid, Milan, Munich, Nice, Rennes, Rotterdam, Saragosse, Stuttgart, Tours, Turin, Zurich",
      "image": "depuis-bordeaux"
     },
     {
      "mode": "direct",
-     "direct": 7,
+     "direct": 8,
      "other": 0,
-     "lines": 7,
+     "lines": 8,
      "title": "Trains directs au départ de Bordeaux",
-     "alt": "Carte des trains directs au départ de Bordeaux : Lille, Marseille, Montpellier, Nantes, Paris, Strasbourg, Toulouse",
+     "alt": "Carte des trains directs au départ de Bordeaux : Biarritz, Lille, Marseille, Montpellier, Nantes, Paris, Strasbourg, Toulouse",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 2,
-     "other": 0,
-     "lines": 2,
+     "direct": 3,
+     "other": 1,
+     "lines": 5,
      "title": "À moins de 3 heures de Bordeaux",
-     "alt": "Carte des à moins de 3 heures de Bordeaux : Paris, Toulouse",
+     "alt": "Carte des à moins de 3 heures de Bordeaux : Biarritz, Paris, Toulouse, Tours",
      "image": null
     }
    ],
    "dests": [
+    {
+     "name": "Tours",
+     "min": 106,
+     "direct": false,
+     "id": "station:8757100"
+    },
+    {
+     "name": "Biarritz",
+     "min": 117,
+     "direct": true,
+     "id": "station:8767340"
+    },
     {
      "name": "Paris",
      "min": 128,
@@ -1094,6 +1921,12 @@
      "id": "city:Q239"
     },
     {
+     "name": "Dijon",
+     "min": 281,
+     "direct": false,
+     "id": "city:Q7003"
+    },
+    {
      "name": "Montpellier",
      "min": 282,
      "direct": true,
@@ -1107,6 +1940,18 @@
      "id": "city:Q648"
     },
     {
+     "name": "Anvers",
+     "min": 312,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
+     "name": "Liège",
+     "min": 323,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
      "name": "Strasbourg",
      "min": 336,
      "direct": true,
@@ -1114,10 +1959,52 @@
      "slug": "bordeaux-strasbourg"
     },
     {
+     "name": "Avignon",
+     "min": 339,
+     "direct": false,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Luxembourg",
+     "min": 339,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 347,
+     "direct": false,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "Grenoble",
+     "min": 361,
+     "direct": false,
+     "id": "city:Q1289"
+    },
+    {
+     "name": "Bâle",
+     "min": 371,
+     "direct": false,
+     "id": "city:Q78"
+    },
+    {
+     "name": "Brest",
+     "min": 373,
+     "direct": false,
+     "id": "station:8747400"
+    },
+    {
      "name": "Londres",
      "min": 373,
      "direct": false,
      "id": "city:Q84"
+    },
+    {
+     "name": "Genève",
+     "min": 384,
+     "direct": false,
+     "id": "city:Q71"
     },
     {
      "name": "Barcelone",
@@ -1132,16 +2019,70 @@
      "id": "city:Q23482"
     },
     {
+     "name": "Stuttgart",
+     "min": 387,
+     "direct": false,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Cologne",
+     "min": 389,
+     "direct": false,
+     "id": "city:Q365"
+    },
+    {
+     "name": "Gand",
+     "min": 389,
+     "direct": false,
+     "id": "city:Q1296"
+    },
+    {
      "name": "Amsterdam",
      "min": 395,
      "direct": false,
      "id": "city:Q727"
     },
     {
+     "name": "Annecy",
+     "min": 403,
+     "direct": false,
+     "id": "city:Q50189"
+    },
+    {
+     "name": "Lausanne",
+     "min": 413,
+     "direct": false,
+     "id": "city:Q807"
+    },
+    {
+     "name": "Düsseldorf",
+     "min": 415,
+     "direct": false,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 429,
+     "direct": false,
+     "id": "city:Q1794"
+    },
+    {
      "name": "Zurich",
      "min": 434,
      "direct": false,
      "id": "city:Q72"
+    },
+    {
+     "name": "Saragosse",
+     "min": 495,
+     "direct": false,
+     "id": "city:Q10305"
+    },
+    {
+     "name": "Turin",
+     "min": 509,
+     "direct": false,
+     "id": "city:Q495"
     },
     {
      "name": "Nice",
@@ -1152,7 +2093,7 @@
     },
     {
      "name": "Munich",
-     "min": 540,
+     "min": 549,
      "direct": false,
      "id": "city:Q1726"
     },
@@ -1187,12 +2128,12 @@
    "name": "Marseille",
    "slug": "marseille",
    "id": "city:Q23482",
-   "x": 889.2,
-   "y": 849.3,
+   "x": 862.9,
+   "y": 850.0,
    "label": [
     "start",
-    899.2,
-    854.5
+    872.9,
+    855.2
    ],
    "maps": [
     {
@@ -1392,12 +2333,12 @@
    "name": "Lille",
    "slug": "lille",
    "id": "city:Q648",
-   "x": 839.7,
-   "y": 491.2,
+   "x": 813.5,
+   "y": 492.8,
    "label": [
     "end",
-    829.7,
-    496.4
+    803.5,
+    498.1
    ],
    "maps": [
     {
@@ -1671,12 +2612,12 @@
    "name": "Toulouse",
    "slug": "toulouse",
    "id": "city:Q7880",
-   "x": 753.3,
-   "y": 822.7,
+   "x": 727.3,
+   "y": 823.5,
    "label": [
     "end",
-    743.3,
-    827.9
+    717.3,
+    828.7
    ],
    "maps": [
     {
@@ -1855,12 +2796,12 @@
    "name": "Nantes",
    "slug": "nantes",
    "id": "city:Q12191",
-   "x": 675.1,
-   "y": 636.6,
+   "x": 649.3,
+   "y": 637.9,
    "label": [
     "end",
-    665.1,
-    641.9
+    639.3,
+    643.1
    ],
    "maps": [
     {
@@ -2023,12 +2964,12 @@
    "name": "Strasbourg",
    "slug": "strasbourg",
    "id": "city:Q6602",
-   "x": 979.8,
-   "y": 599.1,
+   "x": 953.3,
+   "y": 600.5,
    "label": [
-    "start",
-    989.8,
-    604.4
+    "end",
+    943.3,
+    605.7
    ],
    "maps": [
     {
@@ -2214,12 +3155,12 @@
    "name": "Montpellier",
    "slug": "montpellier",
    "id": "city:Q6441",
-   "x": 837.8,
-   "y": 830.5,
+   "x": 811.7,
+   "y": 831.3,
    "label": [
-    "middle",
-    837.8,
-    818.5
+    "end",
+    798.4,
+    853.6
    ],
    "maps": [
     {
@@ -2404,12 +3345,12 @@
    "name": "Nice",
    "slug": "nice",
    "id": "city:Q33959",
-   "x": 956.2,
-   "y": 833.0,
+   "x": 929.7,
+   "y": 833.7,
    "label": [
     "middle",
-    956.2,
-    821.0
+    929.7,
+    821.7
    ],
    "maps": [
     {
@@ -2581,43 +3522,61 @@
    "name": "Madrid",
    "slug": "madrid",
    "id": "city:Q2807",
-   "x": 550.2,
-   "y": 948.0,
+   "x": 524.7,
+   "y": 948.5,
    "label": [
     "start",
-    560.2,
-    953.3
+    534.7,
+    953.7
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 6,
-     "other": 10,
-     "lines": 24,
+     "direct": 11,
+     "other": 13,
+     "lines": 34,
      "title": "Trains au départ de Madrid",
-     "alt": "Carte des trains au départ de Madrid : Barcelone, Bilbao, Malaga, Marseille, Montpellier, Séville, Bordeaux, Bruxelles, Lille, Lyon, Nice, Paris, Porto, Rennes, Strasbourg, Toulouse",
+     "alt": "Carte des trains au départ de Madrid : Alicante, Avignon, Barcelone, Bilbao, Cordoue, Grenade, Malaga, Marseille, Montpellier, Saragosse, Séville, Bordeaux, Bruxelles, Dijon, Francfort-sur-le-Main, Lille, Luxembourg, Lyon, Nice, Paris, Porto, Rennes, Strasbourg, Toulouse",
      "image": "depuis-madrid"
     },
     {
      "mode": "direct",
-     "direct": 6,
+     "direct": 11,
      "other": 0,
-     "lines": 9,
+     "lines": 17,
      "title": "Trains directs au départ de Madrid",
-     "alt": "Carte des trains directs au départ de Madrid : Barcelone, Bilbao, Malaga, Marseille, Montpellier, Séville",
+     "alt": "Carte des trains directs au départ de Madrid : Alicante, Avignon, Barcelone, Bilbao, Cordoue, Grenade, Malaga, Marseille, Montpellier, Saragosse, Séville",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 2,
+     "direct": 5,
      "other": 0,
-     "lines": 4,
+     "lines": 10,
      "title": "À moins de 3 heures de Madrid",
-     "alt": "Carte des à moins de 3 heures de Madrid : Malaga, Séville",
+     "alt": "Carte des à moins de 3 heures de Madrid : Alicante, Cordoue, Malaga, Saragosse, Séville",
      "image": null
     }
    ],
    "dests": [
+    {
+     "name": "Saragosse",
+     "min": 95,
+     "direct": true,
+     "id": "city:Q10305"
+    },
+    {
+     "name": "Cordoue",
+     "min": 104,
+     "direct": true,
+     "id": "city:Q5818"
+    },
+    {
+     "name": "Alicante",
+     "min": 142,
+     "direct": true,
+     "id": "city:Q11959"
+    },
     {
      "name": "Séville",
      "min": 158,
@@ -2640,6 +3599,12 @@
      "slug": "madrid-barcelone"
     },
     {
+     "name": "Grenade",
+     "min": 203,
+     "direct": true,
+     "id": "station:7105000"
+    },
+    {
      "name": "Bilbao",
      "min": 310,
      "direct": true,
@@ -2656,6 +3621,12 @@
      "min": 463,
      "direct": false,
      "id": "city:Q7880"
+    },
+    {
+     "name": "Avignon",
+     "min": 482,
+     "direct": true,
+     "id": "city:Q6397"
     },
     {
      "name": "Marseille",
@@ -2681,6 +3652,12 @@
      "min": 651,
      "direct": false,
      "id": "city:Q90"
+    },
+    {
+     "name": "Dijon",
+     "min": 1267,
+     "direct": false,
+     "id": "city:Q7003"
     },
     {
      "name": "Lille",
@@ -2713,6 +3690,18 @@
      "id": "city:Q33959"
     },
     {
+     "name": "Luxembourg",
+     "min": 1525,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 1630,
+     "direct": false,
+     "id": "city:Q1794"
+    },
+    {
      "name": "Rennes",
      "min": 1901,
      "direct": false,
@@ -2725,39 +3714,39 @@
    "name": "Berlin",
    "slug": "berlin",
    "id": "city:Q64",
-   "x": 1150.6,
-   "y": 408.0,
+   "x": 1123.6,
+   "y": 409.8,
    "label": [
     "start",
-    1160.6,
-    413.3
+    1133.6,
+    415.1
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 5,
-     "other": 14,
-     "lines": 30,
+     "direct": 21,
+     "other": 35,
+     "lines": 81,
      "title": "Trains au départ de Berlin",
-     "alt": "Carte des trains au départ de Berlin : Amsterdam, Cracovie, Hambourg, Munich, Prague, Bruxelles, Budapest, Copenhague, Lille, Londres, Lyon, Marseille, Milan, Paris, Rome, Strasbourg, Varsovie, Vienne, Zurich",
+     "alt": "Carte des trains au départ de Berlin : Amsterdam, Bratislava, Brno, Budapest, Bâle, Cologne, Dresde, Düsseldorf, Francfort-sur-le-Main, Gdańsk, Hambourg, Hanovre, Innsbruck, La Haye, Leipzig, Munich, Nuremberg, Poznań, Prague, Stuttgart, Wrocław, Anvers, Avignon, Berne, Bologne, Bruges, Bruxelles, Brême, Copenhague, Dijon, Florence, Gand, Graz, Košice, Lille, Linz, Liège, Ljubljana, Londres, Lucerne, Lugano, Luxembourg, Lyon, Marseille, Milan, Ostrava, Paris, Rotterdam, Salzbourg, Strasbourg, Trente, Utrecht, Vienne, Villach, Vérone, Zurich",
      "image": "depuis-berlin"
     },
     {
      "mode": "direct",
-     "direct": 5,
+     "direct": 21,
      "other": 0,
-     "lines": 9,
+     "lines": 40,
      "title": "Trains directs au départ de Berlin",
-     "alt": "Carte des trains directs au départ de Berlin : Amsterdam, Cracovie, Hambourg, Munich, Prague",
+     "alt": "Carte des trains directs au départ de Berlin : Amsterdam, Bratislava, Brno, Budapest, Bâle, Cologne, Dresde, Düsseldorf, Francfort-sur-le-Main, Gdańsk, Hambourg, Hanovre, Innsbruck, La Haye, Leipzig, Munich, Nuremberg, Poznań, Prague, Stuttgart, Wrocław",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 1,
-     "other": 0,
-     "lines": 4,
+     "direct": 6,
+     "other": 1,
+     "lines": 14,
      "title": "À moins de 3 heures de Berlin",
-     "alt": "Carte des à moins de 3 heures de Berlin : Hambourg",
+     "alt": "Carte des à moins de 3 heures de Berlin : Dresde, Hambourg, Hanovre, Leipzig, Nuremberg, Poznań, Brême",
      "image": null
     },
     {
@@ -2766,11 +3755,23 @@
      "other": 0,
      "lines": 9,
      "title": "Trains de nuit au départ de Berlin",
-     "alt": "Carte des trains de nuit au départ de Berlin : Przemyśl Główny, Munich, Guntzbourg, Bâle, Norrköping, Bruxelles, Paris, Francfort-sur-le-Main, Břeclav",
+     "alt": "Carte des trains de nuit au départ de Berlin : Przemyśl Główny, Przemyśl, Munich, Guntzbourg, Bâle, Norrköping, Anvers, Paris, Břeclav",
      "image": "depuis-berlin-trains-de-nuit"
     }
    ],
    "dests": [
+    {
+     "name": "Leipzig",
+     "min": 67,
+     "direct": true,
+     "id": "city:Q2079"
+    },
+    {
+     "name": "Dresde",
+     "min": 80,
+     "direct": true,
+     "id": "city:Q1731"
+    },
     {
      "name": "Hambourg",
      "min": 94,
@@ -2779,11 +3780,47 @@
      "slug": "berlin-hambourg"
     },
     {
+     "name": "Poznań",
+     "min": 154,
+     "direct": true,
+     "id": "city:Q268"
+    },
+    {
+     "name": "Nuremberg",
+     "min": 155,
+     "direct": true,
+     "id": "city:Q2090"
+    },
+    {
+     "name": "Brême",
+     "min": 167,
+     "direct": false,
+     "id": "city:Q24879"
+    },
+    {
+     "name": "Hanovre",
+     "min": 169,
+     "direct": true,
+     "id": "city:Q1715"
+    },
+    {
      "name": "Prague",
-     "min": 231,
+     "min": 218,
      "direct": true,
      "id": "city:Q1085",
      "slug": "berlin-prague"
+    },
+    {
+     "name": "Wrocław",
+     "min": 235,
+     "direct": true,
+     "id": "city:Q1799"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 236,
+     "direct": true,
+     "id": "city:Q1794"
     },
     {
      "name": "Munich",
@@ -2793,10 +3830,52 @@
      "slug": "berlin-munich"
     },
     {
+     "name": "Stuttgart",
+     "min": 277,
+     "direct": true,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Düsseldorf",
+     "min": 320,
+     "direct": true,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Cologne",
+     "min": 327,
+     "direct": true,
+     "id": "city:Q365"
+    },
+    {
+     "name": "Gdańsk",
+     "min": 327,
+     "direct": true,
+     "id": "city:Q1792"
+    },
+    {
      "name": "Strasbourg",
      "min": 365,
      "direct": false,
      "id": "city:Q6602"
+    },
+    {
+     "name": "Utrecht",
+     "min": 394,
+     "direct": false,
+     "id": "city:Q39297398"
+    },
+    {
+     "name": "Brno",
+     "min": 397,
+     "direct": true,
+     "id": "city:Q14960"
+    },
+    {
+     "name": "Salzbourg",
+     "min": 398,
+     "direct": false,
+     "id": "city:Q34713"
     },
     {
      "name": "Amsterdam",
@@ -2805,10 +3884,10 @@
      "id": "city:Q727"
     },
     {
-     "name": "Cracovie",
-     "min": 402,
+     "name": "Bâle",
+     "min": 413,
      "direct": true,
-     "id": "station:TL17584"
+     "id": "city:Q78"
     },
     {
      "name": "Copenhague",
@@ -2817,11 +3896,35 @@
      "id": "station:8600626"
     },
     {
+     "name": "Liège",
+     "min": 417,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
+     "name": "Innsbruck",
+     "min": 435,
+     "direct": true,
+     "id": "city:Q1735"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 449,
+     "direct": false,
+     "id": "city:Q34370"
+    },
+    {
      "name": "Bruxelles",
-     "min": 465,
+     "min": 460,
      "direct": false,
      "id": "city:Q239",
      "slug": "berlin-bruxelles"
+    },
+    {
+     "name": "Ostrava",
+     "min": 464,
+     "direct": false,
+     "id": "city:Q8385"
     },
     {
      "name": "Paris",
@@ -2830,10 +3933,40 @@
      "id": "city:Q90"
     },
     {
+     "name": "Berne",
+     "min": 493,
+     "direct": false,
+     "id": "city:Q70"
+    },
+    {
      "name": "Zurich",
      "min": 497,
      "direct": false,
      "id": "city:Q72"
+    },
+    {
+     "name": "Anvers",
+     "min": 499,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
+     "name": "Lucerne",
+     "min": 502,
+     "direct": false,
+     "id": "city:Q4191"
+    },
+    {
+     "name": "Bratislava",
+     "min": 505,
+     "direct": true,
+     "id": "city:Q1780"
+    },
+    {
+     "name": "Linz",
+     "min": 540,
+     "direct": false,
+     "id": "city:Q41329"
     },
     {
      "name": "Vienne",
@@ -2842,11 +3975,22 @@
      "id": "city:Q1741"
     },
     {
-     "name": "Varsovie",
-     "min": 562,
+     "name": "Dijon",
+     "min": 555,
      "direct": false,
-     "id": "station:5100066",
-     "slug": "berlin-varsovie"
+     "id": "city:Q7003"
+    },
+    {
+     "name": "La Haye",
+     "min": 562,
+     "direct": true,
+     "id": "city:Q36600"
+    },
+    {
+     "name": "Villach",
+     "min": 580,
+     "direct": false,
+     "id": "city:Q483522"
     },
     {
      "name": "Lyon",
@@ -2855,16 +3999,58 @@
      "id": "city:Q456"
     },
     {
-     "name": "Budapest",
-     "min": 724,
+     "name": "Trente",
+     "min": 625,
      "direct": false,
+     "id": "city:Q3376"
+    },
+    {
+     "name": "Budapest",
+     "min": 651,
+     "direct": true,
      "id": "city:Q1781"
+    },
+    {
+     "name": "Graz",
+     "min": 673,
+     "direct": false,
+     "id": "city:Q13298"
+    },
+    {
+     "name": "Lugano",
+     "min": 675,
+     "direct": false,
+     "id": "city:Q7024"
+    },
+    {
+     "name": "Vérone",
+     "min": 684,
+     "direct": false,
+     "id": "city:Q2028"
+    },
+    {
+     "name": "Avignon",
+     "min": 694,
+     "direct": false,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Gand",
+     "min": 727,
+     "direct": false,
+     "id": "city:Q1296"
     },
     {
      "name": "Marseille",
      "min": 733,
      "direct": false,
      "id": "city:Q23482"
+    },
+    {
+     "name": "Bruges",
+     "min": 764,
+     "direct": false,
+     "id": "city:Q12994"
     },
     {
      "name": "Milan",
@@ -2879,10 +4065,34 @@
      "id": "city:Q648"
     },
     {
-     "name": "Rome",
-     "min": 1162,
+     "name": "Bologne",
+     "min": 895,
      "direct": false,
-     "id": "city:Q220"
+     "id": "city:Q1891"
+    },
+    {
+     "name": "Luxembourg",
+     "min": 958,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Florence",
+     "min": 965,
+     "direct": false,
+     "id": "city:Q2044"
+    },
+    {
+     "name": "Ljubljana",
+     "min": 1024,
+     "direct": false,
+     "id": "station:7942300"
+    },
+    {
+     "name": "Košice",
+     "min": 1055,
+     "direct": false,
+     "id": "city:Q25409"
     },
     {
      "name": "Londres",
@@ -2897,39 +4107,39 @@
    "name": "Milan",
    "slug": "milan",
    "id": "city:Q490",
-   "x": 1024.1,
-   "y": 749.6,
+   "x": 997.4,
+   "y": 750.6,
    "label": [
-    "start",
-    1034.1,
-    754.9
+    "end",
+    987.4,
+    755.8
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 8,
-     "other": 19,
-     "lines": 34,
+     "direct": 23,
+     "other": 42,
+     "lines": 82,
      "title": "Trains au départ de Milan",
-     "alt": "Carte des trains au départ de Milan : Bari, Lyon, Naples, Palerme, Paris, Rome, Venise, Zurich, Amsterdam, Angers, Barcelone, Berlin, Bordeaux, Bruxelles, Budapest, Hambourg, Lille, Londres, Marseille, Montpellier, Munich, Nantes, Nice, Rennes, Strasbourg, Toulouse, Vienne",
+     "alt": "Carte des trains au départ de Milan : Bari, Berne, Bologne, Bâle, Florence, Francfort-sur-le-Main, Genève, Gênes, Lausanne, Lucerne, Lugano, Lyon, Naples, Palerme, Paris, Pise, Rome, Trente, Trieste, Turin, Venise, Vérone, Zurich, Amsterdam, Angers, Annecy, Anvers, Avignon, Barcelone, Berlin, Biarritz, Bordeaux, Brest, Bruxelles, Brême, Cologne, Dijon, Dresde, Düsseldorf, Graz, Grenoble, Hambourg, Hanovre, Innsbruck, Leipzig, Lille, Liège, Londres, Luxembourg, Marseille, Montpellier, Munich, Nantes, Nice, Nuremberg, Rennes, Rotterdam, Salzbourg, Strasbourg, Stuttgart, Toulouse, Tours, Utrecht, Vienne, Villach",
      "image": "depuis-milan"
     },
     {
      "mode": "direct",
-     "direct": 8,
+     "direct": 23,
      "other": 0,
-     "lines": 12,
+     "lines": 37,
      "title": "Trains directs au départ de Milan",
-     "alt": "Carte des trains directs au départ de Milan : Bari, Lyon, Naples, Palerme, Paris, Rome, Venise, Zurich",
+     "alt": "Carte des trains directs au départ de Milan : Bari, Berne, Bologne, Bâle, Florence, Francfort-sur-le-Main, Genève, Gênes, Lausanne, Lucerne, Lugano, Lyon, Naples, Palerme, Paris, Pise, Rome, Trente, Trieste, Turin, Venise, Vérone, Zurich",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 2,
+     "direct": 9,
      "other": 0,
-     "lines": 4,
+     "lines": 20,
      "title": "À moins de 3 heures de Milan",
-     "alt": "Carte des à moins de 3 heures de Milan : Rome, Venise",
+     "alt": "Carte des à moins de 3 heures de Milan : Bologne, Florence, Gênes, Lugano, Rome, Trente, Turin, Venise, Vérone",
      "image": null
     },
     {
@@ -2944,11 +4154,53 @@
    ],
    "dests": [
     {
+     "name": "Turin",
+     "min": 44,
+     "direct": true,
+     "id": "city:Q495"
+    },
+    {
+     "name": "Bologne",
+     "min": 54,
+     "direct": true,
+     "id": "city:Q1891"
+    },
+    {
+     "name": "Vérone",
+     "min": 70,
+     "direct": true,
+     "id": "city:Q2028"
+    },
+    {
+     "name": "Lugano",
+     "min": 75,
+     "direct": true,
+     "id": "city:Q7024"
+    },
+    {
+     "name": "Gênes",
+     "min": 78,
+     "direct": true,
+     "id": "city:Q1449"
+    },
+    {
+     "name": "Florence",
+     "min": 104,
+     "direct": true,
+     "id": "city:Q2044"
+    },
+    {
      "name": "Venise",
      "min": 133,
      "direct": true,
      "id": "city:Q641",
      "slug": "milan-venise"
+    },
+    {
+     "name": "Trente",
+     "min": 150,
+     "direct": true,
+     "id": "city:Q3376"
     },
     {
      "name": "Rome",
@@ -2957,10 +4209,46 @@
      "id": "city:Q220"
     },
     {
+     "name": "Berne",
+     "min": 195,
+     "direct": true,
+     "id": "city:Q70"
+    },
+    {
      "name": "Zurich",
      "min": 197,
      "direct": true,
      "id": "city:Q72"
+    },
+    {
+     "name": "Lucerne",
+     "min": 211,
+     "direct": true,
+     "id": "city:Q4191"
+    },
+    {
+     "name": "Lausanne",
+     "min": 218,
+     "direct": true,
+     "id": "city:Q807"
+    },
+    {
+     "name": "Pise",
+     "min": 234,
+     "direct": true,
+     "id": "city:Q13375"
+    },
+    {
+     "name": "Trieste",
+     "min": 242,
+     "direct": true,
+     "id": "city:Q546"
+    },
+    {
+     "name": "Bâle",
+     "min": 256,
+     "direct": true,
+     "id": "city:Q78"
     },
     {
      "name": "Naples",
@@ -2969,10 +4257,28 @@
      "id": "city:Q2634"
     },
     {
+     "name": "Genève",
+     "min": 261,
+     "direct": true,
+     "id": "city:Q71"
+    },
+    {
+     "name": "Grenoble",
+     "min": 268,
+     "direct": false,
+     "id": "city:Q1289"
+    },
+    {
      "name": "Lyon",
      "min": 279,
      "direct": true,
      "id": "city:Q456"
+    },
+    {
+     "name": "Annecy",
+     "min": 292,
+     "direct": false,
+     "id": "city:Q50189"
     },
     {
      "name": "Nice",
@@ -2985,6 +4291,24 @@
      "min": 358,
      "direct": false,
      "id": "city:Q6602"
+    },
+    {
+     "name": "Dijon",
+     "min": 374,
+     "direct": false,
+     "id": "city:Q7003"
+    },
+    {
+     "name": "Avignon",
+     "min": 378,
+     "direct": false,
+     "id": "city:Q6397"
+    },
+    {
+     "name": "Stuttgart",
+     "min": 382,
+     "direct": false,
+     "id": "city:Q1022"
     },
     {
      "name": "Bari",
@@ -3005,16 +4329,40 @@
      "id": "city:Q23482"
     },
     {
+     "name": "Villach",
+     "min": 435,
+     "direct": false,
+     "id": "city:Q483522"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 454,
+     "direct": true,
+     "id": "city:Q1794"
+    },
+    {
      "name": "Montpellier",
      "min": 457,
      "direct": false,
      "id": "city:Q6441"
     },
     {
+     "name": "Innsbruck",
+     "min": 464,
+     "direct": false,
+     "id": "city:Q1735"
+    },
+    {
      "name": "Munich",
      "min": 474,
      "direct": false,
      "id": "city:Q1726"
+    },
+    {
+     "name": "Cologne",
+     "min": 534,
+     "direct": false,
+     "id": "city:Q365"
     },
     {
      "name": "Rennes",
@@ -3029,8 +4377,20 @@
      "id": "city:Q239"
     },
     {
+     "name": "Düsseldorf",
+     "min": 562,
+     "direct": false,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Graz",
+     "min": 566,
+     "direct": false,
+     "id": "city:Q13298"
+    },
+    {
      "name": "Lille",
-     "min": 572,
+     "min": 573,
      "direct": false,
      "id": "city:Q648"
     },
@@ -3047,10 +4407,22 @@
      "id": "city:Q7880"
     },
     {
+     "name": "Anvers",
+     "min": 602,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
      "name": "Bordeaux",
      "min": 614,
      "direct": false,
      "id": "city:Q1479"
+    },
+    {
+     "name": "Salzbourg",
+     "min": 618,
+     "direct": false,
+     "id": "city:Q34713"
     },
     {
      "name": "Nantes",
@@ -3059,10 +4431,34 @@
      "id": "city:Q12191"
     },
     {
+     "name": "Nuremberg",
+     "min": 628,
+     "direct": false,
+     "id": "city:Q2090"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 637,
+     "direct": false,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "Hanovre",
+     "min": 655,
+     "direct": false,
+     "id": "city:Q1715"
+    },
+    {
      "name": "Londres",
      "min": 665,
      "direct": false,
      "id": "city:Q84"
+    },
+    {
+     "name": "Leipzig",
+     "min": 681,
+     "direct": false,
+     "id": "city:Q2079"
     },
     {
      "name": "Amsterdam",
@@ -3071,10 +4467,40 @@
      "id": "city:Q727"
     },
     {
+     "name": "Liège",
+     "min": 693,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
+     "name": "Tours",
+     "min": 696,
+     "direct": false,
+     "id": "station:8757100"
+    },
+    {
+     "name": "Utrecht",
+     "min": 709,
+     "direct": false,
+     "id": "city:Q39297398"
+    },
+    {
+     "name": "Brême",
+     "min": 724,
+     "direct": false,
+     "id": "city:Q24879"
+    },
+    {
      "name": "Berlin",
      "min": 727,
      "direct": false,
      "id": "city:Q64"
+    },
+    {
+     "name": "Brest",
+     "min": 734,
+     "direct": false,
+     "id": "station:8747400"
     },
     {
      "name": "Hambourg",
@@ -3089,22 +4515,34 @@
      "id": "city:Q1741"
     },
     {
+     "name": "Dresde",
+     "min": 748,
+     "direct": false,
+     "id": "city:Q1731"
+    },
+    {
      "name": "Barcelone",
      "min": 778,
      "direct": false,
      "id": "city:Q1492"
     },
     {
+     "name": "Luxembourg",
+     "min": 808,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Biarritz",
+     "min": 832,
+     "direct": false,
+     "id": "station:8767340"
+    },
+    {
      "name": "Palerme",
      "min": 1245,
      "direct": true,
      "id": "city:Q2656"
-    },
-    {
-     "name": "Budapest",
-     "min": 1492,
-     "direct": false,
-     "id": "city:Q1781"
     }
    ],
    "date": "2026-11-17"
@@ -3113,12 +4551,12 @@
    "name": "Édimbourg",
    "slug": "edimbourg",
    "id": "city:Q23436",
-   "x": 697.6,
-   "y": 212.9,
+   "x": 671.8,
+   "y": 215.2,
    "label": [
     "start",
-    707.6,
-    218.1
+    681.8,
+    220.4
    ],
    "maps": [
     {
@@ -3289,12 +4727,12 @@
    "name": "Rome",
    "slug": "rome",
    "id": "city:Q220",
-   "x": 1140.7,
-   "y": 920.2,
+   "x": 1113.7,
+   "y": 920.7,
    "label": [
     "start",
-    1150.7,
-    925.5
+    1123.7,
+    926.0
    ],
    "maps": [
     {
@@ -3441,43 +4879,49 @@
    "name": "Porto",
    "slug": "porto",
    "id": "city:Q36433",
-   "x": 382.0,
-   "y": 876.0,
+   "x": 357.0,
+   "y": 876.7,
    "label": [
     "start",
-    392.0,
-    881.3
+    367.0,
+    881.9
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 1,
-     "other": 2,
-     "lines": 4,
+     "direct": 3,
+     "other": 3,
+     "lines": 7,
      "title": "Trains au départ de Porto",
-     "alt": "Carte des trains au départ de Porto : Lisbonne, Barcelone, Madrid",
+     "alt": "Carte des trains au départ de Porto : Coimbra, Faro, Lisbonne, Barcelone, Madrid, Saragosse",
      "image": "depuis-porto"
     },
     {
      "mode": "direct",
-     "direct": 1,
+     "direct": 3,
      "other": 0,
-     "lines": 1,
+     "lines": 3,
      "title": "Trains directs au départ de Porto",
-     "alt": "Carte des trains directs au départ de Porto : Lisbonne",
+     "alt": "Carte des trains directs au départ de Porto : Coimbra, Faro, Lisbonne",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 1,
+     "direct": 2,
      "other": 0,
-     "lines": 1,
+     "lines": 2,
      "title": "À moins de 3 heures de Porto",
-     "alt": "Carte des à moins de 3 heures de Porto : Lisbonne",
+     "alt": "Carte des à moins de 3 heures de Porto : Coimbra, Lisbonne",
      "image": null
     }
    ],
    "dests": [
+    {
+     "name": "Coimbra",
+     "min": 61,
+     "direct": true,
+     "id": "city:Q45412"
+    },
     {
      "name": "Lisbonne",
      "min": 162,
@@ -3486,10 +4930,22 @@
      "slug": "porto-lisbonne"
     },
     {
+     "name": "Faro",
+     "min": 343,
+     "direct": true,
+     "id": "city:Q159457"
+    },
+    {
      "name": "Madrid",
      "min": 507,
      "direct": false,
      "id": "city:Q2807"
+    },
+    {
+     "name": "Saragosse",
+     "min": 1393,
+     "direct": false,
+     "id": "city:Q10305"
     },
     {
      "name": "Barcelone",
@@ -3504,48 +4960,60 @@
    "name": "Lisbonne",
    "slug": "lisbonne",
    "id": "city:Q597",
-   "x": 336.9,
-   "y": 986.1,
+   "x": 312.0,
+   "y": 986.4,
    "label": [
     "start",
-    346.9,
-    991.3
+    322.0,
+    991.7
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 1,
+     "direct": 3,
      "other": 0,
-     "lines": 1,
+     "lines": 3,
      "title": "Trains au départ de Lisbonne",
-     "alt": "Carte des trains au départ de Lisbonne : Porto",
+     "alt": "Carte des trains au départ de Lisbonne : Coimbra, Faro, Porto",
      "image": "depuis-lisbonne"
     },
     {
      "mode": "direct",
-     "direct": 1,
+     "direct": 3,
      "other": 0,
-     "lines": 1,
+     "lines": 3,
      "title": "Trains directs au départ de Lisbonne",
-     "alt": "Carte des trains directs au départ de Lisbonne : Porto",
+     "alt": "Carte des trains directs au départ de Lisbonne : Coimbra, Faro, Porto",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 1,
+     "direct": 3,
      "other": 0,
-     "lines": 1,
+     "lines": 3,
      "title": "À moins de 3 heures de Lisbonne",
-     "alt": "Carte des à moins de 3 heures de Lisbonne : Porto",
+     "alt": "Carte des à moins de 3 heures de Lisbonne : Coimbra, Faro, Porto",
      "image": null
     }
    ],
    "dests": [
     {
+     "name": "Coimbra",
+     "min": 96,
+     "direct": true,
+     "id": "city:Q45412"
+    },
+    {
      "name": "Porto",
      "min": 159,
      "direct": true,
      "id": "city:Q36433"
+    },
+    {
+     "name": "Faro",
+     "min": 172,
+     "direct": true,
+     "id": "city:Q159457"
     }
    ],
    "date": "2026-11-17"
@@ -3554,39 +5022,39 @@
    "name": "Amsterdam",
    "slug": "amsterdam",
    "id": "city:Q727",
-   "x": 901.1,
-   "y": 412.3,
+   "x": 874.7,
+   "y": 414.1,
    "label": [
-    "start",
-    911.1,
-    417.6
+    "middle",
+    874.7,
+    402.1
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 9,
-     "other": 33,
-     "lines": 44,
+     "direct": 22,
+     "other": 70,
+     "lines": 102,
      "title": "Trains au départ de Amsterdam",
-     "alt": "Carte des trains au départ de Amsterdam : Berlin, Bruxelles, Hambourg, Lille, Londres, Munich, Paris, Vienne, Zurich, Angers, Barcelone, Bath, Birmingham, Bordeaux, Brighton, Bristol, Budapest, Cambridge, Cracovie, Glasgow, Inverness, Leeds, Liverpool, Lyon, Manchester, Marseille, Milan, Montpellier, Nantes, Nice, Nottingham, Oxford, Plymouth, Prague, Rennes, Rome, Sheffield, Strasbourg, Toulouse, Venise, York, Édimbourg",
+     "alt": "Carte des trains au départ de Amsterdam : Anvers, Berlin, Bruxelles, Bâle, Cologne, Düsseldorf, Francfort-sur-le-Main, Hambourg, Hanovre, Innsbruck, La Haye, Lille, Londres, Munich, Nuremberg, Paris, Rotterdam, Salzbourg, Stuttgart, Utrecht, Vienne, Zurich, Aberdeen, Angers, Annecy, Avignon, Barcelone, Bath, Berne, Biarritz, Birmingham, Bologne, Bordeaux, Bratislava, Brest, Brighton, Bristol, Brno, Bruges, Brême, Budapest, Cambridge, Cardiff, Debrecen, Dijon, Dresde, Florence, Gand, Gdańsk, Genève, Glasgow, Graz, Grenoble, Gênes, Inverness, Lausanne, Leeds, Leipzig, Linz, Liverpool, Liège, Ljubljana, Lucerne, Lugano, Luxembourg, Lyon, Manchester, Marseille, Milan, Montpellier, Nantes, Nice, Nottingham, Ostrava, Oxford, Plymouth, Poznań, Prague, Rennes, Rome, Sheffield, Strasbourg, Toulouse, Tours, Turin, Venise, Villach, Vérone, Wrocław, York, Zagreb, Édimbourg",
      "image": "depuis-amsterdam"
     },
     {
      "mode": "direct",
-     "direct": 9,
+     "direct": 22,
      "other": 0,
-     "lines": 11,
+     "lines": 30,
      "title": "Trains directs au départ de Amsterdam",
-     "alt": "Carte des trains directs au départ de Amsterdam : Berlin, Bruxelles, Hambourg, Lille, Londres, Munich, Paris, Vienne, Zurich",
+     "alt": "Carte des trains directs au départ de Amsterdam : Anvers, Berlin, Bruxelles, Bâle, Cologne, Düsseldorf, Francfort-sur-le-Main, Hambourg, Hanovre, Innsbruck, La Haye, Lille, Londres, Munich, Nuremberg, Paris, Rotterdam, Salzbourg, Stuttgart, Utrecht, Vienne, Zurich",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 2,
-     "other": 0,
-     "lines": 3,
+     "direct": 8,
+     "other": 2,
+     "lines": 15,
      "title": "À moins de 3 heures de Amsterdam",
-     "alt": "Carte des à moins de 3 heures de Amsterdam : Bruxelles, Lille",
+     "alt": "Carte des à moins de 3 heures de Amsterdam : Anvers, Bruxelles, Cologne, Düsseldorf, La Haye, Lille, Rotterdam, Utrecht, Gand, Liège",
      "image": null
     },
     {
@@ -3595,16 +5063,58 @@
      "other": 0,
      "lines": 4,
      "title": "Trains de nuit au départ de Amsterdam",
-     "alt": "Carte des trains de nuit au départ de Amsterdam : Baden-Baden, Innsbruck, Vienne, Prague",
+     "alt": "Carte des trains de nuit au départ de Amsterdam : Innsbruck, Vienne, Zurich, Prague",
      "image": "depuis-amsterdam-trains-de-nuit"
     }
    ],
    "dests": [
     {
+     "name": "Utrecht",
+     "min": 16,
+     "direct": true,
+     "id": "city:Q39297398"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 34,
+     "direct": true,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "La Haye",
+     "min": 36,
+     "direct": true,
+     "id": "city:Q36600"
+    },
+    {
+     "name": "Anvers",
+     "min": 80,
+     "direct": true,
+     "id": "city:Q12892"
+    },
+    {
      "name": "Bruxelles",
      "min": 116,
      "direct": true,
      "id": "city:Q239"
+    },
+    {
+     "name": "Düsseldorf",
+     "min": 127,
+     "direct": true,
+     "id": "city:Q1718"
+    },
+    {
+     "name": "Gand",
+     "min": 150,
+     "direct": false,
+     "id": "city:Q1296"
+    },
+    {
+     "name": "Cologne",
+     "min": 153,
+     "direct": true,
+     "id": "city:Q365"
     },
     {
      "name": "Lille",
@@ -3613,10 +5123,40 @@
      "id": "city:Q648"
     },
     {
+     "name": "Liège",
+     "min": 174,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
+     "name": "Bruges",
+     "min": 196,
+     "direct": false,
+     "id": "city:Q12994"
+    },
+    {
      "name": "Paris",
      "min": 206,
      "direct": true,
      "id": "city:Q90"
+    },
+    {
+     "name": "Francfort-sur-le-Main",
+     "min": 215,
+     "direct": true,
+     "id": "city:Q1794"
+    },
+    {
+     "name": "Hanovre",
+     "min": 241,
+     "direct": true,
+     "id": "city:Q1715"
+    },
+    {
+     "name": "Brême",
+     "min": 243,
+     "direct": false,
+     "id": "city:Q24879"
     },
     {
      "name": "Londres",
@@ -3631,6 +5171,12 @@
      "id": "city:Q1055"
     },
     {
+     "name": "Stuttgart",
+     "min": 302,
+     "direct": true,
+     "id": "city:Q1022"
+    },
+    {
      "name": "Strasbourg",
      "min": 328,
      "direct": false,
@@ -3641,6 +5187,18 @@
      "min": 329,
      "direct": false,
      "id": "city:Q21713103"
+    },
+    {
+     "name": "Luxembourg",
+     "min": 335,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Tours",
+     "min": 338,
+     "direct": false,
+     "id": "station:8757100"
     },
     {
      "name": "Angers",
@@ -3683,6 +5241,12 @@
      "min": 373,
      "direct": false,
      "id": "city:Q21885994"
+    },
+    {
+     "name": "Dijon",
+     "min": 378,
+     "direct": false,
+     "id": "city:Q7003"
     },
     {
      "name": "Bristol",
@@ -3734,10 +5298,22 @@
      "id": "city:Q39121"
     },
     {
+     "name": "Cardiff",
+     "min": 417,
+     "direct": false,
+     "id": "city:Q10690"
+    },
+    {
      "name": "Sheffield",
      "min": 421,
      "direct": false,
      "id": "city:Q42448"
+    },
+    {
+     "name": "Avignon",
+     "min": 427,
+     "direct": false,
+     "id": "city:Q6397"
     },
     {
      "name": "Munich",
@@ -3764,16 +5340,70 @@
      "id": "city:Q6441"
     },
     {
+     "name": "Leipzig",
+     "min": 473,
+     "direct": false,
+     "id": "city:Q2079"
+    },
+    {
+     "name": "Grenoble",
+     "min": 483,
+     "direct": false,
+     "id": "city:Q1289"
+    },
+    {
+     "name": "Brest",
+     "min": 499,
+     "direct": false,
+     "id": "station:8747400"
+    },
+    {
+     "name": "Annecy",
+     "min": 503,
+     "direct": false,
+     "id": "city:Q50189"
+    },
+    {
+     "name": "Genève",
+     "min": 506,
+     "direct": false,
+     "id": "city:Q71"
+    },
+    {
+     "name": "Lausanne",
+     "min": 509,
+     "direct": false,
+     "id": "city:Q807"
+    },
+    {
      "name": "Plymouth",
      "min": 513,
      "direct": false,
      "id": "city:Q43382"
     },
     {
+     "name": "Nuremberg",
+     "min": 530,
+     "direct": true,
+     "id": "city:Q2090"
+    },
+    {
      "name": "Édimbourg",
      "min": 532,
      "direct": false,
      "id": "city:Q23436"
+    },
+    {
+     "name": "Dresde",
+     "min": 538,
+     "direct": false,
+     "id": "city:Q1731"
+    },
+    {
+     "name": "Biarritz",
+     "min": 547,
+     "direct": false,
+     "id": "station:8767340"
     },
     {
      "name": "Toulouse",
@@ -3786,6 +5416,24 @@
      "min": 561,
      "direct": false,
      "id": "city:Q4093"
+    },
+    {
+     "name": "Bâle",
+     "min": 596,
+     "direct": true,
+     "id": "city:Q78"
+    },
+    {
+     "name": "Turin",
+     "min": 605,
+     "direct": false,
+     "id": "city:Q495"
+    },
+    {
+     "name": "Poznań",
+     "min": 631,
+     "direct": false,
+     "id": "city:Q268"
     },
     {
      "name": "Nice",
@@ -3806,6 +5454,12 @@
      "id": "city:Q72"
     },
     {
+     "name": "Villach",
+     "min": 723,
+     "direct": false,
+     "id": "city:Q483522"
+    },
+    {
      "name": "Prague",
      "min": 736,
      "direct": false,
@@ -3818,10 +5472,70 @@
      "id": "city:Q1492"
     },
     {
+     "name": "Lucerne",
+     "min": 744,
+     "direct": false,
+     "id": "city:Q4191"
+    },
+    {
+     "name": "Berne",
+     "min": 745,
+     "direct": false,
+     "id": "city:Q70"
+    },
+    {
+     "name": "Salzbourg",
+     "min": 765,
+     "direct": true,
+     "id": "city:Q34713"
+    },
+    {
+     "name": "Linz",
+     "min": 792,
+     "direct": false,
+     "id": "city:Q41329"
+    },
+    {
+     "name": "Graz",
+     "min": 805,
+     "direct": false,
+     "id": "city:Q13298"
+    },
+    {
+     "name": "Lugano",
+     "min": 807,
+     "direct": false,
+     "id": "city:Q7024"
+    },
+    {
+     "name": "Aberdeen",
+     "min": 809,
+     "direct": false,
+     "id": "city:Q36405"
+    },
+    {
+     "name": "Gdańsk",
+     "min": 864,
+     "direct": false,
+     "id": "city:Q1792"
+    },
+    {
      "name": "Inverness",
      "min": 868,
      "direct": false,
      "id": "city:Q160493"
+    },
+    {
+     "name": "Wrocław",
+     "min": 900,
+     "direct": false,
+     "id": "city:Q1799"
+    },
+    {
+     "name": "Brno",
+     "min": 916,
+     "direct": false,
+     "id": "city:Q14960"
     },
     {
      "name": "Vienne",
@@ -3830,10 +5544,22 @@
      "id": "city:Q1741"
     },
     {
-     "name": "Cracovie",
-     "min": 994,
+     "name": "Innsbruck",
+     "min": 948,
+     "direct": true,
+     "id": "city:Q1735"
+    },
+    {
+     "name": "Vérone",
+     "min": 987,
      "direct": false,
-     "id": "station:TL17584"
+     "id": "city:Q2028"
+    },
+    {
+     "name": "Bratislava",
+     "min": 1014,
+     "direct": false,
+     "id": "city:Q1780"
     },
     {
      "name": "Venise",
@@ -3842,10 +5568,52 @@
      "id": "city:Q641"
     },
     {
+     "name": "Ostrava",
+     "min": 1095,
+     "direct": false,
+     "id": "city:Q8385"
+    },
+    {
+     "name": "Gênes",
+     "min": 1131,
+     "direct": false,
+     "id": "city:Q1449"
+    },
+    {
      "name": "Budapest",
      "min": 1141,
      "direct": false,
      "id": "city:Q1781"
+    },
+    {
+     "name": "Bologne",
+     "min": 1267,
+     "direct": false,
+     "id": "city:Q1891"
+    },
+    {
+     "name": "Florence",
+     "min": 1337,
+     "direct": false,
+     "id": "city:Q2044"
+    },
+    {
+     "name": "Debrecen",
+     "min": 1348,
+     "direct": false,
+     "id": "city:Q79880"
+    },
+    {
+     "name": "Ljubljana",
+     "min": 1359,
+     "direct": false,
+     "id": "station:7942300"
+    },
+    {
+     "name": "Zagreb",
+     "min": 1519,
+     "direct": false,
+     "id": "city:Q1435"
     },
     {
      "name": "Rome",
@@ -3860,12 +5628,12 @@
    "name": "Prague",
    "slug": "prague",
    "id": "city:Q1085",
-   "x": 1188.0,
-   "y": 523.2,
+   "x": 1160.9,
+   "y": 524.8,
    "label": [
     "start",
-    1198.0,
-    528.5
+    1170.9,
+    530.0
    ],
    "maps": [
     {
@@ -4018,12 +5786,12 @@
    "name": "Birmingham",
    "slug": "birmingham",
    "id": "city:Q20986424",
-   "x": 704.1,
-   "y": 384.0,
+   "x": 678.3,
+   "y": 385.9,
    "label": [
     "start",
-    714.1,
-    389.3
+    688.3,
+    391.2
    ],
    "maps": [
     {
@@ -4189,12 +5957,12 @@
    "name": "Leeds",
    "slug": "leeds",
    "id": "city:Q39121",
-   "x": 724.5,
-   "y": 322.9,
+   "x": 698.5,
+   "y": 325.0,
    "label": [
     "middle",
-    724.5,
-    301.9
+    698.5,
+    304.0
    ],
    "maps": [
     {
@@ -4354,12 +6122,12 @@
    "name": "York",
    "slug": "york",
    "id": "station:7082630",
-   "x": 738.3,
-   "y": 317.3,
+   "x": 712.3,
+   "y": 319.3,
    "label": [
     "start",
-    748.3,
-    322.5
+    722.3,
+    324.6
    ],
    "maps": [
     {
@@ -4518,12 +6286,12 @@
    "name": "Manchester",
    "slug": "manchester",
    "id": "city:Q21525592",
-   "x": 701.5,
-   "y": 337.8,
+   "x": 675.7,
+   "y": 339.8,
    "label": [
     "end",
-    688.2,
-    360.1
+    662.4,
+    362.1
    ],
    "maps": [
     {
@@ -4691,34 +6459,49 @@
    "name": "Barcelone",
    "slug": "barcelone",
    "id": "city:Q1492",
-   "x": 768.5,
-   "y": 931.8,
+   "x": 742.5,
+   "y": 932.3,
    "label": [
     "start",
-    778.5,
-    937.1
+    752.5,
+    937.6
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 8,
-     "other": 16,
-     "lines": 29,
+     "direct": 13,
+     "other": 34,
+     "lines": 53,
      "title": "Trains au départ de Barcelone",
-     "alt": "Carte des trains au départ de Barcelone : Bilbao, Lyon, Madrid, Malaga, Marseille, Montpellier, Paris, Séville, Amsterdam, Angers, Berlin, Bordeaux, Bruxelles, Hambourg, Lille, Londres, Milan, Nantes, Nice, Porto, Rennes, Strasbourg, Toulouse, Zurich",
+     "alt": "Carte des trains au départ de Barcelone : Alicante, Avignon, Bilbao, Cordoue, Grenade, Lyon, Madrid, Malaga, Marseille, Montpellier, Paris, Saragosse, Séville, Amsterdam, Angers, Annecy, Anvers, Berlin, Biarritz, Bordeaux, Brest, Bruxelles, Bâle, Cologne, Dijon, Düsseldorf, Francfort-sur-le-Main, Genève, Grenoble, Hambourg, Lausanne, Lille, Liège, Londres, Luxembourg, Milan, Nantes, Nice, Porto, Rennes, Rotterdam, Strasbourg, Stuttgart, Toulouse, Tours, Turin, Zurich",
      "image": "depuis-barcelone"
     },
     {
      "mode": "direct",
-     "direct": 8,
+     "direct": 13,
      "other": 0,
-     "lines": 10,
+     "lines": 16,
      "title": "Trains directs au départ de Barcelone",
-     "alt": "Carte des trains directs au départ de Barcelone : Bilbao, Lyon, Madrid, Malaga, Marseille, Montpellier, Paris, Séville",
+     "alt": "Carte des trains directs au départ de Barcelone : Alicante, Avignon, Bilbao, Cordoue, Grenade, Lyon, Madrid, Malaga, Marseille, Montpellier, Paris, Saragosse, Séville",
+     "image": null
+    },
+    {
+     "mode": "3h",
+     "direct": 1,
+     "other": 0,
+     "lines": 2,
+     "title": "À moins de 3 heures de Barcelone",
+     "alt": "Carte des à moins de 3 heures de Barcelone : Saragosse",
      "image": null
     }
    ],
    "dests": [
+    {
+     "name": "Saragosse",
+     "min": 85,
+     "direct": true,
+     "id": "city:Q10305"
+    },
     {
      "name": "Madrid",
      "min": 182,
@@ -4738,16 +6521,40 @@
      "id": "city:Q7880"
     },
     {
+     "name": "Avignon",
+     "min": 261,
+     "direct": true,
+     "id": "city:Q6397"
+    },
+    {
      "name": "Marseille",
      "min": 301,
      "direct": true,
      "id": "city:Q23482"
     },
     {
+     "name": "Cordoue",
+     "min": 305,
+     "direct": true,
+     "id": "city:Q5818"
+    },
+    {
      "name": "Lyon",
      "min": 306,
      "direct": true,
      "id": "city:Q456"
+    },
+    {
+     "name": "Alicante",
+     "min": 318,
+     "direct": true,
+     "id": "city:Q11959"
+    },
+    {
+     "name": "Grenoble",
+     "min": 357,
+     "direct": false,
+     "id": "city:Q1289"
     },
     {
      "name": "Séville",
@@ -4780,6 +6587,30 @@
      "id": "city:Q8692"
     },
     {
+     "name": "Grenade",
+     "min": 452,
+     "direct": true,
+     "id": "station:7105000"
+    },
+    {
+     "name": "Annecy",
+     "min": 469,
+     "direct": false,
+     "id": "city:Q50189"
+    },
+    {
+     "name": "Dijon",
+     "min": 483,
+     "direct": false,
+     "id": "city:Q7003"
+    },
+    {
+     "name": "Genève",
+     "min": 507,
+     "direct": false,
+     "id": "city:Q71"
+    },
+    {
      "name": "Lille",
      "min": 525,
      "direct": false,
@@ -4790,6 +6621,12 @@
      "min": 561,
      "direct": false,
      "id": "city:Q239"
+    },
+    {
+     "name": "Tours",
+     "min": 562,
+     "direct": false,
+     "id": "station:8757100"
     },
     {
      "name": "Rennes",
@@ -4816,6 +6653,36 @@
      "id": "city:Q12191"
     },
     {
+     "name": "Bâle",
+     "min": 600,
+     "direct": false,
+     "id": "city:Q78"
+    },
+    {
+     "name": "Anvers",
+     "min": 601,
+     "direct": false,
+     "id": "city:Q12892"
+    },
+    {
+     "name": "Luxembourg",
+     "min": 627,
+     "direct": false,
+     "id": "city:Q1842"
+    },
+    {
+     "name": "Rotterdam",
+     "min": 636,
+     "direct": false,
+     "id": "city:Q34370"
+    },
+    {
+     "name": "Liège",
+     "min": 643,
+     "direct": false,
+     "id": "city:Q3992"
+    },
+    {
      "name": "Zurich",
      "min": 660,
      "direct": false,
@@ -4834,10 +6701,58 @@
      "id": "city:Q727"
     },
     {
+     "name": "Francfort-sur-le-Main",
+     "min": 697,
+     "direct": false,
+     "id": "city:Q1794"
+    },
+    {
+     "name": "Cologne",
+     "min": 709,
+     "direct": false,
+     "id": "city:Q365"
+    },
+    {
+     "name": "Stuttgart",
+     "min": 709,
+     "direct": false,
+     "id": "city:Q1022"
+    },
+    {
+     "name": "Brest",
+     "min": 723,
+     "direct": false,
+     "id": "station:8747400"
+    },
+    {
+     "name": "Lausanne",
+     "min": 733,
+     "direct": false,
+     "id": "city:Q807"
+    },
+    {
+     "name": "Düsseldorf",
+     "min": 736,
+     "direct": false,
+     "id": "city:Q1718"
+    },
+    {
      "name": "Nice",
      "min": 767,
      "direct": false,
      "id": "city:Q33959"
+    },
+    {
+     "name": "Turin",
+     "min": 786,
+     "direct": false,
+     "id": "city:Q495"
+    },
+    {
+     "name": "Biarritz",
+     "min": 805,
+     "direct": false,
+     "id": "station:8767340"
     },
     {
      "name": "Milan",
@@ -4870,43 +6785,49 @@
    "name": "Séville",
    "slug": "seville",
    "id": "city:Q8717",
-   "x": 440.5,
-   "y": 1075.0,
+   "x": 415.3,
+   "y": 1075.1,
    "label": [
     "start",
-    450.5,
-    1080.2
+    425.3,
+    1080.4
    ],
    "maps": [
     {
      "mode": "correspondance",
-     "direct": 3,
-     "other": 5,
-     "lines": 9,
+     "direct": 6,
+     "other": 7,
+     "lines": 15,
      "title": "Trains au départ de Séville",
-     "alt": "Carte des trains au départ de Séville : Barcelone, Madrid, Malaga, Bilbao, Lyon, Marseille, Montpellier, Paris",
+     "alt": "Carte des trains au départ de Séville : Barcelone, Cordoue, Grenade, Madrid, Malaga, Saragosse, Alicante, Avignon, Bilbao, Lyon, Marseille, Montpellier, Paris",
      "image": "depuis-seville"
     },
     {
      "mode": "direct",
-     "direct": 3,
+     "direct": 6,
      "other": 0,
-     "lines": 4,
+     "lines": 8,
      "title": "Trains directs au départ de Séville",
-     "alt": "Carte des trains directs au départ de Séville : Barcelone, Madrid, Malaga",
+     "alt": "Carte des trains directs au départ de Séville : Barcelone, Cordoue, Grenade, Madrid, Malaga, Saragosse",
      "image": null
     },
     {
      "mode": "3h",
-     "direct": 2,
+     "direct": 4,
      "other": 0,
-     "lines": 3,
+     "lines": 6,
      "title": "À moins de 3 heures de Séville",
-     "alt": "Carte des à moins de 3 heures de Séville : Madrid, Malaga",
+     "alt": "Carte des à moins de 3 heures de Séville : Cordoue, Grenade, Madrid, Malaga",
      "image": null
     }
    ],
    "dests": [
+    {
+     "name": "Cordoue",
+     "min": 40,
+     "direct": true,
+     "id": "city:Q5818"
+    },
     {
      "name": "Malaga",
      "min": 124,
@@ -4918,6 +6839,24 @@
      "min": 156,
      "direct": true,
      "id": "city:Q2807"
+    },
+    {
+     "name": "Grenade",
+     "min": 157,
+     "direct": true,
+     "id": "station:7105000"
+    },
+    {
+     "name": "Saragosse",
+     "min": 249,
+     "direct": true,
+     "id": "city:Q10305"
+    },
+    {
+     "name": "Alicante",
+     "min": 322,
+     "direct": false,
+     "id": "city:Q11959"
     },
     {
      "name": "Barcelone",
@@ -4936,6 +6875,12 @@
      "min": 611,
      "direct": false,
      "id": "city:Q6441"
+    },
+    {
+     "name": "Avignon",
+     "min": 678,
+     "direct": false,
+     "id": "city:Q6397"
     },
     {
      "name": "Marseille",
@@ -4962,12 +6907,12 @@
    "name": "Bruxelles",
    "slug": "bruxelles",
    "id": "city:Q239",
-   "x": 879.9,
-   "y": 484.2,
+   "x": 853.6,
+   "y": 485.8,
    "label": [
-    "start",
-    889.9,
-    489.5
+    "middle",
+    853.6,
+    516.8
    ],
    "maps": [
     {
@@ -5255,12 +7200,12 @@
    "name": "Palerme",
    "slug": "palerme",
    "id": "city:Q2656",
-   "x": 1179.5,
-   "y": 1100.1,
+   "x": 1152.4,
+   "y": 1100.2,
    "label": [
     "start",
-    1189.5,
-    1105.4
+    1162.4,
+    1105.5
    ],
    "maps": [
     {
@@ -5347,12 +7292,12 @@
    "name": "Naples",
    "slug": "naples",
    "id": "city:Q2634",
-   "x": 1206.7,
-   "y": 968.2,
+   "x": 1179.5,
+   "y": 968.6,
    "label": [
     "start",
-    1216.7,
-    973.4
+    1189.5,
+    973.8
    ],
    "maps": [
     {
@@ -5461,12 +7406,12 @@
    "name": "Zurich",
    "slug": "zurich",
    "id": "city:Q72",
-   "x": 1003.8,
-   "y": 657.5,
+   "x": 977.2,
+   "y": 658.7,
    "label": [
     "start",
-    1013.8,
-    662.7
+    987.2,
+    663.9
    ],
    "maps": [
     {
@@ -5689,12 +7634,12 @@
    "name": "Munich",
    "slug": "munich",
    "id": "city:Q1726",
-   "x": 1102.1,
-   "y": 620.7,
+   "x": 1075.2,
+   "y": 622.0,
    "label": [
     "start",
-    1112.1,
-    625.9
+    1085.2,
+    627.2
    ],
    "maps": [
     {
@@ -5913,12 +7858,12 @@
    "name": "Hambourg",
    "slug": "hambourg",
    "id": "city:Q1055",
-   "x": 1051.4,
-   "y": 360.5,
+   "x": 1024.7,
+   "y": 362.5,
    "label": [
     "start",
-    1061.4,
-    365.8
+    1034.7,
+    367.7
    ],
    "maps": [
     {
@@ -6075,12 +8020,12 @@
    "name": "Vienne",
    "slug": "vienne",
    "id": "city:Q1741",
-   "x": 1255.7,
-   "y": 609.1,
+   "x": 1228.5,
+   "y": 610.4,
    "label": [
-    "start",
-    1265.7,
-    614.4
+    "middle",
+    1228.5,
+    598.4
    ],
    "maps": [
     {
@@ -6256,12 +8201,12 @@
    "name": "Bristol",
    "slug": "bristol",
    "id": "city:Q23154",
-   "x": 675.4,
-   "y": 429.5,
+   "x": 649.7,
+   "y": 431.3,
    "label": [
-    "end",
-    665.4,
-    434.8
+    "middle",
+    649.7,
+    410.3
    ],
    "maps": [
     {
@@ -6420,12 +8365,12 @@
    "name": "Varsovie",
    "slug": "varsovie",
    "id": "station:5100066",
-   "x": 1376.0,
-   "y": 398.8,
+   "x": 1348.4,
+   "y": 400.6,
    "label": [
     "start",
-    1386.0,
-    404.0
+    1358.4,
+    405.9
    ],
    "maps": [
     {
@@ -6492,12 +8437,12 @@
    "name": "Dublin",
    "slug": "dublin",
    "id": "station:7003500",
-   "x": 587.8,
-   "y": 319.7,
+   "x": 562.3,
+   "y": 321.8,
    "label": [
     "start",
-    597.8,
-    325.0
+    572.3,
+    327.0
    ],
    "maps": [
     {
@@ -6536,8 +8481,8 @@
    "name": "Liverpool",
    "slug": "liverpool",
    "id": "city:Q21665571",
-   "x": 682.7,
-   "y": 334.6,
+   "x": 656.9,
+   "y": 336.6,
    "label": null,
    "maps": [
     {
@@ -6696,12 +8641,12 @@
    "name": "Newcastle",
    "slug": "newcastle",
    "id": "station:7077280",
-   "x": 731.6,
-   "y": 266.9,
+   "x": 705.6,
+   "y": 269.1,
    "label": [
     "start",
-    741.6,
-    272.1
+    715.6,
+    274.3
    ],
    "maps": [
     {
@@ -6866,12 +8811,12 @@
    "name": "Plymouth",
    "slug": "plymouth",
    "id": "city:Q43382",
-   "x": 620.0,
-   "y": 472.6,
+   "x": 594.4,
+   "y": 474.2,
    "label": [
     "start",
-    630.0,
-    477.8
+    604.4,
+    479.5
    ],
    "maps": [
     {
@@ -7030,12 +8975,12 @@
    "name": "Venise",
    "slug": "venise",
    "id": "city:Q641",
-   "x": 1130.3,
-   "y": 749.9,
+   "x": 1103.4,
+   "y": 750.8,
    "label": [
-    "start",
-    1140.3,
-    755.1
+    "middle",
+    1103.4,
+    738.8
    ],
    "maps": [
     {
@@ -7143,12 +9088,12 @@
    "name": "Bari",
    "slug": "bari",
    "id": "city:Q3519",
-   "x": 1300.9,
-   "y": 947.4,
+   "x": 1273.6,
+   "y": 947.9,
    "label": [
     "start",
-    1310.9,
-    952.7
+    1283.6,
+    953.1
    ],
    "maps": [
     {
@@ -7247,12 +9192,12 @@
    "name": "Malaga",
    "slug": "malaga",
    "id": "station:7154413",
-   "x": 494.0,
+   "x": 468.7,
    "y": 1118.7,
    "label": [
     "start",
-    504.0,
-    1123.9
+    478.7,
+    1124.0
    ],
    "maps": [
     {
@@ -7339,12 +9284,12 @@
    "name": "Copenhague",
    "slug": "copenhague",
    "id": "station:8600626",
-   "x": 1121.2,
-   "y": 257.2,
+   "x": 1094.3,
+   "y": 259.4,
    "label": [
     "start",
-    1131.2,
-    262.4
+    1104.3,
+    264.6
    ],
    "maps": [
     {
@@ -7404,12 +9349,12 @@
    "name": "Budapest",
    "slug": "budapest",
    "id": "city:Q1781",
-   "x": 1344.9,
-   "y": 634.4,
+   "x": 1317.4,
+   "y": 635.6,
    "label": [
     "start",
-    1354.9,
-    639.6
+    1327.4,
+    640.9
    ],
    "maps": [
     {
@@ -7517,12 +9462,12 @@
    "name": "Cracovie",
    "slug": "cracovie",
    "id": "station:TL17584",
-   "x": 1357.9,
-   "y": 507.8,
+   "x": 1330.4,
+   "y": 509.4,
    "label": [
     "start",
-    1367.9,
-    513.1
+    1340.4,
+    514.6
    ],
    "maps": [
     {
@@ -7621,12 +9566,12 @@
    "name": "Angers",
    "slug": "angers",
    "id": "city:Q38380",
-   "x": 709.0,
-   "y": 629.2,
+   "x": 683.1,
+   "y": 630.5,
    "label": [
-    "start",
-    719.0,
-    634.4
+    "middle",
+    683.1,
+    618.5
    ],
    "maps": [
     {
@@ -7785,12 +9730,12 @@
    "name": "Glasgow",
    "slug": "glasgow",
    "id": "city:Q4093",
-   "x": 668.6,
-   "y": 211.9,
+   "x": 642.9,
+   "y": 214.2,
    "label": [
     "end",
-    658.6,
-    217.1
+    632.9,
+    219.4
    ],
    "maps": [
     {
@@ -7949,12 +9894,12 @@
    "name": "Inverness",
    "slug": "inverness",
    "id": "city:Q160493",
-   "x": 685.1,
-   "y": 135.3,
+   "x": 659.3,
+   "y": 137.8,
    "label": [
     "start",
-    695.1,
-    140.6
+    669.3,
+    143.1
    ],
    "maps": [
     {
@@ -8104,12 +10049,12 @@
    "name": "Oxford",
    "slug": "oxford",
    "id": "station:7031150",
-   "x": 716.9,
-   "y": 421.6,
+   "x": 691.0,
+   "y": 423.4,
    "label": [
     "start",
-    726.9,
-    426.8
+    701.0,
+    428.6
    ],
    "maps": [
     {
@@ -8268,13 +10213,9 @@
    "name": "Cambridge",
    "slug": "cambridge",
    "id": "city:Q21713103",
-   "x": 761.0,
-   "y": 406.3,
-   "label": [
-    "start",
-    789.0,
-    411.6
-   ],
+   "x": 735.0,
+   "y": 408.1,
+   "label": null,
    "maps": [
     {
      "mode": "correspondance",
@@ -8432,12 +10373,12 @@
    "name": "Bath",
    "slug": "bath",
    "id": "city:Q22889",
-   "x": 681.9,
-   "y": 434.1,
+   "x": 656.1,
+   "y": 435.9,
    "label": [
     "middle",
-    681.9,
-    456.1
+    656.1,
+    457.9
    ],
    "maps": [
     {
@@ -8596,12 +10537,12 @@
    "name": "Brighton",
    "slug": "brighton",
    "id": "city:Q131491",
-   "x": 744.1,
-   "y": 471.0,
+   "x": 718.1,
+   "y": 472.7,
    "label": [
     "start",
-    754.1,
-    476.3
+    728.1,
+    477.9
    ],
    "maps": [
     {
@@ -8760,12 +10701,12 @@
    "name": "Sheffield",
    "slug": "sheffield",
    "id": "city:Q42448",
-   "x": 723.3,
-   "y": 343.1,
+   "x": 697.4,
+   "y": 345.1,
    "label": [
     "start",
-    733.3,
-    348.4
+    707.4,
+    350.4
    ],
    "maps": [
     {
@@ -8924,12 +10865,12 @@
    "name": "Nottingham",
    "slug": "nottingham",
    "id": "city:Q21885994",
-   "x": 729.3,
-   "y": 364.8,
+   "x": 703.4,
+   "y": 366.8,
    "label": [
     "start",
-    739.3,
-    370.1
+    713.4,
+    372.0
    ],
    "maps": [
     {
@@ -9088,12 +11029,12 @@
    "name": "Bilbao",
    "slug": "bilbao",
    "id": "city:Q8692",
-   "x": 599.5,
-   "y": 817.5,
+   "x": 573.9,
+   "y": 818.3,
    "label": [
     "end",
-    589.5,
-    822.8
+    563.9,
+    823.6
    ],
    "maps": [
     {
@@ -9166,10 +11107,981 @@
     }
    ],
    "date": "2026-11-17"
+  },
+  {
+   "name": "Cork",
+   "slug": "cork",
+   "id": "station:TNOSM5355226792",
+   "x": 484.1,
+   "y": 373.9,
+   "label": [
+    "start",
+    494.1,
+    379.1
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Ljubljana",
+   "slug": "ljubljana",
+   "id": "station:7942300",
+   "x": 1175.1,
+   "y": 717.9,
+   "label": [
+    "middle",
+    1175.1,
+    757.9
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Maribor",
+   "slug": "maribor",
+   "id": "station:7943400",
+   "x": 1211.5,
+   "y": 691.2,
+   "label": [
+    "start",
+    1221.5,
+    696.4
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Zagreb",
+   "slug": "zagreb",
+   "id": "city:Q1435",
+   "x": 1224.8,
+   "y": 726.2,
+   "label": [
+    "start",
+    1234.8,
+    731.5
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Villach",
+   "slug": "villach",
+   "id": "city:Q483522",
+   "x": 1151.2,
+   "y": 692.3,
+   "label": [
+    "end",
+    1141.2,
+    697.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Graz",
+   "slug": "graz",
+   "id": "city:Q13298",
+   "x": 1202.6,
+   "y": 667.3,
+   "label": [
+    "start",
+    1212.6,
+    672.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Salzbourg",
+   "slug": "salzbourg",
+   "id": "city:Q34713",
+   "x": 1123.0,
+   "y": 636.7,
+   "label": [
+    "middle",
+    1123.0,
+    658.7
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Innsbruck",
+   "slug": "innsbruck",
+   "id": "city:Q1735",
+   "x": 1070.1,
+   "y": 663.8,
+   "label": [
+    "end",
+    1050.5,
+    644.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Linz",
+   "slug": "linz",
+   "id": "city:Q41329",
+   "x": 1161.6,
+   "y": 610.5,
+   "label": [
+    "start",
+    1171.6,
+    615.7
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Bratislava",
+   "slug": "bratislava",
+   "id": "city:Q1780",
+   "x": 1252.2,
+   "y": 611.0,
+   "label": [
+    "start",
+    1262.2,
+    616.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Košice",
+   "slug": "kosice",
+   "id": "city:Q25409",
+   "x": 1379.8,
+   "y": 568.0,
+   "label": [
+    "start",
+    1389.8,
+    573.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Brno",
+   "slug": "brno",
+   "id": "city:Q14960",
+   "x": 1231.9,
+   "y": 562.5,
+   "label": [
+    "start",
+    1241.9,
+    567.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Ostrava",
+   "slug": "ostrava",
+   "id": "city:Q8385",
+   "x": 1281.1,
+   "y": 526.7,
+   "label": [
+    "start",
+    1291.1,
+    531.9
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Gdańsk",
+   "slug": "gdansk",
+   "id": "city:Q1792",
+   "x": 1266.6,
+   "y": 309.9,
+   "label": [
+    "start",
+    1276.6,
+    315.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Wrocław",
+   "slug": "wrocaw",
+   "id": "city:Q1799",
+   "x": 1236.5,
+   "y": 469.7,
+   "label": [
+    "start",
+    1246.5,
+    474.9
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Poznań",
+   "slug": "poznan",
+   "id": "city:Q268",
+   "x": 1227.6,
+   "y": 407.8,
+   "label": [
+    "start",
+    1237.6,
+    413.1
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Debrecen",
+   "slug": "debrecen",
+   "id": "city:Q79880",
+   "x": 1400.6,
+   "y": 622.6,
+   "label": [
+    "start",
+    1410.6,
+    627.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Francfort-sur-le-Main",
+   "slug": "francfort-sur-le-main",
+   "id": "city:Q1794",
+   "x": 984.1,
+   "y": 527.3,
+   "label": [
+    "start",
+    997.4,
+    549.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Cologne",
+   "slug": "cologne",
+   "id": "city:Q365",
+   "x": 932.6,
+   "y": 485.9,
+   "label": [
+    "start",
+    942.6,
+    491.1
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Stuttgart",
+   "slug": "stuttgart",
+   "id": "city:Q1022",
+   "x": 998.7,
+   "y": 591.6,
+   "label": [
+    "start",
+    1008.7,
+    596.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Düsseldorf",
+   "slug": "dusseldorf",
+   "id": "city:Q1718",
+   "x": 927.8,
+   "y": 472.0,
+   "label": [
+    "middle",
+    927.8,
+    460.0
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Leipzig",
+   "slug": "leipzig",
+   "id": "city:Q2079",
+   "x": 1096.0,
+   "y": 467.5,
+   "label": [
+    "end",
+    1086.0,
+    472.7
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Dresde",
+   "slug": "dresde",
+   "id": "city:Q1731",
+   "x": 1137.6,
+   "y": 479.8,
+   "label": [
+    "start",
+    1147.6,
+    485.0
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Nuremberg",
+   "slug": "nuremberg",
+   "id": "city:Q2090",
+   "x": 1058.4,
+   "y": 559.0,
+   "label": [
+    "middle",
+    1058.4,
+    529.0
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Hanovre",
+   "slug": "hanovre",
+   "id": "city:Q1715",
+   "x": 1017.0,
+   "y": 418.9,
+   "label": [
+    "start",
+    1027.0,
+    424.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Brême",
+   "slug": "breme",
+   "id": "city:Q24879",
+   "x": 990.3,
+   "y": 385.0,
+   "label": [
+    "start",
+    1000.3,
+    390.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Genève",
+   "slug": "geneve",
+   "id": "city:Q71",
+   "x": 896.7,
+   "y": 712.3,
+   "label": [
+    "start",
+    906.7,
+    717.5
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Bâle",
+   "slug": "bale",
+   "id": "city:Q78",
+   "x": 946.6,
+   "y": 648.9,
+   "label": [
+    "end",
+    936.6,
+    654.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Berne",
+   "slug": "berne",
+   "id": "city:Q70",
+   "x": 941.0,
+   "y": 678.2,
+   "label": [
+    "end",
+    931.0,
+    683.5
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Lausanne",
+   "slug": "lausanne",
+   "id": "city:Q807",
+   "x": 913.4,
+   "y": 697.1,
+   "label": [
+    "end",
+    894.4,
+    702.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Lucerne",
+   "slug": "lucerne",
+   "id": "city:Q4191",
+   "x": 969.2,
+   "y": 674.0,
+   "label": [
+    "start",
+    982.5,
+    696.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Lugano",
+   "slug": "lugano",
+   "id": "city:Q7024",
+   "x": 990.1,
+   "y": 724.4,
+   "label": null,
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Florence",
+   "slug": "florence",
+   "id": "city:Q2044",
+   "x": 1068.3,
+   "y": 831.7,
+   "label": [
+    "start",
+    1078.3,
+    837.0
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Turin",
+   "slug": "turin",
+   "id": "city:Q495",
+   "x": 945.8,
+   "y": 768.1,
+   "label": [
+    "start",
+    955.8,
+    773.4
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Bologne",
+   "slug": "bologne",
+   "id": "city:Q1891",
+   "x": 1070.8,
+   "y": 797.0,
+   "label": [
+    "start",
+    1080.8,
+    802.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Vérone",
+   "slug": "verone",
+   "id": "city:Q2028",
+   "x": 1058.2,
+   "y": 751.9,
+   "label": [
+    "middle",
+    1058.2,
+    773.9
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Gênes",
+   "slug": "genes",
+   "id": "city:Q1449",
+   "x": 988.1,
+   "y": 801.3,
+   "label": [
+    "start",
+    998.1,
+    806.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Pise",
+   "slug": "pise",
+   "id": "city:Q13375",
+   "x": 1038.6,
+   "y": 834.7,
+   "label": [
+    "end",
+    1028.6,
+    839.9
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Trieste",
+   "slug": "trieste",
+   "id": "city:Q546",
+   "x": 1151.4,
+   "y": 738.8,
+   "label": [
+    "middle",
+    1151.4,
+    778.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Trente",
+   "slug": "trente",
+   "id": "city:Q3376",
+   "x": 1062.0,
+   "y": 721.7,
+   "label": null,
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Saragosse",
+   "slug": "saragosse",
+   "id": "city:Q10305",
+   "x": 634.5,
+   "y": 906.2,
+   "label": [
+    "start",
+    644.5,
+    911.5
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Cordoue",
+   "slug": "cordoue",
+   "id": "city:Q5818",
+   "x": 465.0,
+   "y": 1060.6,
+   "label": [
+    "middle",
+    465.0,
+    1048.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Grenade",
+   "slug": "grenade",
+   "id": "station:7105000",
+   "x": 503.6,
+   "y": 1102.1,
+   "label": [
+    "start",
+    513.6,
+    1107.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Alicante",
+   "slug": "alicante",
+   "id": "city:Q11959",
+   "x": 629.0,
+   "y": 1065.4,
+   "label": [
+    "start",
+    639.0,
+    1070.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Coimbra",
+   "slug": "coimbra",
+   "id": "city:Q45412",
+   "x": 353.5,
+   "y": 922.3,
+   "label": [
+    "start",
+    363.5,
+    927.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Faro",
+   "slug": "faro",
+   "id": "city:Q159457",
+   "x": 339.2,
+   "y": 1076.6,
+   "label": [
+    "start",
+    349.2,
+    1081.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Anvers",
+   "slug": "anvers",
+   "id": "city:Q12892",
+   "x": 856.4,
+   "y": 468.0,
+   "label": null,
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Gand",
+   "slug": "gand",
+   "id": "city:Q1296",
+   "x": 835.5,
+   "y": 474.4,
+   "label": [
+    "middle",
+    835.5,
+    453.4
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Bruges",
+   "slug": "bruges",
+   "id": "city:Q12994",
+   "x": 821.1,
+   "y": 465.6,
+   "label": null,
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Liège",
+   "slug": "liege",
+   "id": "city:Q3992",
+   "x": 889.8,
+   "y": 498.3,
+   "label": [
+    "middle",
+    889.8,
+    486.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Rotterdam",
+   "slug": "rotterdam",
+   "id": "city:Q34370",
+   "x": 861.3,
+   "y": 434.7,
+   "label": [
+    "end",
+    848.0,
+    421.4
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "La Haye",
+   "slug": "la-haye",
+   "id": "city:Q36600",
+   "x": 856.9,
+   "y": 426.6,
+   "label": null,
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Utrecht",
+   "slug": "utrecht",
+   "id": "city:Q39297398",
+   "x": 880.8,
+   "y": 427.8,
+   "label": [
+    "start",
+    890.8,
+    433.1
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Luxembourg",
+   "slug": "luxembourg",
+   "id": "city:Q1842",
+   "x": 904.3,
+   "y": 548.6,
+   "label": [
+    "end",
+    894.3,
+    553.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Belfast",
+   "slug": "belfast",
+   "id": "city:Q10686",
+   "x": 585.1,
+   "y": 264.3,
+   "label": [
+    "start",
+    595.1,
+    269.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Galway",
+   "slug": "galway",
+   "id": "station:TNOSM6854415949",
+   "x": 484.4,
+   "y": 305.5,
+   "label": [
+    "start",
+    494.4,
+    310.7
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Limerick",
+   "slug": "limerick",
+   "id": "city:Q133315",
+   "x": 488.7,
+   "y": 337.0,
+   "label": [
+    "end",
+    478.7,
+    342.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Cardiff",
+   "slug": "cardiff",
+   "id": "city:Q10690",
+   "x": 632.8,
+   "y": 426.9,
+   "label": [
+    "end",
+    622.8,
+    432.2
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Aberdeen",
+   "slug": "aberdeen",
+   "id": "city:Q36405",
+   "x": 710.5,
+   "y": 163.5,
+   "label": [
+    "start",
+    720.5,
+    168.8
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Grenoble",
+   "slug": "grenoble",
+   "id": "city:Q1289",
+   "x": 880.0,
+   "y": 760.1,
+   "label": [
+    "end",
+    870.0,
+    765.4
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Dijon",
+   "slug": "dijon",
+   "id": "city:Q7003",
+   "x": 863.3,
+   "y": 656.3,
+   "label": [
+    "end",
+    853.3,
+    661.6
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Tours",
+   "slug": "tours",
+   "id": "station:8757100",
+   "x": 722.8,
+   "y": 639.8,
+   "label": [
+    "start",
+    732.8,
+    645.0
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Avignon",
+   "slug": "avignon",
+   "id": "city:Q6397",
+   "x": 845.0,
+   "y": 817.5,
+   "label": [
+    "middle",
+    845.0,
+    805.5
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Annecy",
+   "slug": "annecy",
+   "id": "city:Q50189",
+   "x": 895.3,
+   "y": 726.7,
+   "label": [
+    "middle",
+    895.3,
+    748.7
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Biarritz",
+   "slug": "biarritz",
+   "id": "station:8767340",
+   "x": 623.2,
+   "y": 816.7,
+   "label": [
+    "middle",
+    623.2,
+    804.7
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
+  },
+  {
+   "name": "Brest",
+   "slug": "brest",
+   "id": "station:8747400",
+   "x": 566.0,
+   "y": 566.1,
+   "label": [
+    "start",
+    576.0,
+    571.3
+   ],
+   "maps": [],
+   "dests": [],
+   "date": null
   }
  ],
- "built_at": "2026-11-05T21:07:27",
+ "built_at": "2026-11-16T18:50:47",
  "width": 1600,
  "height": 1200,
- "proj": "2759.660/1051.4/531.5"
+ "proj": "2752.699/1024.7/533.0",
+ "margin": 300
 }

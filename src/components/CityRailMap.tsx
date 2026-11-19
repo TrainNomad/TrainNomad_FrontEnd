@@ -1,13 +1,52 @@
-import { useRef, useState, type MouseEvent } from 'react';
-import { CARTES, type CarteCity } from '../lib/cartes';
+import { useEffect, useRef, useState, type MouseEvent, type PointerEvent } from 'react';
+import { CARTES, type CarteCity, type CarteLayer } from '../lib/cartes';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import { CityRailMapMobile } from './CityRailMapMobile';
-import { RailLegend, RailSvg, useRailMap } from './RailMapParts';
+import { RailLegend, RailSvg, layerFrame, useRailMap } from './RailMapParts';
 
 interface Tip {
   x: number;
   y: number;
   text: string;
+}
+
+/** Vue de la carte : centre (unités de la carte) et zoom (1 : tout le cadre W x H) */
+interface View {
+  cx: number;
+  cy: number;
+  z: number;
+}
+
+const ZOOM_DEFAUT = 1.1; // à peine plus grand que toute l'Europe du site : on fait glisser la carte pour les bords
+const ZOOM_MAX = 4; // avec les boutons + et −
+const ZOOM_VILLE_MAX = 1.4; // cadrage automatique sur les lignes d'une ville qui en a peu (Inverness) : léger
+const DRAG_PX = 4; // au-delà, le geste fait glisser la carte au lieu de cliquer
+
+/** Plus petit zoom : la vue ne dépasse pas le fond dessiné autour du cadre */
+const zoomMin = () => {
+  const m = CARTES.margin ?? 0;
+  return Math.max(CARTES.width / (CARTES.width + 2 * m), CARTES.height / (CARTES.height + 2 * m));
+};
+
+/** Vue gardée sur le fond : zoom borné, centre tel que la vue reste dans le fond (cadre + marge) */
+function clampView(v: View): View {
+  const { width: W, height: H } = CARTES;
+  const m = CARTES.margin ?? 0;
+  const z = Math.min(ZOOM_MAX, Math.max(zoomMin(), v.z));
+  const hw = W / (2 * z);
+  const hh = H / (2 * z);
+  const cx = Math.min(W + m - hw, Math.max(-m + hw, v.cx));
+  const cy = Math.min(H + m - hh, Math.max(-m + hh, v.cy));
+  return { cx, cy, z };
+}
+
+/** Vue de départ : toute l'Europe du site un peu grossie ; ville choisie : cadrée sur ses lignes */
+function initialView(layer: CarteLayer | null): View {
+  const { width: W, height: H } = CARTES;
+  if (!layer) return clampView({ cx: W / 2, cy: H / 2, z: ZOOM_DEFAUT });
+  const b = layerFrame(layer);
+  const z = Math.min(ZOOM_VILLE_MAX, W / (b.x1 - b.x0), H / (b.y1 - b.y0));
+  return clampView({ cx: (b.x0 + b.x1) / 2, cy: (b.y0 + b.y1) / 2, z });
 }
 
 /**
@@ -23,12 +62,56 @@ export default function CityRailMap() {
 
 function CityRailMapDesktop() {
   const { cities, selected, select, mode: activeMode, setMode, layer, stale, withMaps, available, open } = useRailMap();
-  const { width: W, height: H } = CARTES;
   const [hover, setHover] = useState<string | null>(null);
   const [tip, setTip] = useState<Tip | null>(null);
   const box = useRef<HTMLDivElement>(null);
+  const [view, setView] = useState<View>(() => initialView(null));
+  // glissement en cours : point de départ (écran) et vue de départ ; moved : le geste n'est plus un clic
+  const drag = useRef<{ id: number; x: number; y: number; view: View; moved: boolean } | null>(null);
+  const [dragging, setDragging] = useState(false);
+
+  // ville choisie (ou filtre changé) : la carte se cadre sur ses lignes ; aucune ville : toute l'Europe du site
+  useEffect(() => setView(initialView(layer)), [layer]);
 
   if (!cities.length) return null;
+
+  const { width: W, height: H } = CARTES;
+  const viewBox = `${view.cx - W / (2 * view.z)} ${view.cy - H / (2 * view.z)} ${W / view.z} ${H / view.z}`;
+  const unitsPerPx = () => W / view.z / (box.current?.getBoundingClientRect().width || W);
+
+  const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0) return;
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, view, moved: false };
+  };
+  const onPointerMove = (e: PointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    const dx = e.clientX - d.x;
+    const dy = e.clientY - d.y;
+    if (!d.moved) {
+      if (Math.hypot(dx, dy) < DRAG_PX) return;
+      d.moved = true;
+      setDragging(true);
+      clearTip();
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    const u = unitsPerPx();
+    setView(clampView({ ...d.view, cx: d.view.cx - dx * u, cy: d.view.cy - dy * u }));
+  };
+  const onPointerUp = (e: PointerEvent<HTMLDivElement>) => {
+    if (drag.current?.id !== e.pointerId) return;
+    if (!drag.current.moved) drag.current = null;
+    setDragging(false);
+  };
+  // après un glissement, le relâchement n'ouvre pas la ville ou la ligne sous la souris
+  const onClickCapture = (e: MouseEvent) => {
+    if (drag.current?.moved) {
+      e.stopPropagation();
+      e.preventDefault();
+    }
+    drag.current = null;
+  };
+  const zoomBy = (factor: number) => setView((v) => clampView({ ...v, z: v.z * factor }));
 
   const clearTip = () => {
     setHover(null);
@@ -94,9 +177,17 @@ function CityRailMapDesktop() {
         )}
       </div>
 
-      <div ref={box} className="relative mt-3 aspect-[4/3]">
+      <div
+        ref={box}
+        className={`relative mt-3 aspect-[4/3] select-none touch-none ${dragging ? 'cursor-grabbing' : 'cursor-grab'}`}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={onPointerUp}
+        onClickCapture={onClickCapture}
+      >
         <RailSvg
-          viewBox={`0 0 ${W} ${H}`}
+          viewBox={viewBox}
           className="absolute inset-0 w-full h-full"
           selected={selected}
           layer={layer}
@@ -114,6 +205,22 @@ function CityRailMapDesktop() {
             {tip.text}
           </div>
         )}
+
+        {/* zoom ; la carte se fait glisser à la souris */}
+        <div className="absolute right-3 top-3 z-10 flex flex-col gap-1.5" onPointerDown={(e) => e.stopPropagation()}>
+          <button type="button" onClick={() => zoomBy(1.4)} aria-label="Zoomer"
+            className="w-9 h-9 rounded-full bg-white/90 text-slate-700 shadow-lg flex items-center justify-center hover:bg-white">
+            <span className="material-symbols-outlined text-xl">add</span>
+          </button>
+          <button type="button" onClick={() => zoomBy(1 / 1.4)} aria-label="Dézoomer"
+            className="w-9 h-9 rounded-full bg-white/90 text-slate-700 shadow-lg flex items-center justify-center hover:bg-white">
+            <span className="material-symbols-outlined text-xl">remove</span>
+          </button>
+          <button type="button" onClick={() => setView(initialView(layer))} aria-label="Recadrer la carte"
+            className="w-9 h-9 rounded-full bg-white/90 text-slate-700 shadow-lg flex items-center justify-center hover:bg-white">
+            <span className="material-symbols-outlined text-xl">center_focus_strong</span>
+          </button>
+        </div>
       </div>
 
       <div className="px-5 pb-4 pt-2 text-xs text-white/60">
