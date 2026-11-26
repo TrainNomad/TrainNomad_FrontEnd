@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "node scripts/check-icons.mjs && node scripts/fetch-traces.mjs && node --experimental-strip-types --no-warnings scripts/seo-pages.mjs && node scripts/sitemap.mjs && tsc && vite build && node --experimental-strip-types --no-warnings scripts/prerender.mjs",
     "seo-pages": "node --experimental-strip-types --no-warnings scripts/seo-pages.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",

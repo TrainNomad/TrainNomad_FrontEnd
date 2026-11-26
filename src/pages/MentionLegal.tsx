@@ -89,7 +89,7 @@ export default function MentionsLegales() {
                 <h2 className="text-2xl font-extrabold text-midnight">Objet du site</h2>
               </div>
               <p>TrainNomad est un site d'information gratuit d'aide à la planification de voyages en train en Europe. Il propose une recherche d'itinéraires, un outil de consultation des places TGVmax (MAX JEUNE / MAX SENIOR) disponibles, une carte d'exploration des destinations et des guides de villes.</p>
-              <p>Les données couvrent principalement la France, la Belgique, l'Espagne, le Portugal, l'Italie, la Suisse et le Royaume-Uni, ainsi que l'Allemagne (trains FlixTrain et trains internationaux) et les Pays-Bas via les trains internationaux (Eurostar, European Sleeper, EuroCity, ICE).</p>
+              <p>Les données couvrent la France et une vingtaine de pays européens, de l'Espagne et du Portugal aux pays baltes, ainsi que le Royaume-Uni et l'Irlande. La liste des opérateurs et de leurs sources figure ci-dessous.</p>
               <div className="bg-white rounded-2xl p-6 border border-[#4ade80]/30 mt-4">
                 <p className="text-[#1d7a5a] font-bold mb-1">⚠ Important</p>
                 <p className="mb-0">TrainNomad est un site indépendant, sans lien avec SNCF Voyageurs ni avec aucun opérateur ferroviaire. Le site ne vend aucun billet et n'effectue aucune réservation. La réservation se fait auprès de l'opérateur concerné ou d'un distributeur agréé.</p>

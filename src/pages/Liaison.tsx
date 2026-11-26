@@ -12,6 +12,7 @@ import {
   fetchDay,
   liaisonDay,
   liaisonDescription,
+  liaisonFaq,
   liaisonHow,
   summarize,
   typicalDay,
@@ -289,6 +290,18 @@ export default function LiaisonPage() {
               </span>
             ))}
           </div>
+        </section>
+
+        <section className="mx-6 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+          <h2 className="text-lg font-extrabold text-slate-900">Questions fréquentes</h2>
+          <dl className="mt-3 divide-y divide-slate-100">
+            {liaisonFaq(page.from.name, page.to.name, summary, day?.journeys).map(({ q, a }) => (
+              <div key={q} className="py-3">
+                <dt className="font-bold text-slate-800">{q}</dt>
+                <dd className="mt-1 text-sm text-slate-600">{a}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
 
         {reverse && (

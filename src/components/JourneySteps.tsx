@@ -159,6 +159,13 @@ function TrainSegment({ leg, journeyStart, isFirst, isLast, totalDuration, seatB
           <span className="text-xs text-slate-500">Direction {leg.headsign}</span>
           <span className="text-[11px] text-slate-400">{leg.operator_name}</span>
         </div>
+        {leg.estimated && (
+          <div className="mt-2 flex items-start gap-1.5 text-xs text-slate-500">
+            <span className="material-symbols-outlined text-sm">event_upcoming</span>
+            Horaire estimé : {leg.operator_name || 'la compagnie'} n'a pas encore publié ce jour, à confirmer avant de
+            réserver.
+          </div>
+        )}
         {/* Temps réel : à l'heure (discret), ou retard / suppression / gare non desservie expliqués */}
         <RealtimeNotice leg={leg} />
 

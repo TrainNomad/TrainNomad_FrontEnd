@@ -179,6 +179,7 @@ export default function Confidentialite() {
                 {MES_VOYAGES_ENABLED && (
                   <>
                     <li><strong className="text-midnight">Supabase, Inc.</strong> (États-Unis) — comptes et espace « Mes voyages », données hébergées sur des serveurs situés à Londres (Royaume-Uni), <a href="https://supabase.com" target="_blank" rel="noopener noreferrer" className={linkClass}>supabase.com</a></li>
+                    <li><strong className="text-midnight">Sendinblue SAS (Brevo)</strong> (France) — envoi des e-mails du compte (confirmation de l'adresse, code de connexion, mot de passe oublié), <a href="https://www.brevo.com/fr/" target="_blank" rel="noopener noreferrer" className={linkClass}>brevo.com</a></li>
                     <li><strong className="text-midnight">Google Ireland Ltd</strong> et <strong className="text-midnight">Meta Platforms Ireland Ltd</strong> (Irlande) — si vous choisissez de vous connecter avec Google ou Facebook ; la page de connexion affiche aussi le bouton officiel de Google, chargé depuis ses serveurs, qui reçoit à cette occasion votre adresse IP</li>
                     <li><strong className="text-midnight">Frankfurter</strong> — taux de change de référence de la Banque centrale européenne, chargés par votre navigateur lorsque votre budget contient une devise autre que l'euro (ce service reçoit alors votre adresse IP), <a href="https://frankfurter.dev" target="_blank" rel="noopener noreferrer" className={linkClass}>frankfurter.dev</a></li>
                   </>

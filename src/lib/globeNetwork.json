@@ -33,13 +33,15 @@
     "budapest": { "lat": 47.4979, "lng": 19.0402, "name": "Budapest" },
     "varsovie": { "lat": 52.2297, "lng": 21.0122, "label": "Varsovie" },
     "cracovie": { "lat": 50.0647, "lng": 19.945, "name": "Cracovie" },
-    "dublin": { "lat": 53.3498, "lng": -6.2603, "label": "Dublin" },
-    "cork": { "lat": 51.8973, "lng": -8.4863, "name": "Cork" },
-    "ljubljana": { "lat": 46.0569, "lng": 14.5058, "label": "Ljubljana", "labelSide": "left" },
-    "zagreb": { "lat": 45.815, "lng": 15.9819, "label": "Zagreb", "labelSide": "right" },
-    "rijeka": { "lat": 45.3271, "lng": 14.4422, "name": "Rijeka" },
-    "split": { "lat": 43.5081, "lng": 16.4402, "label": "Split", "labelSide": "bottom" },
-    "maribor": { "lat": 46.5547, "lng": 15.6459, "name": "Maribor" }
+    "dublin": { "lat": 53.3498, "lng": -6.2603, "label": "Dublin", "operateurs": ["IRISH_RAIL"] },
+    "cork": { "lat": 51.8973, "lng": -8.4863, "name": "Cork", "operateurs": ["IRISH_RAIL"] },
+    "ljubljana": { "lat": 46.0569, "lng": 14.5058, "label": "Ljubljana", "labelSide": "left", "operateurs": ["SZ"] },
+    "zagreb": { "lat": 45.815, "lng": 15.9819, "label": "Zagreb", "labelSide": "right", "operateurs": ["HZPP"] },
+    "split": { "lat": 43.5081, "lng": 16.4402, "label": "Split", "operateurs": ["HZPP"] },
+    "cherbourg": { "lat": 49.6333, "lng": -1.6167, "name": "Cherbourg", "operateurs": ["IRISH_FERRIES"] },
+    "tallinn": { "lat": 59.437, "lng": 24.7536, "name": "Tallinn", "operateurs": ["ELRON"] },
+    "vilnius": { "lat": 54.6872, "lng": 25.2797, "name": "Vilnius", "operateurs": ["LTG_LINK"] },
+    "riga": { "lat": 56.9496, "lng": 24.1052, "name": "Riga", "operateurs": ["VIVI"] }
   },
   "routes": [
     ["paris", "london"],
@@ -76,16 +78,16 @@
     ["vienne", "budapest"],
     ["berlin", "varsovie"],
     ["varsovie", "cracovie"],
+    ["varsovie", "vilnius"],
+    ["vilnius", "riga"],
+    ["riga", "tallinn"],
     ["london", "dublin"], 
-    ["dublin", "cork"]
-  ],
-  "soonRoutes": [
-    ["munich", "ljubljana"],
-    ["vienne", "maribor"],
-    ["maribor", "ljubljana"],
+    ["dublin", "cork"], 
+    ["venise", "ljubljana"], 
     ["ljubljana", "zagreb"],
-    ["zagreb", "rijeka"],
-    ["zagreb", "split"],
-    ["budapest", "zagreb"]
+    ["vienne", "zagreb"], 
+    ["zagreb", "split"], 
+    ["cherbourg", "dublin"],
+    ["paris", "cherbourg"]
   ]
 }

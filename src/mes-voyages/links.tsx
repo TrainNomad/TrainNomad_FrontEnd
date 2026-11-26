@@ -1,10 +1,10 @@
 // Points d'entrée de l'espace « Mes voyages » posés dans les pages du site. Sans client Supabase : ils ne
-// grossissent pas les pages qui les affichent, et n'apparaissent pas si l'espace n'est pas configuré.
+// grossissent pas les pages qui les affichent, et n'apparaissent pas si l'espace n'est pas configuré ou reste discret (MES_VOYAGES_LINKS).
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { getTargetTrip, setTargetTrip } from './target';
 import { Bookmark, BookmarkPlus, Heart } from 'lucide-react';
-import { MES_VOYAGES_ENABLED } from './config';
+import { MES_VOYAGES_LINKS } from './config';
 
 /**
  * « Enregistrer ce trajet » (page d'un voyage choisi). Le trajet reste dans le navigateur pendant une éventuelle
@@ -12,7 +12,7 @@ import { MES_VOYAGES_ENABLED } from './config';
  */
 export function SaveJourneyButton({ voyageId }: { voyageId: string }) {
   const [target, setTarget] = useState(getTargetTrip);
-  if (!MES_VOYAGES_ENABLED) return null;
+  if (!MES_VOYAGES_LINKS) return null;
   return (
     <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
       <Link
@@ -42,7 +42,7 @@ export function SaveJourneyButton({ voyageId }: { voyageId: string }) {
 
 /** « Sauvegarder cette recherche » (page Trajets) : mêmes paramètres que l'adresse de la page. */
 export function SaveSearchLink({ search, network }: { search: string; network: string }) {
-  if (!MES_VOYAGES_ENABLED) return null;
+  if (!MES_VOYAGES_LINKS) return null;
   const params = new URLSearchParams(search);
   if (network === 'tgvmax') params.set('network', 'tgvmax');
   return (
@@ -58,7 +58,7 @@ export function SaveSearchLink({ search, network }: { search: string; network: s
 
 /** Cœur « Mes voyages », tout à droite de la barre de navigation */
 export function MesVoyagesHeart({ light = false }: { light?: boolean }) {
-  if (!MES_VOYAGES_ENABLED) return null;
+  if (!MES_VOYAGES_LINKS) return null;
   return (
     <Link
       to="/mes-voyages"

@@ -1,8 +1,18 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function NotFound() {
   usePageMeta('Page introuvable');
+  // Le serveur répond 200 à toute adresse (application à page unique) : on demande aux moteurs de ne pas
+  // indexer cette page, pour qu'une adresse inconnue ne soit pas prise pour un doublon de l'accueil.
+  useEffect(() => {
+    const meta = document.createElement('meta');
+    meta.name = 'robots';
+    meta.content = 'noindex';
+    document.head.appendChild(meta);
+    return () => meta.remove();
+  }, []);
   return (
     <div className="min-h-[60vh] bg-white flex items-center justify-center px-6 py-24">
       <div className="text-center max-w-md">

@@ -64,6 +64,13 @@
   <url><loc>https://trainnomad.eu/train/berlin-varsovie/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/varsovie-cracovie/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/londres-dublin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/dublin-cork/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/venise-ljubljana/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/ljubljana-zagreb/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/vienne-zagreb/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/zagreb-split/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/cherbourg-dublin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-cherbourg/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-berlin/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-bruxelles/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-madrid/</loc><priority>0.7</priority></url>
@@ -147,6 +154,7 @@
   <url><loc>https://trainnomad.eu/train/york-newcastle/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/birmingham-bristol/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/rennes-dublin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/rennes-cork/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/madrid-plymouth/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/bilbao-plymouth/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/paris/</loc><priority>0.6</priority></url>

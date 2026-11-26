@@ -7,7 +7,7 @@
 // Lancé avec node --experimental-strip-types : les textes des liaisons sont ceux de l'application.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { formatDuration } from '../src/lib/format.ts';
-import { liaisonDescription, liaisonHow } from '../src/lib/liaisons.ts';
+import { liaisonDescription, liaisonFaq, liaisonHow, summarize } from '../src/lib/liaisons.ts';
 
 const SITE = 'https://trainnomad.eu';
 const SITE_NAME = 'TrainNomad.eu';
@@ -223,12 +223,15 @@ for (const l of SEO.liaisons) {
     })
     .join('');
   const others = SEO.liaisons.filter((o) => o.slug !== l.slug && (o.from.id === l.from.id || o.to.id === l.to.id));
+  // Mêmes questions que la page de l'application (src/pages/Liaison.tsx), calculées sur la même journée
+  const faq = liaisonFaq(l.from.name, l.to.name, (day && summarize(day.journeys)) || s, day?.journeys);
   const body = [
     h1(`${l.from.name} → ${l.to.name} en train`),
     p(`${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}. Premier départ à ${s.first}, dernier à ${s.last}.`),
     p(`Trains : ${s.train_types.join(', ')}.`),
     rows ? h2(`Les trains du ${dateFr(day.date)}`) + `<ul class="text-slate-600 mb-4">${rows}</ul>` : '',
     l.guide ? `<p class="text-lg text-slate-600 mb-4"><a class="underline" href="/guides/${esc(l.guide)}">Guide de ${esc(l.to.name)}</a></p>` : '',
+    h2('Questions fréquentes') + faq.map(({ q, a }) => `<h3 class="font-bold mt-4">${esc(q)}</h3>` + p(a)).join(''),
     others.length
       ? h2('Autres liaisons') +
         `<ul class="text-slate-600 mb-4">${others.map((o) => `<li><a class="underline" href="/train/${esc(o.slug)}/">${esc(o.from.name)} → ${esc(o.to.name)}</a></li>`).join('')}</ul>`
@@ -239,6 +242,11 @@ for (const l of SEO.liaisons) {
     description: liaisonDescription(l.from.name, l.to.name, s),
     body,
     image: '/og/trajets.jpg',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    },
   });
   count++;
 }

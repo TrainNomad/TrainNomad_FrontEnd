@@ -114,6 +114,8 @@ export interface TrainLeg {
   realtime?: LegRealtime;
   /** Position de la gare de montée dans le trajet du train (1 = départ) : retrouve les arrêts du temps réel Eurostar */
   board_sequence?: number;
+  /** Horaire estimé : la compagnie n'a pas encore publié ce jour (déduit des semaines précédentes) */
+  estimated?: boolean;
 }
 
 /**
@@ -153,6 +155,8 @@ export interface Journey {
   high_speed?: boolean;
   /** Plus de 5 h d'attente en correspondance : nuit en gare */
   long_wait?: boolean;
+  /** Au moins un train à l'horaire estimé (TrainLeg.estimated) */
+  estimated?: boolean;
   legs: Leg[];
   realtime?: JourneyRealtime;
 }

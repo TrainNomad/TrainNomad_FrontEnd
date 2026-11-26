@@ -46,12 +46,11 @@ export const OMIO_TRACKING_URL = withoutTrailingSlash(
 );
 
 /**
- * Lien de suivi SNCF Connect (affiliation Effiliation) : la page SNCF Connect visée est ajoutée dans le paramètre
- * `url`. effi.redir, et non effi.click : effi.click renvoie toujours vers l'accueil de SNCF Connect.
+ * Lien de suivi SNCF Connect. Le programme d'affiliation (Effiliation) a fermé le 30/11/2026 : vide par défaut,
+ * les liens vont alors directement sur SNCF Connect. Si un nouveau lien de suivi existe un jour, le mettre dans
+ * VITE_SNCF_CONNECT_TRACKING_URL (la page visée est ajoutée dans le paramètre `url`).
  */
-export const SNCF_CONNECT_TRACKING_URL =
-  import.meta.env.VITE_SNCF_CONNECT_TRACKING_URL ||
-  'https://track.effiliation.com/servlet/effi.redir?id_compteur=23327129';
+export const SNCF_CONNECT_TRACKING_URL = import.meta.env.VITE_SNCF_CONNECT_TRACKING_URL || '';
 
 /** Nombre maximal de correspondances affichées sur la carte d'exploration. */
 export const EXPLORER_MAX_TRANSFERS = Number(import.meta.env.VITE_EXPLORER_MAX_TRANSFERS ?? 2);

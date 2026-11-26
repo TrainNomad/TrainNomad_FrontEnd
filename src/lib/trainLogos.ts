@@ -78,6 +78,9 @@ const BY_TYPE: Record<string, string> = {
   'European Sleeper': 'european_sleeper.png',
   'Öresundståg': 'oresundstag.png', // fichiers à ajouter : le nom du train s'affiche en attendant
   'Snälltåget': 'snalltaget.png',
+  'LTG Link': 'ltg_link.png',
+  'Vivi': 'vivi.png',
+  'Elron': 'elron.png',
   'ZOU! Intermétropole': 'zou.png', // fichier à ajouter : le nom du train s'affiche en attendant
   'Travelski Night Express': 'travelski.png', // fichier à ajouter : le nom du train s'affiche en attendant
 
@@ -226,6 +229,9 @@ const BY_OPERATOR: Record<string, string> = {
   ZOU: 'zou.png',
   SKANETRAFIKEN: 'oresundstag.png',
   SNALLTAGET: 'snalltaget.png',
+  LTG_LINK: 'ltg_link.png',
+  VIVI: 'vivi.png',
+  ELRON: 'elron.png',
   NATIONAL_RAIL: '',
   TRENITALIA: 'trenitalia.png',
   ITALO: 'italo.png',

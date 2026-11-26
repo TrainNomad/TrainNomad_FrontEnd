@@ -62,6 +62,7 @@ email
 error
 euro
 event
+event_upcoming
 exclamation
 expand_more
 explore

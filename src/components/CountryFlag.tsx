@@ -170,6 +170,20 @@ const FLAGS: Record<string, ReactNode> = {
       <rect y="1.333" width="3" height="0.667" fill="#C1272D" />
     </>
   ),
+  // Pays baltes (LTG Link, Vivi, Elron)
+  LV: (
+    <>
+      <rect width="3" height="2" fill="#9E3039" />
+      <rect y="0.8" width="3" height="0.4" fill="#fff" />
+    </>
+  ),
+  EE: (
+    <>
+      <rect width="3" height="0.667" fill="#0072CE" />
+      <rect y="0.667" width="3" height="0.667" fill="#000" />
+      <rect y="1.333" width="3" height="0.667" fill="#fff" />
+    </>
+  ),
   IE: (
     <>
       <rect width="1" height="2" fill="#169B62" />

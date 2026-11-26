@@ -143,7 +143,7 @@ export function liaisonHow(s: LiaisonSummary): string {
 export function liaisonDescription(from: string, to: string, s: LiaisonSummary): string {
   return (
     `${from} → ${to} en train : ${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}, ` +
-    `premier départ à ${s.first.replace(':', 'h')}. Horaires d'une journée type, correspondances et empreinte carbone.`
+    `premier départ à ${s.first.replace(':', 'h')}. Horaires du jour et correspondances.`
   );
 }
 
@@ -155,4 +155,82 @@ export function slugify(name: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+export interface LiaisonQA {
+  q: string;
+  a: string;
+}
+
+/** Gares rangées de la plus fréquente à la moins fréquente. */
+function byFrequency(names: string[]): string[] {
+  const count = new Map<string, number>();
+  for (const n of names) count.set(n, (count.get(n) ?? 0) + 1);
+  return [...count.entries()].sort((a, b) => b[1] - a[1]).map(([n]) => n);
+}
+
+const listFr = (items: string[]) => (items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} et ${items[items.length - 1]}`);
+const hFr = (iso: string) => iso.slice(11, 16).replace(':', 'h');
+
+/**
+ * Questions fréquentes d'une liaison, rédigées à partir de la journée type (page de l'application, page générée
+ * pour les moteurs de recherche et données structurées FAQPage). Sans relevé, seulement les questions du résumé.
+ */
+export function liaisonFaq(from: string, to: string, s: LiaisonSummary, journeys: LiaisonJourney[] = []): LiaisonQA[] {
+  const faq: LiaisonQA[] = [];
+  faq.push({
+    q: `Combien de temps dure le trajet en train de ${from} à ${to} ?`,
+    a: `Le trajet le plus rapide dure ${formatDuration(s.fastest_min)}. Sur une journée de semaine type, ${s.count} trajet${s.count > 1 ? 's sont proposés' : ' est proposé'} entre ${from} et ${to}.`,
+  });
+
+  const transfers = byFrequency(journeys.filter((j) => j.transfers > 0).flatMap((j) => j.trains.slice(0, -1).map((t) => t.to)));
+  faq.push({
+    q: `Y a-t-il un train direct entre ${from} et ${to} ?`,
+    a:
+      s.direct > 0
+        ? `Oui, ${s.direct === 1 ? 'un train direct circule' : `${s.direct} trains directs circulent`} chaque jour de semaine, sans changement.`
+        : `Non, il faut au moins ${s.min_transfers === 1 ? 'une correspondance' : `${s.min_transfers} correspondances`}` +
+          (transfers.length ? `, le plus souvent à ${listFr(transfers.slice(0, 2))}.` : '.'),
+  });
+
+  faq.push({
+    q: `À quelle heure part le premier train de ${from} pour ${to} ?`,
+    a: `Le premier départ est à ${s.first.replace(':', 'h')} et le dernier à ${s.last.replace(':', 'h')}, d'après les horaires d'une journée de semaine type.`,
+  });
+
+  if (journeys.length) {
+    const departures = byFrequency(journeys.map((j) => j.trains[0]?.from).filter(Boolean));
+    const arrivals = byFrequency(journeys.map((j) => j.trains[j.trains.length - 1]?.to).filter(Boolean));
+    faq.push({
+      q: `De quelle gare partent les trains pour ${to} ?`,
+      a: `Les trains partent de ${listFr(departures.slice(0, 3))} et arrivent à ${listFr(arrivals.slice(0, 3))}.`,
+    });
+  }
+
+  faq.push({
+    q: `Quels trains relient ${from} et ${to} ?`,
+    a: `${listFr(s.train_types.slice(0, 5))}.`,
+  });
+
+  // Train de nuit : un train de nuit (couchettes, voitures-lits) qui part le soir et arrive le lendemain matin,
+  // pas une attente en gare la nuit ni un car. Réponse avec les horaires du train de nuit lui-même.
+  const sleeper = (t: LiaisonTrain) =>
+    /nuit|night|notte|sleeper|euronight|lunea/i.test(t.type) &&
+    t.arrival.slice(0, 10) > t.departure.slice(0, 10) && t.departure.slice(11, 13) >= '17' && t.arrival.slice(11, 13) >= '05';
+  const minutes = (t: LiaisonTrain) => (Date.parse(t.arrival) - Date.parse(t.departure)) / 60_000;
+  // Le train de nuit fait l'essentiel du voyage (au moins 6 h et la moitié de la durée totale)
+  const mainSleeper = (j: LiaisonJourney) => j.trains.some((t) => sleeper(t) && minutes(t) >= 360 && minutes(t) >= j.duration_min / 2);
+  const nightJourney = journeys
+    .filter(mainSleeper)
+    .sort((x, y) => x.transfers - y.transfers || x.duration_min - y.duration_min)[0];
+  const night = nightJourney?.trains.find((t) => sleeper(t) && minutes(t) >= 360);
+  if (nightJourney && night) {
+    faq.push({
+      q: `Peut-on faire ${from} → ${to} en train de nuit ?`,
+      a:
+        `Oui : le ${night.type} part de ${night.from} à ${hFr(night.departure)} et arrive à ${night.to} le lendemain à ${hFr(night.arrival)}` +
+        (nightJourney.transfers > 0 ? `, avec ${nightJourney.transfers === 1 ? 'une correspondance' : `${nightJourney.transfers} correspondances`} sur l'ensemble du trajet.` : ', sans changement.'),
+    });
+  }
+  return faq;
 }

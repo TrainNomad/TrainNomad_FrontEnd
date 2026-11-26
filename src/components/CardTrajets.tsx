@@ -117,6 +117,15 @@ export default function CardTrajet({ journey, onChoose, chooseLabel = 'Choisir' 
             </span>
           )}
           <span className="text-xs font-medium text-slate-400 first-letter:uppercase">{formatDate(journey.departure)}</span>
+          {/* Horaire pas encore publié par la compagnie : déduit des semaines précédentes */}
+          {journey.estimated && (
+            <span
+              className="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1.5"
+              title="La compagnie n'a pas encore publié les horaires de ce jour : estimés d'après les semaines précédentes, à confirmer avant de réserver"
+            >
+              <span className="material-symbols-outlined text-sm">event_upcoming</span> Horaire estimé
+            </span>
+          )}
           {/* Temps réel : à l'heure, retard, train supprimé, gare non desservie, correspondance compromise */}
           {live && (
             <RealtimeBadge

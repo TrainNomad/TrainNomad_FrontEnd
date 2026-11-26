@@ -10,4 +10,6 @@ interface ImportMetaEnv {
   readonly VITE_GOOGLE_CLIENT_ID?: string;
   /** Taille maximale d'un billet en octets (10 Mo par défaut), à garder égale au réglage serveur */
   readonly VITE_MAX_PDF_BYTES?: string;
+  /** "true" : espace ouvert mais sans lien depuis le site (cœur, boutons d'enregistrement) */
+  readonly VITE_MES_VOYAGES_DISCRET?: string;
 }

@@ -76,8 +76,10 @@ const ref = (p, name) => ({ name, id: p.id, country: p.country, lat: p.lat, lon:
 
 // ─── API joignables ? ─────────────────────────────────────────────────────────
 
+let apiOperators = new Set();
 try {
-  await getJSON(`${API}/health`, 90_000);
+  const health = await getJSON(`${API}/health`, 90_000);
+  apiOperators = new Set((health.operators ?? []).map((op) => op.id));
 } catch (err) {
   console.warn(`seo-pages : API injoignable (${err.message}), pages gardées telles quelles`);
   process.exit(0);
@@ -100,7 +102,15 @@ const globeCity = (key) => {
   const c = NETWORK.cities[key];
   return { name: c.label || c.name, near: { lat: c.lat, lon: c.lng } };
 };
-for (const [a, b] of NETWORK.routes) wanted.push({ from: globeCity(a), to: globeCity(b), orient: true });
+// Même règle que le globe (EuropeSection.tsx) : une ville avec « operateurs » attend que l'une de ces compagnies
+// soit dans l'API, sinon ses liaisons n'ont pas encore de page
+const cityReady = (key) => {
+  const needed = NETWORK.cities[key].operateurs;
+  return !needed?.length || needed.some((op) => apiOperators.has(op));
+};
+for (const [a, b] of NETWORK.routes) {
+  if (cityReady(a) && cityReady(b)) wanted.push({ from: globeCity(a), to: globeCity(b), orient: true });
+}
 for (const origin of CONFIG.liaisonsDepuis ?? []) {
   for (const g of guides) wanted.push({ from: { name: origin }, to: { name: g.name } });
 }

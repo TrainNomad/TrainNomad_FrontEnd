@@ -60,6 +60,18 @@ const OPERATOR_SOURCES: Record<string, Omit<DataSource, 'operatorName'>> = {
   EUROSTAR: {
     license: 'Données ouvertes',
   },
+  LTG_LINK: {
+    url: 'https://www.ltglink.lt',
+    license: 'Données ouvertes',
+  },
+  VIVI: {
+    url: 'https://data.gov.lv',
+    license: 'CC0',
+  },
+  ELRON: {
+    url: 'https://www.peatus.ee',
+    license: 'Données ouvertes',
+  },
   ZOU: {
     url: 'https://transport.data.gouv.fr/datasets/zou',
     license: 'Données ouvertes',

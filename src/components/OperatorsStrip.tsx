@@ -27,6 +27,9 @@ const OPERATORS: Record<string, { label: string; logo?: string; size?: string }>
   ZOU: { label: 'ZOU !', logo: 'zou.png' },
   SKANETRAFIKEN: { label: 'Öresundståg', logo: 'oresundstag.png' },
   SNALLTAGET: { label: 'Snälltåget', logo: 'snalltaget.png' },
+  LTG_LINK: { label: 'LTG Link', logo: 'ltg_link.png' },
+  VIVI: { label: 'Vivi', logo: 'vivi.png' },
+  ELRON: { label: 'Elron', logo: 'elron.png' },
   FLIXTRAIN: { label: 'FlixTrain', logo: 'FlixTrain.png' },
   NATIONAL_RAIL: { label: 'National Rail', logo: 'national rail.png' },
   // Réseaux en cours d'intégration : affichés dès que l'API les annonce dans /health

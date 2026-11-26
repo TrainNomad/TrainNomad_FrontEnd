@@ -2,6 +2,7 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { CONTACT_EMAIL, PUBLISHER_NAME } from '../lib/siteInfo';
+import { MES_VOYAGES_ENABLED } from '../mes-voyages/config';
 
 function Contact() {
   return CONTACT_EMAIL
@@ -36,7 +37,7 @@ export default function Conditions() {
           <div className="max-w-4xl mx-auto px-6 text-center fade-up">
             <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight mb-6">Conditions <span className="text-[#1d7a5a]">d'utilisation</span></h1>
             <p className="text-xl text-slate-500 max-w-2xl mx-auto">En utilisant TrainNomad, vous acceptez les présentes conditions.</p>
-            <p className="text-sm text-slate-400 mt-4 font-semibold">Dernière mise à jour : octobre 2026</p>
+            <p className="text-sm text-slate-400 mt-4 font-semibold">Dernière mise à jour : novembre 2026</p>
           </div>
         </section>
 
@@ -47,7 +48,7 @@ export default function Conditions() {
               <div className="text-center p-6">
                 <span className="material-symbols-outlined text-[#4ade80] text-4xl mb-3 block">lock_open</span>
                 <p className="text-white font-extrabold text-lg mb-1">Accès libre</p>
-                <p className="text-slate-400 text-sm mb-0">Gratuit, sans inscription, sans abonnement</p>
+                <p className="text-slate-400 text-sm mb-0">{MES_VOYAGES_ENABLED ? 'Gratuit, sans abonnement, compte facultatif' : 'Gratuit, sans inscription, sans abonnement'}</p>
               </div>
               <div className="text-center p-6">
                 <span className="material-symbols-outlined text-[#4ade80] text-4xl mb-3 block">handshake</span>
@@ -75,11 +76,11 @@ export default function Conditions() {
                 </div>
                 <h2 className="text-2xl font-extrabold text-midnight">Nature du service</h2>
               </div>
-              <p>TrainNomad est un site d'information indépendant, gratuit et accessible sans inscription, édité par un particulier. Il propose une recherche d'itinéraires en train en Europe, un outil de consultation des places TGVmax (MAX JEUNE / MAX SENIOR) disponibles, une carte d'exploration des destinations et des guides de villes.</p>
+              <p>TrainNomad est un site d'information indépendant, gratuit et accessible sans inscription{MES_VOYAGES_ENABLED && ' (un compte facultatif permet de garder ses trajets)'}, édité par un particulier. Il propose une recherche d'itinéraires en train en Europe, un outil de consultation des places TGVmax (MAX JEUNE / MAX SENIOR) disponibles, une carte d'exploration des destinations et des guides de villes.</p>
               <p>Le service s'appuie sur des données ouvertes, notamment :</p>
               <ul>
                 <li><strong className="text-midnight">SNCF Voyageurs</strong> — horaires et disponibilités TGVmax / MAX (licence ODbL)</li>
-                <li><strong className="text-midnight">Autres opérateurs et plateformes de données ouvertes</strong> — Renfe, Ouigo España, Trenitalia, Italo, CP, SNCB, données suisses, National Rail Enquiries, Eurostar, European Sleeper, FlixTrain</li>
+                <li><strong className="text-midnight">Autres opérateurs et plateformes de données ouvertes</strong> — Renfe, Ouigo España, Trenitalia, Italo, CP, SNCB, Deutsche Bahn, données suisses, National Rail Enquiries, Eurostar, European Sleeper, FlixTrain et d'autres opérateurs européens</li>
                 <li><strong className="text-midnight">Référentiels et cartographie</strong> — gares OpenStreetMap (ODbL), Wikidata (CC0), fonds de carte © MapTiler © contributeurs OpenStreetMap</li>
               </ul>
               <p className="mt-2">La liste complète des sources et de leurs licences figure dans les <Link to="/mentions-legales" className="text-[#1d7a5a] font-semibold underline">mentions légales</Link>.</p>
@@ -136,6 +137,22 @@ export default function Conditions() {
               </ul>
               <p className="mt-2 mb-0">Les données ouvertes sous-jacentes restent réutilisables directement auprès de leurs producteurs, selon leurs propres licences.</p>
             </div>
+
+            {/* Compte « Mes voyages » (affiché seulement quand l'espace est ouvert) */}
+            {MES_VOYAGES_ENABLED && (
+              <div className="bg-[#f8f7f5] rounded-[2rem] p-10 fade-up prose-section">
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center shrink-0">
+                    <span className="material-symbols-outlined text-[#1d7a5a] text-2xl">person</span>
+                  </div>
+                  <h2 className="text-2xl font-extrabold text-midnight">Compte « Mes voyages »</h2>
+                </div>
+                <p>Le compte est gratuit et facultatif : il sert à garder des trajets, des recherches et des projets de voyage, et à les retrouver sur plusieurs appareils. Vous êtes responsable de la confidentialité de votre mot de passe et des informations que vous y enregistrez.</p>
+                <p>Si vous créez un lien de partage pour un voyage, toute personne qui reçoit ce lien peut consulter ce voyage ; vous pouvez désactiver le lien à tout moment.</p>
+                <p>Vous pouvez supprimer votre compte à tout moment depuis l'espace « Mes voyages » : toutes vos données sont alors effacées. L'éditeur peut suspendre un compte utilisé de manière abusive (automatisation, tentative d'accès aux données d'autrui).</p>
+                <p className="mb-0">Le traitement des données du compte est décrit dans la <Link to="/confidentialite#compte" className="text-[#1d7a5a] font-semibold underline">politique de confidentialité</Link>.</p>
+              </div>
+            )}
 
             {/* 5. Disponibilité du service */}
             <div className="bg-[#f8f7f5] rounded-[2rem] p-10 fade-up prose-section">
