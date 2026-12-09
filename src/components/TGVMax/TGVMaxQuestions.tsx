@@ -1,28 +1,8 @@
 import { Link } from 'react-router-dom';
+import { TGVMAX_QUESTIONS } from '../../lib/tgvmaxContent';
 
-const QUESTIONS = [
-  {
-    question: 'Trouve-t-on des places MAX le vendredi soir\u00a0?',
-    answer:
-      "Rarement sur les grandes lignes : le vendredi soir et le dimanche soir sont les trains les plus demandés de la semaine. Les places se trouvent surtout du mardi au jeudi, tôt le matin ou en soirée. Pour voir d'un coup toutes les destinations ouvertes un jour donné, partez de votre gare sur la carte.",
-    link: { to: '/tgvmax/explorer', label: 'Ouvrir la carte TGVmax' },
-  },
-  {
-    question: 'La place affichée est-elle encore disponible\u00a0?',
-    answer:
-      "Les disponibilités sont une photo du matin, publiée par SNCF Voyageurs : la place a pu être réservée depuis, et le nombre de places restantes n'est pas connu. À l'inverse, des places peuvent se libérer dans la journée sans apparaître avant le lendemain.",
-  },
-  {
-    question: 'Comment réserver\u00a0?',
-    answer:
-      "Sur SNCF Connect ou l'application, avec votre abonnement MAX : TrainNomad ne vend aucun billet. Pour un changement de siège, réservez les deux billets séparément, sur le même train.",
-  },
-  {
-    question: "Pourquoi les OUIGO n'apparaissent-ils pas\u00a0?",
-    answer:
-      'Les données publiées par SNCF Voyageurs ne couvrent que les TGV INOUI et les Intercités : les trains OUIGO ne peuvent pas être affichés.',
-  },
-];
+// Textes partagés avec la version pré-rendue de la page (scripts/prerender.mjs)
+const QUESTIONS = TGVMAX_QUESTIONS;
 
 /** Questions des abonnés MAX, en bas de la page /tgvmax (accordéon <details>, fonctionne sans JavaScript). */
 export function TGVMaxQuestions() {

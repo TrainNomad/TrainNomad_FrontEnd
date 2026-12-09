@@ -10,6 +10,7 @@ import { savedSearchUrl, todayIso, validPlaceId } from '../lib/itinerary';
 import type { SavedSearch } from '../lib/types';
 import { Alert, Button, Card, ConfirmButton, EmptyState, Field, formatDay, inputClass } from '../ui';
 import { PlacePicker } from './PlacePicker';
+import { DateInput } from './DateInput';
 
 function describeFilters(search: SavedSearch): string[] {
   const out: string[] = [];
@@ -106,7 +107,7 @@ function NewSavedSearch({ onCreated, onCancel }: { onCreated: (s: SavedSearch) =
       <PlacePicker idPrefix="mv-search" from={from} to={to} onFrom={setFrom} onTo={setTo} />
       <div className="grid sm:grid-cols-2 gap-4">
         <Field label="Date (facultative)" htmlFor="mv-search-date">
-          <input id="mv-search-date" type="date" value={date} min={todayIso()} onChange={(e) => setDate(e.target.value)} className={inputClass} />
+          <DateInput id="mv-search-date" value={date} onChange={setDate} allowPast={false} clearable placeholder="Sans date" />
         </Field>
         <Field label="Nom (facultatif)" htmlFor="mv-search-label">
           <input id="mv-search-label" maxLength={120} value={label} onChange={(e) => setLabel(e.target.value)} className={inputClass} placeholder="Week-end à Milan" />

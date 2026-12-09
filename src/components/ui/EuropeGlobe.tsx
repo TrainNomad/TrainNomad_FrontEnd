@@ -223,8 +223,8 @@ export function EuropeGlobe({
       } else {
         // Sur un cadre large (ordinateur), c'est la hauteur qui limite la taille du globe
         radius = zoom * Math.min(width, height * 0.75);
-        // Le centre du réseau tombe un peu sous le milieu du cadre, l'horizon reste visible en haut
-        cy = height * 0.66 + radius * Math.sin(tilt * DEG);
+        // Le centre du réseau tombe au milieu du cadre : du nord de la Laponie au sud de l'Espagne, tout reste visible
+        cy = height * 0.5 + radius * Math.sin(tilt * DEG);
       }
       // Densité des points selon le zoom : environ DOT_SPACING_PX entre deux points à l'écran. Pas arrondi
       // (0,5 ; 0,35 ; 0,25 ; 0,18…) pour ne pas recalculer à chaque redimensionnement ; à 0,5° et plus,

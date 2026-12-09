@@ -8,8 +8,8 @@ export type LatLng = [number, number];
 
 /** Pays dont les tracés sont dans public/traces/ (ailleurs, aucun fichier à demander). */
 export const TRACED_COUNTRIES = new Set([
-  'AT', 'BE', 'CH', 'CZ', 'DE', 'DK', 'ES', 'FR', 'GB', 'HR', 'HU', 'IE', 'IT', 'LT', 'LU', 'MC', 'NL', 'PL', 'PT', 'RO',
-  'RS', 'SE', 'SI', 'SK', 'UA',
+  'AT', 'BE', 'CH', 'CZ', 'DE', 'DK', 'EE', 'ES', 'FR', 'GB', 'HR', 'HU', 'IE', 'IT', 'LT', 'LU', 'LV', 'MC', 'ME', 'MK',
+  'NL', 'NO', 'PL', 'PT', 'RO', 'RS', 'SE', 'SI', 'SK', 'UA',
 ]);
 
 interface Variant {

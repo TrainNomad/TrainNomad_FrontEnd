@@ -350,11 +350,6 @@ input[type="date"] {
 .group:hover .defilement {
   animation-play-state: paused;
 }
-@media (prefers-reduced-motion: reduce) {
-  .defilement {
-    animation: none;
-  }
-}
 
 /* Utilitaires en dernier : ils l'emportent sur les styles ci-dessus (comme avec l'ancien Tailwind CDN). */
 @tailwind utilities;

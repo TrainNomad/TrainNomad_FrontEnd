@@ -23,6 +23,8 @@ capture
 cards
 category
 center_focus_strong
+check
+check_circle
 circle
 class
 close
@@ -34,6 +36,7 @@ colors
 comment
 compare
 conditions
+confirmation_number
 construction
 cookie
 copyright
@@ -62,6 +65,7 @@ email
 error
 euro
 event
+event_seat
 event_upcoming
 exclamation
 expand_more
@@ -83,6 +87,7 @@ gradient
 group
 handshake
 height
+help
 highlight
 history
 home
@@ -137,6 +142,7 @@ password
 pattern
 pause
 pending
+percent
 person
 photo
 pin
@@ -151,6 +157,7 @@ remove
 repeat
 route
 router
+rule
 save
 scale
 schedule

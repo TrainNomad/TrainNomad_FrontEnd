@@ -108,6 +108,16 @@ const FLAGS: Record<string, ReactNode> = {
       <rect y="0.84" width="3" height="0.33" fill="#FECC02" />
     </>
   ),
+  // Norvège : croix bleue bordée de blanc sur fond rouge (proportions 22:16 ramenées au 3:2)
+  NO: (
+    <>
+      <rect width="3" height="2" fill="#BA0C2F" />
+      <rect x="0.818" width="0.545" height="2" fill="#fff" />
+      <rect y="0.75" width="3" height="0.5" fill="#fff" />
+      <rect x="0.955" width="0.273" height="2" fill="#00205B" />
+      <rect y="0.875" width="3" height="0.25" fill="#00205B" />
+    </>
+  ),
   HU: (
     <>
       <rect width="3" height="0.667" fill="#CE2939" />
@@ -182,6 +192,36 @@ const FLAGS: Record<string, ReactNode> = {
       <rect width="3" height="0.667" fill="#0072CE" />
       <rect y="0.667" width="3" height="0.667" fill="#000" />
       <rect y="1.333" width="3" height="0.667" fill="#fff" />
+    </>
+  ),
+  // Balkans et Grèce (Srbija Voz, ŽPCG, BDŽ, MŽT, Hellenic Train)
+  BG: (
+    <>
+      <rect width="3" height="0.667" fill="#fff" />
+      <rect y="0.667" width="3" height="0.667" fill="#00966E" />
+      <rect y="1.333" width="3" height="0.667" fill="#D62612" />
+    </>
+  ),
+  ME: (
+    <>
+      <rect width="3" height="2" fill="#C6A414" />
+      <rect x="0.1" y="0.1" width="2.8" height="1.8" fill="#D3010C" />
+      <circle cx="1.5" cy="1" r="0.42" fill="#C6A414" />
+    </>
+  ),
+  MK: (
+    <>
+      <rect width="3" height="2" fill="#D20000" />
+      <path d="M1.5 1 L0 0 H0.45 Z M1.5 1 L3 0 H2.55 Z M1.5 1 L0 2 H0.45 Z M1.5 1 L3 2 H2.55 Z M1.5 1 L1.3 0 H1.7 Z M1.5 1 L1.3 2 H1.7 Z M1.5 1 L0 0.8 V1.2 Z M1.5 1 L3 0.8 V1.2 Z" fill="#FFE600" />
+      <circle cx="1.5" cy="1" r="0.36" fill="#FFE600" stroke="#D20000" strokeWidth="0.06" />
+    </>
+  ),
+  GR: (
+    <>
+      <rect width="3" height="2" fill="#0D5EAF" />
+      <path d="M0 0.333 H3 M0 1 H3 M0 1.667 H3" stroke="#fff" strokeWidth="0.222" />
+      <rect width="1.111" height="1.111" fill="#0D5EAF" />
+      <path d="M0.555 0 V1.111 M0 0.555 H1.111" stroke="#fff" strokeWidth="0.222" />
     </>
   ),
   IE: (

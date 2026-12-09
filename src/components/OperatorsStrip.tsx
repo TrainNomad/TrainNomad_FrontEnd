@@ -1,6 +1,21 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { API_BASE_URL } from '../config';
+import LOGO_RATIOS from '../lib/logosBandeau.json';
+
+/**
+ * Taille d'un logo dans le bandeau : même surface pour tous (un logo carré et un logo très allongé paraissent de
+ * même taille), d'après les proportions des copies sans marges de public/assets/compagnies/bandeau/
+ * (scripts/logos-bandeau.py). Hauteur bornée pour les cas extrêmes.
+ */
+const LOGO_AREA = 30 * 30 * 2.6; // px² : un logo de proportions courantes (2,6) fait 30 px de haut
+function logoSize(file: string): { width: number; height: number } | null {
+  const ratio = (LOGO_RATIOS as Record<string, number>)[file];
+  if (!ratio) return null;
+  const height = Math.min(36, Math.max(18, Math.sqrt(LOGO_AREA / ratio)));
+  return { width: Math.round(height * ratio), height: Math.round(height) };
+}
+const bandeauFile = (file: string) => (file.toLowerCase().endsWith('.svg') ? file : file.replace(/.[^.]+$/, '.png'));
 
 interface Operator {
   id: string;
@@ -9,18 +24,17 @@ interface Operator {
 
 /**
  * Logo (public/assets/compagnies/) et nom court par opérateur de l'API ; sans logo, le nom s'affiche en texte.
- * `size` : classes Tailwind de taille quand le logo n'occupe qu'une partie de l'image (marges, petit texte) ;
- * avec une largeur fixe, l'image est recadrée au centre (object-cover).
+ * Taille à l'écran : logoSize() (même surface pour tous les logos).
  */
-const OPERATORS: Record<string, { label: string; logo?: string; size?: string }> = {
+const OPERATORS: Record<string, { label: string; logo?: string }> = {
   SNCF: { label: 'SNCF', logo: 'sncf.png' },
   EUROSTAR: { label: 'Eurostar', logo: 'eurostar.png' },
   RENFE: { label: 'Renfe', logo: 'renfe.png' },
-  TRENITALIA: { label: 'Trenitalia', logo: 'trenitalia.png', size: 'h-9 w-auto max-w-[120px] object-contain' },
+  TRENITALIA: { label: 'Trenitalia', logo: 'trenitalia.png' },
   ITALO: { label: 'Italo', logo: 'italo.png' },
   SNCB: { label: 'SNCB', logo: 'SNCB.png' },
-  SWISS: { label: 'CFF', logo: 'sbb.png', size: 'h-8 w-auto max-w-[120px] object-contain' },
-  CP: { label: 'CP', logo: 'Comboios-de-Portugal.png', size: 'h-9 w-auto max-w-[120px] object-contain' },
+  SWISS: { label: 'CFF', logo: 'sbb.png' },
+  CP: { label: 'CP', logo: 'Comboios-de-Portugal.png' },
   OUIGO_ES: { label: 'Ouigo España', logo: 'ouigo.png' },
   EUROPEAN_SLEEPER: { label: 'European Sleeper', logo: 'european_sleeper.png' },
   TRAVELSKI: { label: 'Travelski Night Express', logo: 'travelski.png' },
@@ -34,7 +48,7 @@ const OPERATORS: Record<string, { label: string; logo?: string; size?: string }>
   NATIONAL_RAIL: { label: 'National Rail', logo: 'national rail.png' },
   // Réseaux en cours d'intégration : affichés dès que l'API les annonce dans /health
   NS: { label: 'NS', logo: 'NS.png' },
-  TRENORD: { label: 'Trenord', logo: 'trenord.png', size: 'h-6 w-[96px] object-cover' },
+  TRENORD: { label: 'Trenord', logo: 'trenord.png' },
   DB: { label: 'Deutsche Bahn', logo: 'db.png' },
   // Compagnies étrangères des flux allemands (build_network.py) : leur nom tant que le logo n'est pas ajouté
   OBB: { label: 'ÖBB', logo: 'obb.png' },
@@ -67,6 +81,12 @@ const OPERATORS: Record<string, { label: string; logo?: string; size?: string }>
   TRANSMANCHE: { label: 'Transmanche', logo: 'transmanche.png' },
   IRISH_RAIL: { label: 'Irish Rail', logo: 'irish_rail.png' },
   NI_RAILWAYS: { label: 'NI Railways', logo: 'ni_railways.png' },
+  IRISH_FERRIES: { label: 'Irish Ferries', logo: 'irish_ferries.svg' },
+  // Norvège (Go-Ahead : logo du groupe)
+  VY: { label: 'Vy', logo: 'vy.png' },
+  SJ_NORD: { label: 'SJ Nord', logo: 'sj_nord.png' },
+  GO_AHEAD_NORGE: { label: 'Go-Ahead Norge', logo: 'go_ahead.png' },
+  FLYTOGET: { label: 'Flytoget', logo: 'flytoget.png' },
 };
 
 /** Flux distincts dans l'API, une seule compagnie pour le visiteur : grandes lignes et régional de la DB. */
@@ -127,9 +147,10 @@ export function OperatorsStrip() {
             </Link>
           </p>
           {/* Défilement continu : la liste est écrite deux fois et glisse de la largeur d'une copie, sans à-coup.
-              Survol : pause. Mouvement réduit demandé par le système : une seule copie, défilable à la main. */}
+              Survol : pause. Le défilement est gardé même quand Windows réduit les animations (Edge l'applique
+              alors à tout le site) : sinon la liste restait figée avec une barre de défilement. */}
           <div
-            className="group overflow-hidden motion-reduce:overflow-x-auto -mx-6 md:mx-0"
+            className="group overflow-hidden -mx-6 md:mx-0"
             style={{ maskImage: 'linear-gradient(to right, transparent, black 8%, black 92%, transparent)' }}
           >
             <div
@@ -149,7 +170,7 @@ export function OperatorsStrip() {
 /** Une copie de la liste ; `hidden` : la copie qui sert seulement à boucler (ignorée des lecteurs d'écran). */
 function OperatorList({ operators, hidden = false }: { operators: Operator[]; hidden?: boolean }) {
   return (
-    <ul className={`flex items-center py-2 ${hidden ? 'motion-reduce:hidden' : ''}`} aria-hidden={hidden || undefined}>
+    <ul className="flex items-center py-2" aria-hidden={hidden || undefined}>
       {operators.map((op) => (
         // marge à droite plutôt que gap : les deux copies ont exactement la même largeur
         <li key={op.id} className="flex-shrink-0 pr-10" title={OPERATORS[op.id]?.label ?? op.name}>
@@ -168,14 +189,19 @@ function OperatorLogo({ op, hidden }: { op: Operator; hidden: boolean }) {
   if (!known?.logo || failed) {
     return <span className="text-sm font-bold text-slate-400 whitespace-nowrap">{label}</span>;
   }
+  const size = logoSize(known.logo);
   return (
     <img
-      src={`/assets/compagnies/${known.logo}`}
+      // copie sans marges (scripts/logos-bandeau.py) ; logo pas encore traité : fichier d'origine
+      src={size ? `/assets/compagnies/bandeau/${bandeauFile(known.logo)}` : `/assets/compagnies/${known.logo}`}
       alt={hidden ? '' : label}
       loading="lazy"
+      width={size?.width}
+      height={size?.height}
+      style={size ? { width: size.width, height: size.height } : undefined}
       onError={() => setFailed(true)}
       // mix-blend-multiply : les logos à fond blanc se fondent dans le dégradé de l'accueil
-      className={`${known.size ?? 'h-6 w-auto max-w-[120px] object-contain'} mix-blend-multiply grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition`}
+      className={`${size ? 'object-contain' : 'h-6 w-auto max-w-[120px] object-contain'} mix-blend-multiply grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition`}
     />
   );
 }

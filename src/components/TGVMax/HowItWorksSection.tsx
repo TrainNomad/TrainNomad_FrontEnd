@@ -1,27 +1,8 @@
+import { TGVMAX_STEPS } from '../../lib/tgvmaxContent';
+
 export function HowItWorksSection() {
-  const steps = [
-    {
-      number: '01',
-      title: 'Choisissez votre trajet',
-      description:
-        "Départ, arrivée et date : le moteur de recherche TGVmax repère immédiatement les disponibilités avec votre abonnement MAX.",
-      icon: 'fa-magnifying-glass',
-    },
-    {
-      number: '02',
-      title: 'Repérez les places',
-      description:
-        "Seuls les trains avec une place MAX disponible sont proposés, d'après les données SNCF mises à jour chaque matin.",
-      icon: 'fa-eye',
-    },
-    {
-      number: '03',
-      title: 'Changez de siège en route',
-      description:
-        "Trajet complet ? Le moteur combine deux billets MAX dans le même train : vous changez simplement de siège à un arrêt intermédiaire.",
-      icon: 'fa-shuffle',
-    },
-  ];
+  // Textes partagés avec la version pré-rendue de la page (scripts/prerender.mjs)
+  const steps = TGVMAX_STEPS;
 
   return (
     <section className="py-20 md:py-32 bg-white">

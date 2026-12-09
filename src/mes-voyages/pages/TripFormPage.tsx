@@ -7,6 +7,7 @@ import { errorMessage } from '../lib/errors';
 import { addDays, todayIso } from '../lib/itinerary';
 import { TRIP_STATUS_LABELS, type TripInput, type TripStatus } from '../lib/types';
 import { Alert, Button, Card, Field, inputClass, PageLoader, PageShell } from '../ui';
+import { useDateRange } from '../components/DateInput';
 
 const EMPTY: TripInput = { title: '', start_date: '', end_date: null, status: 'planned', notes: null };
 
@@ -37,6 +38,14 @@ export default function TripFormPage() {
   }, [id, navigate]);
 
   const set = <K extends keyof TripInput>(key: K, v: TripInput[K]) => setValue((prev) => ({ ...prev, [key]: v }));
+  // Début et fin : le calendrier du site, qui sélectionne la période en une fois
+  const dates = useDateRange({
+    startId: 'mv-start',
+    endId: 'mv-end',
+    start: value.start_date,
+    end: value.end_date,
+    onChange: (start, end) => setValue((prev) => ({ ...prev, start_date: start, end_date: end })),
+  });
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
@@ -82,18 +91,12 @@ export default function TripFormPage() {
           </Field>
           <div className="grid sm:grid-cols-2 gap-5">
             <Field label="Début" htmlFor="mv-start">
-              <input id="mv-start" type="date" required value={value.start_date} onChange={(e) => set('start_date', e.target.value)} className={inputClass} />
+              {dates.startField}
             </Field>
             <Field label="Fin (facultative)" htmlFor="mv-end">
-              <input
-                id="mv-end"
-                type="date"
-                min={value.start_date || undefined}
-                value={value.end_date ?? ''}
-                onChange={(e) => set('end_date', e.target.value || null)}
-                className={inputClass}
-              />
+              {dates.endField}
             </Field>
+            {dates.picker}
           </div>
           <Field
             label="Statut"

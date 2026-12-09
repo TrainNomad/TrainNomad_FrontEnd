@@ -41,7 +41,15 @@
     "cherbourg": { "lat": 49.6333, "lng": -1.6167, "name": "Cherbourg", "operateurs": ["IRISH_FERRIES"] },
     "tallinn": { "lat": 59.437, "lng": 24.7536, "name": "Tallinn", "operateurs": ["ELRON"] },
     "vilnius": { "lat": 54.6872, "lng": 25.2797, "name": "Vilnius", "operateurs": ["LTG_LINK"] },
-    "riga": { "lat": 56.9496, "lng": 24.1052, "name": "Riga", "operateurs": ["VIVI"] }
+    "riga": { "lat": 56.9496, "lng": 24.1052, "name": "Riga", "operateurs": ["VIVI"] },
+    "stockholm": { "lat": 59.3299, "lng": 18.0575, "label": "Stockholm", "operateurs": ["SNALLTAGET", "VY"] },
+    "oslo": { "lat": 59.9110, "lng": 10.7531, "label": "Oslo", "operateurs": ["VY"] },
+    "bergen": { "lat": 60.3903, "lng": 5.3334, "label": "Bergen", "labelSide": "left", "operateurs": ["VY"] },
+    "kiruna": { "lat": 67.8677, "lng": 20.2000, "label": "Kiruna", "operateurs": ["VY"] },
+    "belgrade": { "lat": 44.8125, "lng": 20.4612, "label": "Belgrade", "operateurs": ["MAV", "SRBIJAVOZ"] },
+    "podgorica": { "lat": 42.4304, "lng": 19.2594, "name": "Podgorica", "operateurs": ["SRBIJAVOZ", "ZPCG"] },
+    "bucarest": { "lat": 44.4268, "lng": 26.1025, "label": "Bucarest", "operateurs": ["MAV", "BDZ"] },
+    "sofia": { "lat": 42.6977, "lng": 23.3219, "label": "Sofia", "operateurs": ["BDZ"] }
   },
   "routes": [
     ["paris", "london"],
@@ -88,6 +96,14 @@
     ["vienne", "zagreb"], 
     ["zagreb", "split"], 
     ["cherbourg", "dublin"],
-    ["paris", "cherbourg"]
+    ["paris", "cherbourg"],
+    ["budapest", "belgrade"],
+    ["belgrade", "podgorica"],
+    ["budapest", "bucarest"],
+    ["bucarest", "sofia"],
+    ["copenhague", "stockholm"],
+    ["copenhague", "oslo"],
+    ["oslo", "bergen"],
+    ["stockholm", "kiruna"]
   ]
 }

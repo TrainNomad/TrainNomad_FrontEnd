@@ -10,7 +10,20 @@ interface DateRangePickerProps {
   onChange: (depart: CalendarDate, retour: CalendarDate | null) => void;
   onClose: () => void;
   singleDate?: boolean;
+  /** Dates passées sélectionnables (espace « Mes voyages » : voyages déjà faits) */
+  allowPast?: boolean;
+  /** Première date sélectionnable (ex. : fin d'un voyage, pas avant son début) */
+  minDate?: CalendarDate | null;
+  /** Onglet ouvert au départ : 'return' pour modifier directement la seconde date */
+  initialTab?: 'depart' | 'return';
+  /** Libellés des deux dates (par défaut Aller / Retour) */
+  labels?: { start: string; end: string; addEnd: string };
 }
+
+const DEFAULT_LABELS = { start: 'Aller', end: 'Retour', addEnd: '+ Ajouter retour' };
+/** « mer. 3 déc. » */
+const shortDate = (d: CalendarDate) =>
+  new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(d.year, d.month - 1, d.day));
 
 export function DateRangePicker({
   departDate: initialDepart,
@@ -18,12 +31,16 @@ export function DateRangePicker({
   onChange,
   onClose,
   singleDate = false,
+  allowPast = false,
+  minDate = null,
+  initialTab = 'depart',
+  labels = DEFAULT_LABELS,
 }: DateRangePickerProps) {
   // Le calendrier est rendu dans <body> (portal) : on lui réapplique le thème du réseau courant.
   const { network } = useNetwork();
   const [tempDepart, setTempDepart] = useState<CalendarDate>(initialDepart);
   const [tempReturn, setTempReturn] = useState<CalendarDate | null>(initialReturn);
-  const [activeTab, setActiveTab] = useState<'depart' | 'return'>('depart');
+  const [activeTab, setActiveTab] = useState<'depart' | 'return'>(singleDate ? 'depart' : initialTab);
   const [currentMonth, setCurrentMonth] = useState<CalendarDate>(initialDepart);
 
   const modalRef = useRef<HTMLDivElement>(null);
@@ -115,7 +132,8 @@ export function DateRangePicker({
 
   const isStartDate = (date: CalendarDate) => date.compare(tempDepart) === 0;
   const isEndDate = (date: CalendarDate) => tempReturn && date.compare(tempReturn) === 0;
-  const isDisabled = (date: CalendarDate) => date.compare(todayDate) < 0;
+  const isDisabled = (date: CalendarDate) =>
+    (!allowPast && date.compare(todayDate) < 0) || (!!minDate && date.compare(minDate) < 0);
   const isToday = (date: CalendarDate) => date.compare(todayDate) === 0;
 
   // Utilisation de React Portal pour détacher le modal du flux HTML et le superposer à tout (z-index maximal)
@@ -136,7 +154,7 @@ export function DateRangePicker({
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >
-              Aller : {tempDepart.toString()}
+              {labels.start} : {shortDate(tempDepart)}
             </button>
 
             {tempReturn ? (
@@ -148,7 +166,7 @@ export function DateRangePicker({
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
-                <span>Retour : {tempReturn.toString()}</span>
+                <span>{labels.end} : {shortDate(tempReturn)}</span>
                 <button
                   onClick={handleClearReturn}
                   className="p-0.5 rounded-full hover:bg-white/20 transition-colors"
@@ -165,7 +183,7 @@ export function DateRangePicker({
                     : 'border-slate-300 text-slate-500 hover:bg-slate-50'
                 }`}
               >
-                + Ajouter retour
+                {labels.addEnd}
               </button>
             )}
           </div>

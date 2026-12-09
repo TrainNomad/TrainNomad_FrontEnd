@@ -11,6 +11,7 @@ import { defaultTimezone, searchUrl, TIMEZONES, validPlaceId, zonedToIso } from 
 import type { Trip, TripLeg } from '../lib/types';
 import { Alert, Button, buttonClass, Field, inputClass, parseEuros } from '../ui';
 import { PlacePicker } from './PlacePicker';
+import { DateInput } from './DateInput';
 import { setTargetTrip } from '../target';
 import { CURRENCIES, type Currency } from '../lib/currency';
 
@@ -46,7 +47,7 @@ export function SearchForTrip({ trip }: { trip: Trip }) {
       <PlacePicker idPrefix="mv-leg-search" from={from} to={to} onFrom={setFrom} onTo={setTo} />
       <div className="grid sm:grid-cols-[1fr_auto] gap-3 items-end">
         <Field label="Date" htmlFor="mv-leg-search-date">
-          <input id="mv-leg-search-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} className={inputClass} />
+          <DateInput id="mv-leg-search-date" value={date} onChange={setDate} allowPast={false} />
         </Field>
         {from && to && date ? (
           <Link to={searchUrl('europe', from, to, date)} onClick={() => setTargetTrip(trip)} className={buttonClass('primary')}>
@@ -141,13 +142,13 @@ export function ManualLegForm({ trip, position, onAdded, onCancel }: { trip: Tri
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <Field label="Date de départ" htmlFor="mv-leg-date">
-          <input id="mv-leg-date" type="date" required value={date} onChange={(e) => setDate(e.target.value)} className={inputClass} />
+          <DateInput id="mv-leg-date" required value={date} onChange={setDate} />
         </Field>
         <Field label="Heure (facultative)" htmlFor="mv-leg-dep">
           <input id="mv-leg-dep" type="time" value={depTime} onChange={(e) => setDepTime(e.target.value)} className={inputClass} />
         </Field>
         <Field label="Date d'arrivée" htmlFor="mv-leg-arr-date">
-          <input id="mv-leg-arr-date" type="date" min={date} value={arrDate} onChange={(e) => setArrDate(e.target.value)} className={inputClass} placeholder="Même jour" />
+          <DateInput id="mv-leg-arr-date" min={date} value={arrDate} onChange={setArrDate} clearable placeholder="Même jour" />
         </Field>
         <Field label="Heure d'arrivée" htmlFor="mv-leg-arr">
           <input id="mv-leg-arr" type="time" value={arrTime} onChange={(e) => setArrTime(e.target.value)} className={inputClass} />

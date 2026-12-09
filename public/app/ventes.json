@@ -1,0 +1,20 @@
+{
+  "_lisezmoi": "Ouverture des ventes par compagnie, lue par l'application (alerte « Me prévenir à l'ouverture »). openUntil : billets en vente jusqu'à cette date de voyage (ventes par vagues). next : prochaine vague annoncée (date d'ouverture, dernier jour couvert). rules : date propre à certains trains (match = morceau du type de train, sans accents ni majuscules). abroadUntil : trajets vers l'étranger. daysAhead : vente ouverte N jours avant le départ (estimation). Une copie est livrée avec l'application (trainnomad-android/app/src/main/assets/ventes.json) pour le hors-ligne.",
+  "updated": "2026-12-08",
+  "sellers": {
+    "SNCF": {
+      "openUntil": "2027-07-02",
+      "abroadUntil": "2027-03-31",
+      "rules": [
+        { "match": "intercites", "openUntil": "2027-03-31" },
+        { "match": "lyria", "openUntil": "2027-03-31" }
+      ],
+      "next": null
+    },
+    "TRENITALIA": { "daysAhead": 180 },
+    "DB": { "daysAhead": 180 },
+    "EUROSTAR": { "daysAhead": 180 },
+    "OBB": { "daysAhead": 180 },
+    "OEBB": { "daysAhead": 180 }
+  }
+}

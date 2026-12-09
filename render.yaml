@@ -169,6 +169,60 @@ services:
       - type: rewrite
         source: /guides/prague
         destination: /guides/prague/index.html
+      - type: rewrite
+        source: /guides/london
+        destination: /guides/london/index.html
+      - type: rewrite
+        source: /guides/strasbourg
+        destination: /guides/strasbourg/index.html
+      - type: rewrite
+        source: /guides/vienna
+        destination: /guides/vienna/index.html
+      - type: rewrite
+        source: /guides/nice
+        destination: /guides/nice/index.html
+      - type: rewrite
+        source: /guides/bordeaux
+        destination: /guides/bordeaux/index.html
+      - type: rewrite
+        source: /guides/venice
+        destination: /guides/venice/index.html
+      - type: rewrite
+        source: /guides/naples
+        destination: /guides/naples/index.html
+      - type: rewrite
+        source: /guides/dublin
+        destination: /guides/dublin/index.html
+      - type: rewrite
+        source: /guides/munich
+        destination: /guides/munich/index.html
+      - type: rewrite
+        source: /guides/copenhagen
+        destination: /guides/copenhagen/index.html
+      - type: rewrite
+        source: /guides/lille
+        destination: /guides/lille/index.html
+      - type: rewrite
+        source: /guides/montpellier
+        destination: /guides/montpellier/index.html
+      - type: rewrite
+        source: /guides/nantes
+        destination: /guides/nantes/index.html
+      - type: rewrite
+        source: /guides/rennes
+        destination: /guides/rennes/index.html
+      - type: rewrite
+        source: /guides/toulouse
+        destination: /guides/toulouse/index.html
+      - type: rewrite
+        source: /guides/budapest
+        destination: /guides/budapest/index.html
+      - type: rewrite
+        source: /guides/krakow
+        destination: /guides/krakow/index.html
+      - type: rewrite
+        source: /guides/zurich
+        destination: /guides/zurich/index.html
       # Tout le reste (résultats de recherche, anciennes adresses, pages inconnues) : l'application
       - type: rewrite
         source: /*

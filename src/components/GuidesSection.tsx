@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { Guide } from '../types';
+import { useGuideDetail } from '../hooks/useGuides';
+import { formatDuration } from '../lib/format';
+import { SEO_PAGES } from '../lib/seoPages';
 
 const guidepath = '/assets/guides';
 
@@ -10,7 +13,6 @@ const GUIDES: Guide[] = [
     city: 'Barcelone',
     country: 'Espagne',
     title: 'Gaudí, tapas et soleil catalan',
-    subtitle: '3 jours à Barcelone',
     image: `${guidepath}/barcelone-cover.webp`,
     href: '/guides/barcelone',
     duration: '6h50',
@@ -24,7 +26,6 @@ const GUIDES: Guide[] = [
     city: 'Lyon',
     country: 'France',
     title: 'Bouchons, traboules et Fourvière',
-    subtitle: '2 jours à Lyon',
     image: `${guidepath}/lyon-cover.webp`,
     href: '/guides/lyon',
     duration: '2h00',
@@ -38,7 +39,6 @@ const GUIDES: Guide[] = [
     city: 'Berlin',
     country: 'Allemagne',
     title: 'Histoire et avant-garde',
-    subtitle: '3 jours à Berlin',
     image: `${guidepath}/berlin-cover.webp`,
     href: '/guides/berlin',
     duration: '8h00',
@@ -90,6 +90,14 @@ interface GuideCardProps {
 
 function GuideCard({ guide }: GuideCardProps) {
   const [imgError, setImgError] = useState(false);
+  // Nombre de jours : celui de l'itinéraire du guide (API des guides), jamais écrit en dur
+  const { guide: detail } = useGuideDetail(guide.id);
+  const days = detail?.itinerary?.length ?? 0;
+  const subtitle = days > 0 ? `${days} jour${days > 1 ? 's' : ''} à ${guide.city}` : `Guide de ${guide.city}`;
+  // Durée et train direct depuis Paris : page de liaison /train/paris-<ville>/ (relevé de la journée type)
+  const summary = SEO_PAGES.liaisons.find((l) => l.slug === `paris-${guide.id}`)?.summary;
+  const duration = summary ? formatDuration(summary.fastest_min) : guide.duration;
+  const badge = summary ? (summary.direct > 0 ? 'Train direct' : 'Avec correspondance') : guide.badge;
 
   const badgeStyle =
     guide.badgeStyle === 'direct'
@@ -118,7 +126,7 @@ function GuideCard({ guide }: GuideCardProps) {
         {/* Badge */}
         <div className="absolute top-4 left-4">
           <span className="px-2.5 py-1 rounded-full text-[11px] font-bold" style={badgeStyle}>
-            {guide.badge}
+            {badge}
           </span>
         </div>
 
@@ -127,7 +135,7 @@ function GuideCard({ guide }: GuideCardProps) {
           <span className="material-symbols-outlined text-sm" style={{ color: '#1d7a5a' }}>
             schedule
           </span>
-          {guide.duration}{' '}
+          {duration}{' '}
           <span className="text-slate-400 font-normal">de Paris</span>
         </div>
         {/* Pas de prix « dès … » : sans source ni date, il contredirait « aucun prix affiché » */}
@@ -137,7 +145,7 @@ function GuideCard({ guide }: GuideCardProps) {
         {guide.country} · {guide.city}
       </div>
       <h3 className="font-bold text-xl text-midnight mb-1">{guide.title}</h3>
-      <p className="text-sm text-slate-500">{guide.subtitle}</p>
+      <p className="text-sm text-slate-500">{subtitle}</p>
     </Link>
   );
 }

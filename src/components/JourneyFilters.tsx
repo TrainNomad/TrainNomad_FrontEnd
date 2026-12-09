@@ -1,6 +1,14 @@
 import { useEffect, useState } from 'react';
 import type { Journey } from '../types/api';
 import AnimatedFilterButton from './AnimatedFilterButton';
+import { useNetwork } from '../network/NetworkContext';
+import {
+  INTERRAIL_CHECKED_ON,
+  INTERRAIL_RULES_URL,
+  isPassCompatible,
+  setInterrailPass,
+  useInterrailPass,
+} from '../lib/interrail';
 
 export interface JourneyFilterValue {
   /** 0 : directs uniquement · null : pas de limite */
@@ -9,13 +17,15 @@ export interface JourneyFilterValue {
   trainTypes: string[];
   /** Écarter les trajets avec une nuit en gare (plus de 5 h d'attente en correspondance) */
   noLongWait: boolean;
+  /** Pass Interrail : écarter les trajets avec un train ou un ferry hors pass (filtre local, inconnu de l'API) */
+  interrailOnly: boolean;
 }
 
-export const NO_FILTERS: JourneyFilterValue = { maxTransfers: null, trainTypes: [], noLongWait: false };
+export const NO_FILTERS: JourneyFilterValue = { maxTransfers: null, trainTypes: [], noLongWait: false, interrailOnly: false };
 
 /** Nombre de critères actifs, affiché sur le bouton « Filtres » */
 export const activeFilterCount = (f: JourneyFilterValue) =>
-  Number(f.maxTransfers !== null) + Number(f.trainTypes.length > 0) + Number(f.noLongWait);
+  Number(f.maxTransfers !== null) + Number(f.trainTypes.length > 0) + Number(f.noLongWait) + Number(f.interrailOnly);
 
 export const hasActiveFilters = (f: JourneyFilterValue) => activeFilterCount(f) > 0;
 
@@ -26,6 +36,7 @@ export function filtersFromParams(params: URLSearchParams): JourneyFilterValue {
     maxTransfers: Number.isFinite(max) && max >= 0 ? max : null,
     trainTypes: (params.get('train_types') ?? '').split(',').map((t) => t.trim()).filter(Boolean),
     noLongWait: params.get('long_wait') === '0',
+    interrailOnly: params.get('interrail') === '1',
   };
 }
 
@@ -36,6 +47,8 @@ export function writeFiltersToParams(params: URLSearchParams, f: JourneyFilterVa
   else params.delete('train_types');
   if (f.noLongWait) params.set('long_wait', '0');
   else params.delete('long_wait');
+  if (f.interrailOnly) params.set('interrail', '1');
+  else params.delete('interrail');
 }
 
 /** Filtrage côté client, en complément de l'API (trajets déjà chargés, API pas encore à jour). */
@@ -44,7 +57,8 @@ export function applyFilters(journeys: Journey[], f: JourneyFilterValue): Journe
     (j) =>
       (f.maxTransfers === null || j.transfers <= f.maxTransfers) &&
       (f.trainTypes.length === 0 || j.train_types.every((t) => f.trainTypes.includes(t))) &&
-      (!f.noLongWait || !j.long_wait),
+      (!f.noLongWait || !j.long_wait) &&
+      (!f.interrailOnly || isPassCompatible(j)),
   );
 }
 
@@ -69,6 +83,10 @@ interface JourneyFiltersProps {
 export default function JourneyFilters({ value, onChange, trainTypes }: JourneyFiltersProps) {
   const [open, setOpen] = useState(false);
   const [draft, setDraft] = useState(value);
+  // Pass Interrail : réseau Europe seulement (TGVmax est un autre abonnement)
+  const { network } = useNetwork();
+  const hasPass = useInterrailPass();
+  const showPass = network.id === 'europe';
 
   const openPanel = () => {
     setDraft(value);
@@ -180,6 +198,46 @@ export default function JourneyFilters({ value, onChange, trainTypes }: JourneyF
                   <span className="text-xs text-slate-400">(attente de plus de 5 h)</span>
                 </label>
               </section>
+
+              {/* Pass Interrail : préférence gardée sur l'appareil, appliquée tout de suite (affichage des cartes) */}
+              {showPass && (
+                <section>
+                  <h4 className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-2">Pass Interrail</h4>
+                  <label className="flex items-center gap-2 text-sm text-slate-700 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={hasPass}
+                      onChange={(e) => {
+                        setInterrailPass(e.target.checked);
+                        if (!e.target.checked) setDraft({ ...draft, interrailOnly: false });
+                      }}
+                      className="h-4 w-4 accent-brand"
+                    />
+                    <span className="material-symbols-outlined text-base text-slate-400">confirmation_number</span>
+                    J'ai un pass Interrail
+                  </label>
+                  {(hasPass || draft.interrailOnly) && (
+                    <>
+                      <label className="mt-2 flex items-center gap-2 text-sm text-slate-700 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={draft.interrailOnly}
+                          onChange={(e) => setDraft({ ...draft, interrailOnly: e.target.checked })}
+                          className="h-4 w-4 accent-brand"
+                        />
+                        Masquer les trajets avec un train non couvert
+                      </label>
+                      <p className="mt-2 text-xs text-slate-400">
+                        Pass Global, 2de classe. Règles vérifiées le {INTERRAIL_CHECKED_ON} sur{' '}
+                        <a href={INTERRAIL_RULES_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-600">
+                          interrail.com
+                        </a>
+                        , à confirmer avant de partir. Dans votre pays de résidence, le pass ne couvre qu'un aller et un retour.
+                      </p>
+                    </>
+                  )}
+                </section>
+              )}
 
               {/* Trains autorisés : le trajet n'emprunte que les types choisis (uniquement s'il y a le choix) */}
               {typeOptions.length > 1 && (

@@ -47,6 +47,23 @@ const OPERATOR_COUNTRIES: Record<string, string> = {
   ARRIVA_CZ: 'République Tchèque',
   GW_TRAIN: 'République Tchèque',
   TRILEX: 'République Tchèque',
+  ARRIVA_PL: 'Pologne',
+  POLREGIO: 'Pologne',
+  KOLEJE_DOLNOSLASKIE: 'Pologne',
+  KOLEJE_MALOPOLSKIE: 'Pologne',
+  KOLEJE_MAZOWIECKIE: 'Pologne',
+  KOLEJE_SLASKIE: 'Pologne',
+  KOLEJE_WIELKOPOLSKIE: 'Pologne',
+  LKA: 'Pologne',
+  GYSEV: 'Hongrie',
+  VY: 'Norvège',
+  SJ_NORD: 'Norvège',
+  GO_AHEAD_NORGE: 'Norvège',
+  FLYTOGET: 'Norvège',
+  BRITTANY_FERRIES: 'International',
+  IRISH_FERRIES: 'International',
+  DFDS: 'International',
+  TRANSMANCHE: 'International',
 };
 
 export function DataSourcesSummary() {

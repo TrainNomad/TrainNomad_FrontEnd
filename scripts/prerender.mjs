@@ -8,6 +8,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { formatDuration } from '../src/lib/format.ts';
 import { liaisonDescription, liaisonFaq, liaisonHow, summarize } from '../src/lib/liaisons.ts';
+import { TGVMAX_QUESTIONS, TGVMAX_STEPS } from '../src/lib/tgvmaxContent.ts';
 
 const SITE = 'https://trainnomad.eu';
 const SITE_NAME = 'TrainNomad.eu';
@@ -169,6 +170,24 @@ for (const [path, page] of Object.entries(PAGES)) {
     body += `<ul class="text-slate-600 mb-4">${SEO.liaisons
       .map((l) => `<li><a class="font-semibold underline" href="/train/${esc(l.slug)}/">${esc(l.from.name)} → ${esc(l.to.name)}</a> — ${esc(formatDuration(l.summary.fastest_min))}, ${esc(liaisonHow(l.summary))}</li>`)
       .join('')}</ul>`;
+  }
+  // /tgvmax : mêmes textes que la page (src/lib/tgvmaxContent.ts), pages par ville et questions en FAQPage
+  if (path === '/tgvmax') {
+    body += h2('Complet en direct ? On trouve la place en deux billets.') +
+      TGVMAX_STEPS.map((s) => `<h3 class="font-bold mt-6 mb-2">${esc(s.title)}</h3>${p(s.description)}`).join('');
+    if (SEO.tgvmax.length) {
+      body += h2('Places MAX au départ des grandes villes') + `<ul class="text-slate-600 mb-4">${SEO.tgvmax
+        .map((c) => `<li><a class="font-semibold underline" href="/tgvmax/depuis/${esc(c.slug)}/">TGVmax depuis ${esc(c.name)}</a></li>`)
+        .join('')}</ul>` + `<p class="text-lg text-slate-600 mb-4">Pas d'idée de destination ? La <a class="font-semibold underline" href="/tgvmax/explorer">carte TGVmax</a> montre toutes les destinations ouvertes un jour donné depuis votre gare.</p>`;
+    }
+    body += h2('Avant de chercher votre place') +
+      TGVMAX_QUESTIONS.map((q) => `<h3 class="font-bold mt-6 mb-2">${esc(q.question)}</h3>${p(q.answer)}`).join('') +
+      p('Site indépendant, sans lien avec SNCF Voyageurs. TGVmax, MAX JEUNE et MAX SENIOR sont des marques de SNCF Voyageurs.');
+    jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: TGVMAX_QUESTIONS.map((q) => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: q.answer } })),
+    };
   }
   // Accueil : questions fréquentes (src/lib/faq.json), en texte et en données structurées FAQPage
   if (path === '/') {

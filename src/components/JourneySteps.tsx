@@ -4,6 +4,8 @@ import { isSeatChange } from '../types/api';
 import { dayOffset, formatDuration, formatTime } from '../lib/format';
 import { TrainLogo } from './TrainLogo';
 import { RealtimeNotice, RealTimeValue, transferProblem } from './Realtime';
+import { useNetwork } from '../network/NetworkContext';
+import { formatFee, legPassInfo, useInterrailPass, type PassStatus } from '../lib/interrail';
 
 interface Props {
   journey: Journey;
@@ -166,6 +168,7 @@ function TrainSegment({ leg, journeyStart, isFirst, isLast, totalDuration, seatB
             réserver.
           </div>
         )}
+        <PassNotice leg={leg} />
         {/* Temps réel : à l'heure (discret), ou retard / suppression / gare non desservie expliqués */}
         <RealtimeNotice leg={leg} />
 
@@ -200,6 +203,36 @@ function TrainSegment({ leg, journeyStart, isFirst, isLast, totalDuration, seatB
               : 'Descente'}
         </div>
       </Row>
+    </div>
+  );
+}
+
+const PASS_LABELS: Record<PassStatus, { icon: string; text: string; tone: string }> = {
+  free: { icon: 'check_circle', text: 'Couvert par le pass, sans réservation', tone: 'text-tone-700' },
+  optional: { icon: 'check_circle', text: 'Couvert par le pass, réservation facultative', tone: 'text-tone-700' },
+  mandatory: { icon: 'event_seat', text: 'Couvert par le pass, réservation obligatoire', tone: 'text-tone-700' },
+  maybe: { icon: 'event_seat', text: 'Couvert par le pass, réservation peut-être obligatoire', tone: 'text-amber-700' },
+  discount: { icon: 'percent', text: 'Non couvert par le pass, réduction pour les porteurs de pass', tone: 'text-amber-700' },
+  excluded: { icon: 'block', text: 'Non couvert par le pass Interrail', tone: 'text-red-700' },
+  unknown: { icon: 'help', text: 'Pass Interrail : couverture non vérifiée', tone: 'text-slate-500' },
+};
+
+/** Pass Interrail pour ce train : affiché seulement si le voyageur a indiqué en avoir un. */
+function PassNotice({ leg }: { leg: TrainLeg }) {
+  const { network } = useNetwork();
+  const hasPass = useInterrailPass();
+  if (!hasPass || network.id !== 'europe') return null;
+  const info = legPassInfo(leg);
+  const label = PASS_LABELS[info.status];
+  const showFee = info.fee && (info.status === 'mandatory' || info.status === 'maybe' || info.status === 'optional');
+  return (
+    <div className={`mt-2 flex items-start gap-1.5 text-xs ${label.tone}`}>
+      <span className="material-symbols-outlined text-sm">{label.icon}</span>
+      <span>
+        <span className="font-semibold">{label.text}</span>
+        {showFee && ` · ${info.fee![1] === 0 ? 'réservation gratuite' : `environ ${formatFee(info.fee!)}`}`}
+        {info.note && <span className="text-slate-500"> · {info.note}</span>}
+      </span>
     </div>
   );
 }

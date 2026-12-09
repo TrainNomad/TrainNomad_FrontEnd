@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-26T15:16:22.683Z",
- "date": "2026-12-08",
+ "built_at": "2026-12-08T21:58:09.356Z",
+ "date": "2026-12-15",
  "liaisons": [
   {
    "slug": "paris-londres",
@@ -18,22 +18,20 @@
     "lat": 51.50722,
     "lon": -0.1275
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "london",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 139,
+    "fastest_min": 148,
     "min_transfers": 0,
-    "direct": 14,
-    "count": 22,
-    "first": "07:09",
-    "last": "21:09",
+    "direct": 15,
+    "count": 20,
+    "first": "07:02",
+    "last": "21:02",
     "train_types": [
      "Eurostar",
      "SNCF TER",
      "Brittany Ferries",
      "South Western Railway",
-     "Southern",
-     "Thameslink",
      "SNCF TGV INOUI"
     ]
    }
@@ -54,20 +52,19 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 85,
     "min_transfers": 0,
-    "direct": 21,
-    "count": 34,
-    "first": "06:48",
-    "last": "21:52",
+    "direct": 19,
+    "count": 28,
+    "first": "06:35",
+    "last": "21:15",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF OUIGO",
-     "SNCF OUIGO Train Classique",
      "SNCF Car TER"
     ]
    }
@@ -89,21 +86,22 @@
     "lon": 2.1769445
    },
    "guide": "barcelone",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 410,
+    "fastest_min": 413,
     "min_transfers": 0,
     "direct": 2,
-    "count": 9,
-    "first": "07:42",
-    "last": "22:20",
+    "count": 10,
+    "first": "06:28",
+    "last": "22:14",
     "train_types": [
      "SNCF TER",
      "Renfe Regional",
      "SNCF TGV INOUI",
      "SNCF Intercités",
      "Renfe AVE",
-     "SNCF Intercités de nuit"
+     "SNCF Intercités de nuit",
+     "Renfe Avant"
     ]
    }
   },
@@ -124,22 +122,21 @@
     "lon": 4.835
    },
    "guide": "lyon",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 113,
     "min_transfers": 0,
-    "direct": 34,
-    "count": 45,
+    "direct": 33,
+    "count": 41,
     "first": "05:42",
-    "last": "22:52",
+    "last": "21:00",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "Trenitalia Frecciarossa",
      "SNCF Intercités",
      "SNCF OUIGO",
-     "SNCF Car TER",
-     "SNCF Car"
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -160,27 +157,26 @@
     "lon": 9.19
    },
    "guide": "milan",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 402,
+    "fastest_min": 401,
     "min_transfers": 0,
     "direct": 5,
-    "count": 24,
-    "first": "06:30",
-    "last": "20:57",
+    "count": 14,
+    "first": "06:41",
+    "last": "21:25",
     "train_types": [
-     "Trenitalia Eurocity",
      "SNCF TER",
+     "Trenitalia Eurocity",
      "SNCF TGV INOUI",
      "Trenitalia Frecciarossa",
      "SNCF TGV Lyria",
      "SNCF Intercités de nuit",
      "Trenitalia Intercity",
-     "SBB ICE",
-     "SNCF Intercités",
-     "SBB",
-     "SBB Regionalzug",
-     "DB ICE",
+     "Italo Train",
+     "DB SNCF en coopération",
+     "SNCF Train",
+     "European Sleeper",
      "Trenitalia Regionale Veloce"
     ]
    }
@@ -201,21 +197,22 @@
     "lat": 44.837776,
     "lon": -0.57944447
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "bordeaux",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 122,
+    "fastest_min": 127,
     "min_transfers": 0,
-    "direct": 22,
-    "count": 33,
-    "first": "06:11",
-    "last": "22:13",
+    "direct": 19,
+    "count": 28,
+    "first": "05:58",
+    "last": "22:52",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF Intercités",
      "SNCF OUIGO",
-     "SNCF Intercités de nuit"
+     "SNCF Intercités de nuit",
+     "SNCF Car TER"
     ]
    }
   },
@@ -236,21 +233,19 @@
     "lon": -8.610833
    },
    "guide": "porto",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 631,
+    "fastest_min": 558,
     "min_transfers": 1,
     "direct": 0,
-    "count": 5,
-    "first": "10:04",
-    "last": "20:23",
+    "count": 2,
+    "first": "08:51",
+    "last": "11:17",
     "train_types": [
      "Renfe Intercity",
-     "Renfe Regional",
-     "Renfe Avlo",
-     "Renfe AVE",
      "CP Regional",
-     "CP Intercidades"
+     "CP Intercidades",
+     "Renfe AVE"
     ]
    }
   },
@@ -271,19 +266,17 @@
     "lon": 2.1769445
    },
    "guide": "barcelone",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 182,
     "min_transfers": 0,
-    "direct": 22,
-    "count": 25,
-    "first": "06:22",
+    "direct": 19,
+    "count": 22,
+    "first": "06:27",
     "last": "20:30",
     "train_types": [
      "Renfe AVE",
-     "Ouigo España",
-     "Renfe Intercity",
-     "Renfe AVE Euromed"
+     "Renfe Intercity"
     ]
    }
   },
@@ -304,21 +297,20 @@
     "lon": -5.995
    },
    "guide": "seville",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 158,
     "min_transfers": 0,
-    "direct": 22,
-    "count": 29,
-    "first": "06:55",
-    "last": "21:00",
+    "direct": 17,
+    "count": 24,
+    "first": "07:00",
+    "last": "20:05",
     "train_types": [
      "Renfe AVE",
      "Renfe Intercity",
-     "Renfe Regional",
-     "Ouigo España",
      "Renfe Avant",
-     "Renfe Avlo"
+     "Renfe Avlo",
+     "Renfe Regional"
     ]
    }
   },
@@ -339,21 +331,20 @@
     "lon": -9.139016
    },
    "guide": "lisbonne",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 765,
+    "fastest_min": 614,
     "min_transfers": 2,
     "direct": 0,
-    "count": 5,
-    "first": "10:04",
-    "last": "20:23",
+    "count": 4,
+    "first": "08:51",
+    "last": "11:17",
     "train_types": [
+     "CP Regional",
      "CP Intercidades",
      "Renfe Intercity",
      "Renfe Regional",
-     "Renfe Avlo",
-     "Renfe AVE",
-     "CP Regional"
+     "Renfe AVE"
     ]
    }
   },
@@ -374,22 +365,22 @@
     "lon": 9.19
    },
    "guide": "milan",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 284,
+    "fastest_min": 280,
     "min_transfers": 0,
     "direct": 2,
-    "count": 11,
-    "first": "08:32",
-    "last": "23:25",
+    "count": 9,
+    "first": "07:50",
+    "last": "17:23",
     "train_types": [
      "SNCF TER",
+     "SNCF TGV INOUI",
      "Trenitalia Eurocity",
      "Trenitalia Frecciarossa",
-     "SNCF TGV INOUI",
-     "SNCF Car TER",
-     "SBB",
-     "SBB Regionalzug"
+     "Italo Train",
+     "SNCF OUIGO",
+     "SNCF TGV Lyria"
     ]
    }
   },
@@ -410,22 +401,20 @@
     "lon": 4.883333
    },
    "guide": "amsterdam",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 244,
     "min_transfers": 0,
     "direct": 5,
-    "count": 15,
-    "first": "05:29",
-    "last": "20:01",
+    "count": 10,
+    "first": "06:16",
+    "last": "20:00",
     "train_types": [
      "Eurostar",
      "NS Eurocity Direct",
+     "South Western Railway",
      "Brittany Ferries",
      "SNCF TER",
-     "South Western Railway",
-     "SNCB InterCity",
-     "Southern",
      "SNCF Train"
     ]
    }
@@ -447,40 +436,43 @@
     "lon": 4.3516665
    },
    "guide": "bruxelles",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 464,
+    "fastest_min": 428,
     "min_transfers": 0,
     "direct": 1,
-    "count": 41,
-    "first": "00:10",
-    "last": "23:16",
+    "count": 31,
+    "first": "00:11",
+    "last": "23:02",
     "train_types": [
      "DB ICE",
-     "National Express Regional-Express",
-     "ODEG Regional-Express",
+     "DB Regionalbahn",
      "Arriva RE18",
      "SNCB InterCity",
-     "DB Intercity",
      "Eurostar",
-     "NS Intercity",
      "eurobahn Regionalbahn",
+     "NS IC15",
+     "NS Intercity",
      "NS Eurocity Direct",
-     "DB Fernverkehr",
+     "WestfalenBahn Regional-Express",
      "FlixTrain",
+     "DB Railjet",
+     "National Express Regional-Express",
+     "ODEG HAFAS Regional-Express",
+     "metronom Regional-Express",
+     "DB Regional-Express",
      "Arriva RS18",
      "SNCB Heure de pointe",
-     "DB Regionalbahn",
-     "WestfalenBahn Regional-Express",
      "SNCB Nightjet",
      "European Sleeper",
-     "metronom Regionalbahn",
-     "DB Regional-Express",
-     "VIAS Regional-Express",
+     "Arriva RE6",
+     "Arriva RS4",
+     "DB Intercity",
+     "NS IC14",
+     "ÖBB Nightjet",
+     "NS IC8",
      "SNCB EuroCity",
-     "NS ICE",
-     "SÜWEX Regional-Express",
-     "NS Intercity direct"
+     "ODEG Regional-Express"
     ]
    }
   },
@@ -501,30 +493,24 @@
     "lon": 14.421389
    },
    "guide": "prague",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 215,
+    "fastest_min": 216,
     "min_transfers": 0,
-    "direct": 9,
-    "count": 14,
-    "first": "06:19",
-    "last": "20:52",
+    "direct": 11,
+    "count": 13,
+    "first": "06:20",
+    "last": "23:37",
     "train_types": [
-     "DB Fernverkehr",
+     "DB Railjet",
+     "DSB Railjet",
+     "European Sleeper",
      "ČD Railjet",
-     "PKP Intercity EuroCity",
-     "DB Intercity",
-     "trilex Regionalbahn",
-     "trilex Osobní vlak",
-     "ÖBB Railjet Xpress",
      "ÖBB Nightjet",
+     "PKP Intercity EuroCity",
+     "PKP Intercity EuroNight",
      "DB ICE",
-     "alex Regional-Express",
-     "PolRegio Osobowy",
-     "PKP Intercity InterCity",
-     "ZVON Oberlausitz-Niederschlesien Train régional",
-     "ČD Osobní vlak",
-     "Arriva Rychlík",
+     "DB EuroCity",
      "ČD Rychlík"
     ]
    }
@@ -545,13 +531,13 @@
     "lat": 51.50722,
     "lon": -0.1275
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "london",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 250,
     "min_transfers": 0,
-    "direct": 33,
-    "count": 38,
+    "direct": 35,
+    "count": 39,
     "first": "05:37",
     "last": "23:50",
     "train_types": [
@@ -559,7 +545,6 @@
      "Lumo",
      "ScotRail",
      "Caledonian Sleeper",
-     "Thameslink",
      "TransPennine Express",
      "West Midlands Trains",
      "Avanti West Coast"
@@ -583,19 +568,18 @@
     "lon": 13.361262
    },
    "guide": "palermo",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 658,
+    "fastest_min": 657,
     "min_transfers": 0,
     "direct": 4,
     "count": 7,
-    "first": "07:26",
-    "last": "23:00",
+    "first": "07:24",
+    "last": "23:30",
     "train_types": [
      "Trenitalia Intercity",
-     "Trenitalia InterCityNotte",
-     "Italo Train",
-     "Trenitalia Frecciarossa"
+     "Trenitalia Frecciarossa",
+     "Trenitalia InterCityNotte"
     ]
    }
   },
@@ -616,22 +600,21 @@
     "lon": 9.19
    },
    "guide": "milan",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 174,
+    "fastest_min": 179,
     "min_transfers": 0,
-    "direct": 55,
-    "count": 63,
+    "direct": 57,
+    "count": 65,
     "first": "00:15",
-    "last": "23:51",
+    "last": "23:50",
     "train_types": [
      "Trenitalia Frecciarossa",
      "Italo Train",
      "Trenitalia Intercity",
      "Trenitalia InterCityNotte",
-     "Trenitalia Regionale Veloce",
      "Trenitalia Regionale",
-     "Trenord RegioExpress"
+     "Trenitalia Regionale Veloce"
     ]
    }
   },
@@ -651,13 +634,13 @@
     "lat": 40.835835,
     "lon": 14.248611
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "naples",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 68,
     "min_transfers": 0,
-    "direct": 81,
-    "count": 85,
+    "direct": 90,
+    "count": 95,
     "first": "05:31",
     "last": "23:26",
     "train_types": [
@@ -666,7 +649,7 @@
      "Trenitalia Intercity",
      "Trenitalia Regionale",
      "Trenitalia InterCityNotte",
-     "Trenitalia Metropolitano"
+     "Trenitalia Autobus"
     ]
    }
   },
@@ -686,23 +669,21 @@
     "lat": 45.439724,
     "lon": 12.331944
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "venice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 133,
+    "fastest_min": 134,
     "min_transfers": 0,
-    "direct": 31,
-    "count": 48,
-    "first": "06:33",
-    "last": "22:33",
+    "direct": 30,
+    "count": 39,
+    "first": "06:13",
+    "last": "21:14",
     "train_types": [
      "Trenitalia Frecciarossa",
-     "Trenord RegioExpress",
      "Italo Train",
      "Trenitalia Regionale Veloce",
+     "Trenitalia Intercity",
      "Trenitalia Eurocity",
-     "Trenitalia Regionale",
-     "Trenord Regionale",
      "Trenitalia InterCityNotte"
     ]
    }
@@ -724,21 +705,21 @@
     "lon": 16.866667
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 214,
     "min_transfers": 0,
     "direct": 2,
-    "count": 20,
+    "count": 21,
     "first": "06:45",
-    "last": "23:51",
+    "last": "22:05",
     "train_types": [
      "Trenitalia Regionale",
      "Trenitalia Frecciarossa",
-     "Trenitalia Intercity",
-     "Trenitalia Metropolitano",
-     "Trenitalia Regionale Veloce",
      "Trenitalia Autobus",
+     "Trenitalia Intercity",
+     "Trenitalia Regionale Veloce",
+     "Trenitalia Metropolitano",
      "Italo Train",
      "Trenitalia InterCityNotte"
     ]
@@ -761,14 +742,14 @@
     "lon": -9.139016
    },
    "guide": "lisbonne",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 162,
+    "fastest_min": 171,
     "min_transfers": 0,
-    "direct": 18,
-    "count": 18,
-    "first": "01:08",
-    "last": "20:40",
+    "direct": 19,
+    "count": 19,
+    "first": "01:00",
+    "last": "21:31",
     "train_types": [
      "CP Alfa Pendular",
      "CP Intercidades",
@@ -792,31 +773,28 @@
     "lat": 47.374443,
     "lon": 8.541111
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "zurich",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 244,
     "min_transfers": 0,
     "direct": 5,
-    "count": 28,
-    "first": "06:42",
-    "last": "20:25",
+    "count": 16,
+    "first": "06:41",
+    "last": "22:12",
     "train_types": [
      "SNCF TER",
-     "SBB",
-     "SNCF TGV INOUI",
-     "SBB Regionalzug",
      "SNCF TGV Lyria",
-     "Trenitalia Eurocity",
-     "DB ICE",
-     "SBB ICE",
      "DB Regional-Express",
+     "SBB ICE",
      "DB SNCF en coopération",
-     "NS Nightjet",
+     "Trenitalia Eurocity",
+     "SBB Regionalzug",
      "DB Intercity",
-     "SNCF Train",
-     "NS Eurocity Direct",
-     "Eurostar"
+     "SBB Intercity",
+     "ÖBB Nightjet",
+     "NS Nightjet",
+     "SNCF Car TER"
     ]
    }
   },
@@ -836,34 +814,30 @@
     "lat": 48.1375,
     "lon": 11.575
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "munich",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 212,
-    "min_transfers": 0,
-    "direct": 6,
-    "count": 25,
-    "first": "07:32",
-    "last": "23:32",
+    "fastest_min": 265,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 23,
+    "first": "05:32",
+    "last": "22:34",
     "train_types": [
-     "DB ICE",
      "DB Regional-Express",
-     "SBB EuroCity",
-     "SBB",
      "SBB Intercity",
-     "SBB Regionalzug",
-     "DB Intercity",
-     "SBB Nightjet",
-     "DB EuroNight",
-     "WESTbahn",
-     "DB Regionalbahn",
-     "ÖBB ICE",
+     "SBB EuroCity",
+     "Arverio Regional-Express",
+     "ÖBB Regional-Express",
      "DB EuroCity-Express",
-     "ÖBB EuroNight",
-     "Bayerische Regionalbahn Regional-Express",
-     "ÖBB Railjet",
-     "Trenitalia Euronight",
-     "Go-Ahead Regional-Express"
+     "DB ICE",
+     "DB Intercity",
+     "ÖBB Nightjet",
+     "DB Regionalbahn",
+     "SBB Nightjet",
+     "Go-Ahead Regional-Express",
+     "WESTbahn",
+     "SBB Regionalzug"
     ]
    }
   },
@@ -884,19 +858,18 @@
     "lon": -4.43236
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 167,
     "min_transfers": 0,
-    "direct": 13,
-    "count": 20,
+    "direct": 11,
+    "count": 16,
     "first": "07:20",
-    "last": "21:00",
+    "last": "20:35",
     "train_types": [
      "Renfe AVE",
      "Renfe Intercity",
      "Renfe Regional",
-     "Ouigo España",
      "Renfe Avant",
      "Renfe Avlo"
     ]
@@ -918,23 +891,23 @@
     "lat": 44.837776,
     "lon": -0.57944447
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "bordeaux",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 360,
+    "fastest_min": 361,
     "min_transfers": 0,
-    "direct": 4,
-    "count": 25,
-    "first": "06:03",
-    "last": "21:31",
+    "direct": 5,
+    "count": 18,
+    "first": "05:17",
+    "last": "21:32",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF Intercités",
-     "SNCF TER",
-     "SNCF Intercités de nuit",
      "SNCF OUIGO",
-     "Renfe AVE",
-     "Trenitalia Frecciarossa"
+     "Trenitalia Frecciarossa",
+     "SNCF Intercités de nuit",
+     "SNCF TER",
+     "SNCF Car TER"
     ]
    }
   },
@@ -954,36 +927,37 @@
     "lat": 48.1375,
     "lon": 11.575
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "munich",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 270,
+    "fastest_min": 228,
     "min_transfers": 0,
-    "direct": 23,
-    "count": 52,
-    "first": "00:15",
-    "last": "23:36",
+    "direct": 21,
+    "count": 54,
+    "first": "04:35",
+    "last": "23:37",
     "train_types": [
-     "DB ICE",
      "DB Regional-Express",
+     "DB ICE",
      "Erfurter Bahn Regionalbahn",
-     "Mitteldeutsche Regiobahn Regional-Express",
+     "DB Regionalbahn",
      "DB Intercity",
-     "DB Fernverkehr",
-     "ODEG Regional-Express",
+     "Mitteldeutsche Regiobahn Regional-Express",
+     "DB Railjet",
      "alex Regional-Express",
-     "Abellio Regional-Express",
-     "ÖBB Nightjet",
-     "ÖBB Railjet Xpress",
-     "ÖBB ICE",
-     "DB EuroNight",
-     "Abellio Regionalbahn",
      "FlixTrain",
-     "vogtlandbahn Regionalbahn",
+     "ÖBB Nightjet",
+     "Abellio Regionalbahn",
+     "European Sleeper",
+     "ODEG HAFAS Regional-Express",
+     "MÁV EuroNight",
      "PKP Intercity EuroNight",
-     "Go-Ahead Regional-Express",
+     "ODEG Regional-Express",
+     "Abellio Regional-Express",
+     "vogtlandbahn Regionalbahn",
      "WESTbahn",
-     "DB Regionalbahn"
+     "Mitteldeutsche Regiobahn Regionalbahn",
+     "Arverio Regional-Express"
     ]
    }
   },
@@ -1004,24 +978,22 @@
     "lon": 10
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 94,
+    "fastest_min": 92,
     "min_transfers": 0,
-    "direct": 32,
-    "count": 38,
-    "first": "00:10",
-    "last": "23:16",
+    "direct": 39,
+    "count": 43,
+    "first": "00:11",
+    "last": "23:02",
     "train_types": [
      "DB ICE",
-     "DB Fernverkehr",
-     "ODEG Regional-Express",
-     "DB Regional-Express",
+     "DB Railjet",
      "FlixTrain",
-     "alex Regional-Express",
-     "DB Intercity",
-     "NS ICE",
-     "ČD Railjet",
+     "DB Regional-Express",
+     "ODEG HAFAS Regional-Express",
+     "Snälltåget",
+     "ODEG Regional-Express",
      "metronom Regional-Express"
     ]
    }
@@ -1043,37 +1015,46 @@
     "lon": 13.383333
    },
    "guide": "berlin",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 398,
     "min_transfers": 0,
-    "direct": 4,
-    "count": 66,
-    "first": "00:36",
+    "direct": 5,
+    "count": 48,
+    "first": "06:00",
     "last": "23:47",
     "train_types": [
-     "NS Intercity",
      "DB ICE",
-     "ODEG Regional-Express",
-     "DB Intercity",
-     "NS ICE",
-     "VIAS Regional-Express",
-     "DB Regionalbahn",
      "eurobahn Regionalbahn",
-     "eurobahn Regional-Express",
-     "metronom Regionalbahn",
+     "NS IC31",
+     "NS IC15",
+     "DB Railjet",
+     "NS ICE",
+     "DB Regionalbahn",
      "DB Regional-Express",
-     "DB Fernverkehr",
-     "FlixTrain",
-     "National Express Regional-Express",
-     "European Sleeper",
-     "DB EuroNight",
      "WestfalenBahn Regional-Express",
-     "ČD Railjet",
+     "NS IC28",
+     "VIAS Regional-Express",
+     "FlixTrain",
+     "ODEG HAFAS Regional-Express",
+     "metronom Regionalbahn",
+     "European Sleeper",
+     "National Express Regional-Express",
+     "NS IC19",
      "NS Eurocity Direct",
+     "metronom Regional-Express",
+     "Deutsche Bahn RE13",
+     "GoVolta",
+     "NS IC27",
      "Arriva RE18",
-     "Keolis RS23",
-     "ÖBB Nightjet"
+     "ÖBB Nightjet",
+     "NS Nightjet",
+     "NS IC39",
+     "ODEG Regional-Express",
+     "NS IC5",
+     "Arriva RE6",
+     "NS IC6",
+     "Blauwnet RS23"
     ]
    }
   },
@@ -1094,29 +1075,23 @@
     "lon": 14.421389
    },
    "guide": "prague",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 253,
-    "min_transfers": 0,
-    "direct": 8,
-    "count": 26,
-    "first": "00:59",
+    "fastest_min": 282,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 11,
+    "first": "06:10",
     "last": "23:19",
     "train_types": [
-     "ÖBB Regionalexpress",
-     "RegioJet",
-     "ÖBB Railjet",
-     "ÖBB Railjet Xpress",
-     "ČD Rychlík",
-     "ZSSK Regionálny rýchlik",
-     "ÖBB EuroCity",
      "PKP Intercity EuroCity",
-     "ČD Osobní vlak",
+     "RegioJet",
+     "ČD Railjet",
+     "Leo Express",
+     "ÖBB Railjet",
      "ÖBB Nightjet",
-     "PKP EuroNight",
-     "Leo Express EuroCity",
-     "ZSSK EuroCity",
-     "ČD Railjet"
+     "ÖBB EuroNight",
+     "PKP Intercity EuroNight"
     ]
    }
   },
@@ -1136,20 +1111,25 @@
     "lat": 55.67611,
     "lon": 12.568889
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "copenhagen",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 270,
-    "min_transfers": 1,
-    "direct": 0,
-    "count": 5,
-    "first": "10:53",
-    "last": "18:53",
+    "fastest_min": 279,
+    "min_transfers": 0,
+    "direct": 8,
+    "count": 11,
+    "first": "01:41",
+    "last": "23:59",
     "train_types": [
-     "DB EuroCity-Express",
      "DSB EuroCity-Express",
-     "DB Fernverkehr",
-     "DSB Railjet"
+     "DSB Railjet",
+     "Snälltåget",
+     "DB Regional-Express",
+     "nordbahn Regional-Express",
+     "DSB Regionaltog",
+     "DSB InterCity",
+     "DB EuroCity-Express",
+     "DB Railjet"
     ]
    }
   },
@@ -1170,7 +1150,7 @@
     "lon": -2.5975
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 68,
     "min_transfers": 0,
@@ -1199,28 +1179,23 @@
     "lat": 47.498333,
     "lon": 19.040833
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "budapest",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 140,
     "min_transfers": 0,
-    "direct": 18,
-    "count": 23,
-    "first": "00:34",
-    "last": "23:31",
+    "direct": 17,
+    "count": 18,
+    "first": "06:40",
+    "last": "23:19",
     "train_types": [
-     "ÖBB Railjet Xpress",
-     "MÁV Sebesvonat",
      "MÁV EuroCity",
-     "ÖBB EuroCity",
-     "GYSEV Személyvonat",
-     "ÖBB Regionalexpress",
-     "ÖBB Regionalzug",
-     "MÁV EuroNight",
      "MÁV Railjet Xpress",
-     "ZSSK Regionálny rýchlik",
-     "ZSSK EuroNight",
-     "ÖBB Schnellzug"
+     "ÖBB Railjet Xpress",
+     "MÁV EuroNight",
+     "MÁV Gyorsvonat",
+     "PKP Intercity EuroNight",
+     "MÁV Személyvonat"
     ]
    }
   },
@@ -1241,25 +1216,22 @@
     "lon": 21.01111
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 368,
+    "fastest_min": 169,
     "min_transfers": 0,
     "direct": 7,
     "count": 18,
-    "first": "04:11",
-    "last": "22:46",
+    "first": "06:05",
+    "last": "22:24",
     "train_types": [
      "PKP Intercity EuroCity",
-     "NEB Regionalbahn",
      "PolRegio Osobowy",
+     "Koleje Mazowieckie Osobowy",
      "PKP Intercity InterCity",
-     "PKP Intercity Express InterCity",
-     "DB Regional-Express",
-     "PolRegio Bus",
-     "PKP Intercity Express InterCity Premium",
-     "PKP Intercity TLK",
-     "PolRegio interREGIO"
+     "PKP EuroCity",
+     "NEB Regionalbahn",
+     "PKP Intercity Express InterCity"
     ]
    }
   },
@@ -1279,21 +1251,24 @@
     "lat": 50.06139,
     "lon": 19.937222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "krakow",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 139,
+    "fastest_min": 129,
     "min_transfers": 0,
-    "direct": 22,
-    "count": 23,
-    "first": "03:43",
-    "last": "23:44",
+    "direct": 24,
+    "count": 28,
+    "first": "00:29",
+    "last": "23:22",
     "train_types": [
      "PKP Intercity Express InterCity Premium",
      "PKP Intercity InterCity",
      "Leo Express",
+     "PKP Intercity Express InterCity",
      "PKP Intercity TLK",
-     "PKP Intercity Express InterCity"
+     "PKP Intercity EuroCity",
+     "ŁKA Sprinter",
+     "Koleje Śląskie Przyspieszony"
     ]
    }
   },
@@ -1313,13 +1288,13 @@
     "lat": 53.349724,
     "lon": -6.2602777
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "dublin",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 465,
+    "fastest_min": 508,
     "min_transfers": 1,
     "direct": 0,
-    "count": 6,
+    "count": 5,
     "first": "09:00",
     "last": "23:30",
     "train_types": [
@@ -1346,7 +1321,7 @@
     "lon": -8.473056
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 148,
     "min_transfers": 0,
@@ -1377,23 +1352,20 @@
     "lon": 14.5087
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 392,
-    "min_transfers": 2,
+    "fastest_min": 1177,
+    "min_transfers": 4,
     "direct": 0,
-    "count": 6,
-    "first": "07:50",
+    "count": 1,
+    "first": "21:17",
     "last": "21:17",
     "train_types": [
-     "Trenitalia Regionale",
-     "SŽ Vlak",
-     "ÖBB Railjet Xpress",
-     "ÖBB Schnellzug",
-     "ÖBB EuroCity",
-     "ÖBB Regionalexpress",
      "ÖBB Nightjet",
-     "ÖBB EuroNight"
+     "ÖBB ICE",
+     "MÁV EuroNight",
+     "MÁV Személyvonat",
+     "MÁV InterCity"
     ]
    }
   },
@@ -1414,18 +1386,18 @@
     "lon": 15.977222
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 135,
+    "fastest_min": 140,
     "min_transfers": 0,
-    "direct": 3,
-    "count": 3,
+    "direct": 1,
+    "count": 2,
     "first": "08:10",
-    "last": "20:45",
+    "last": "09:15",
     "train_types": [
      "ÖBB EuroNight",
-     "ÖBB EuroCity",
-     "ÖBB Schnellzug"
+     "MÁV InterCity",
+     "MÁV InterRégió"
     ]
    }
   },
@@ -1446,56 +1418,20 @@
     "lon": 15.977222
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 429,
+    "fastest_min": 475,
     "min_transfers": 1,
     "direct": 0,
-    "count": 8,
-    "first": "11:00",
-    "last": "22:35",
+    "count": 2,
+    "first": "12:42",
+    "last": "13:40",
     "train_types": [
-     "ÖBB Railjet Xpress",
-     "ÖBB EuroCity",
      "MÁV InterCity",
-     "ÖBB InterRegio",
-     "GYSEV Személyvonat",
-     "MÁV InterRégió",
      "MÁV EuroCity",
-     "ÖBB Railjet",
-     "ZSSK Regionálny expres",
-     "ÖBB Schnellzug",
-     "ÖBB EuroNight"
-    ]
-   }
-  },
-  {
-   "slug": "zagreb-split",
-   "from": {
-    "name": "Zagreb",
-    "id": "city:Q1435",
-    "country": "HR",
-    "lat": 45.813057,
-    "lon": 15.977222
-   },
-   "to": {
-    "name": "Split",
-    "id": "city:Q1663",
-    "country": "HR",
-    "lat": 43.51,
-    "lon": 16.44
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 473,
-    "min_transfers": 0,
-    "direct": 1,
-    "count": 1,
-    "first": "13:49",
-    "last": "13:49",
-    "train_types": [
-     "HŽPP Vlak"
+     "ÖBB Railjet Xpress",
+     "GYSEV InterCity",
+     "MÁV InterRégió"
     ]
    }
   },
@@ -1515,24 +1451,23 @@
     "lat": 53.349724,
     "lon": -6.2602777
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "dublin",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 1031,
-    "min_transfers": 1,
-    "direct": 0,
-    "count": 7,
-    "first": "08:51",
+    "fastest_min": 1075,
+    "min_transfers": 0,
+    "direct": 1,
+    "count": 4,
+    "first": "08:50",
     "last": "19:30",
     "train_types": [
      "Avanti West Coast",
      "Ferry",
      "SNCF TER",
-     "Brittany Ferries",
      "Eurostar",
+     "Brittany Ferries",
      "South Western Railway",
-     "Transport for Wales",
-     "Irish Rail InterCity"
+     "Irish Ferries"
     ]
    }
   },
@@ -1553,7 +1488,7 @@
     "lon": -1.625
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 187,
     "min_transfers": 0,
@@ -1563,6 +1498,168 @@
     "last": "20:59",
     "train_types": [
      "SNCF TER"
+    ]
+   }
+  },
+  {
+   "slug": "budapest-bucarest",
+   "from": {
+    "name": "Budapest",
+    "id": "city:Q1781",
+    "country": "HU",
+    "lat": 47.498333,
+    "lon": 19.040833
+   },
+   "to": {
+    "name": "Bucarest",
+    "id": "city:Q19660",
+    "country": "RO",
+    "lat": 44.41336,
+    "lon": 26.097778
+   },
+   "guide": null,
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 812,
+    "min_transfers": 0,
+    "direct": 4,
+    "count": 4,
+    "first": "05:10",
+    "last": "22:19",
+    "train_types": [
+     "MÁV InterCity",
+     "MÁV Gyorsvonat"
+    ]
+   }
+  },
+  {
+   "slug": "copenhague-stockholm",
+   "from": {
+    "name": "Copenhague",
+    "id": "city:Q1748",
+    "country": "DK",
+    "lat": 55.67611,
+    "lon": 12.568889
+   },
+   "to": {
+    "name": "Stockholm",
+    "id": "station:7403751",
+    "country": "SE",
+    "lat": 59.329876,
+    "lon": 18.0575
+   },
+   "guide": null,
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 318,
+    "min_transfers": 0,
+    "direct": 3,
+    "count": 19,
+    "first": "02:52",
+    "last": "22:22",
+    "train_types": [
+     "Öresundståg",
+     "SJ Snabbtåg",
+     "Snälltåget",
+     "BahnTouristikExpress EuroNight",
+     "SJ InterCity"
+    ]
+   }
+  },
+  {
+   "slug": "copenhague-oslo",
+   "from": {
+    "name": "Copenhague",
+    "id": "city:Q1748",
+    "country": "DK",
+    "lat": 55.67611,
+    "lon": 12.568889
+   },
+   "to": {
+    "name": "Oslo",
+    "id": "city:Q5245991",
+    "country": "NO",
+    "lat": 59.91183,
+    "lon": 10.73367
+   },
+   "guide": null,
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 422,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 8,
+    "first": "03:51",
+    "last": "22:22",
+    "train_types": [
+     "Öresundståg",
+     "Vy Norge",
+     "Snälltåget",
+     "SJ InterCity",
+     "Mälartåg",
+     "SJ Snabbtåg"
+    ]
+   }
+  },
+  {
+   "slug": "oslo-bergen",
+   "from": {
+    "name": "Oslo",
+    "id": "city:Q5245991",
+    "country": "NO",
+    "lat": 59.91183,
+    "lon": 10.73367
+   },
+   "to": {
+    "name": "Bergen",
+    "id": "city:Q10428388",
+    "country": "NO",
+    "lat": 60.3925,
+    "lon": 5.323333
+   },
+   "guide": null,
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 386,
+    "min_transfers": 0,
+    "direct": 6,
+    "count": 6,
+    "first": "06:25",
+    "last": "23:03",
+    "train_types": [
+     "Vy Fjerntog"
+    ]
+   }
+  },
+  {
+   "slug": "stockholm-kiruna",
+   "from": {
+    "name": "Stockholm",
+    "id": "station:7403751",
+    "country": "SE",
+    "lat": 59.329876,
+    "lon": 18.0575
+   },
+   "to": {
+    "name": "Kiruna",
+    "id": "station:SJ:740001602",
+    "country": "",
+    "lat": 67.86738,
+    "lon": 20.200508
+   },
+   "guide": null,
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 857,
+    "min_transfers": 0,
+    "direct": 1,
+    "count": 4,
+    "first": "06:22",
+    "last": "21:55",
+    "train_types": [
+     "SJ InterCity",
+     "SJ Snabbtåg",
+     "Norrtåg"
     ]
    }
   },
@@ -1583,42 +1680,137 @@
     "lon": 13.383333
    },
    "guide": "berlin",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 485,
+    "fastest_min": 459,
     "min_transfers": 0,
-    "direct": 1,
-    "count": 39,
-    "first": "06:41",
-    "last": "21:23",
+    "direct": 2,
+    "count": 28,
+    "first": "07:16",
+    "last": "20:25",
     "train_types": [
      "DB ICE",
      "DB SNCF en coopération",
      "SNCF TER",
-     "Eurostar",
-     "DB Regionalbahn",
-     "FlixTrain",
      "DB Intercity",
-     "ODEG Regional-Express",
-     "SNCF Train",
+     "Eurostar",
+     "FlixTrain",
+     "DB Regional-Express",
      "European Sleeper",
+     "DB EuroCity-Express",
+     "ODEG Regional-Express",
+     "metronom Regional-Express",
+     "DB Railjet",
+     "SNCF Train",
      "SNCB InterCity",
      "Arriva RE18",
      "National Express Regional-Express",
-     "DB Fernverkehr",
-     "ÖBB Nightjet",
      "SNCF TGV INOUI",
-     "DB EuroCity-Express",
-     "SNCB EuroCity",
-     "NS Intercity",
-     "eurobahn Regional-Express",
-     "Trenitalia Eurocity",
-     "vlexx Regional-Express",
-     "SNCF Tram-train",
-     "SÜWEX Regional-Express",
-     "metronom Regionalbahn",
+     "ÖBB Nightjet"
+    ]
+   }
+  },
+  {
+   "slug": "paris-munich",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Munich",
+    "id": "city:Q1726",
+    "country": "DE",
+    "lat": 48.1375,
+    "lon": 11.575
+   },
+   "guide": "munich",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 327,
+    "min_transfers": 0,
+    "direct": 1,
+    "count": 24,
+    "first": "07:16",
+    "last": "20:25",
+    "train_types": [
+     "DB ICE",
+     "DB SNCF en coopération",
+     "SNCF TER",
      "DB Regional-Express",
-     "DB EuroNight"
+     "DB Intercity",
+     "SNCF Train",
+     "ÖBB Nightjet",
+     "Arverio Regional-Express",
+     "Arriva RE18",
+     "National Express Regional-Express",
+     "Go-Ahead Regional-Express",
+     "MÁV EuroNight",
+     "NS Eurocity Direct",
+     "WESTbahn",
+     "SNCB InterCity",
+     "SNCF TGV INOUI",
+     "European Sleeper",
+     "Arverio Metropolexpress"
+    ]
+   }
+  },
+  {
+   "slug": "paris-vienne",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Vienne",
+    "id": "city:Q1741",
+    "country": "AT",
+    "lat": 48.208332,
+    "lon": 16.3725
+   },
+   "guide": "vienna",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 637,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 21,
+    "first": "06:41",
+    "last": "20:25",
+    "train_types": [
+     "DB SNCF en coopération",
+     "DB ICE",
+     "WESTbahn",
+     "SNCF TER",
+     "DB Regional-Express",
+     "ÖBB Nightjet",
+     "ÖBB Regionalzug",
+     "European Sleeper",
+     "Arriva RE18",
+     "National Express Regional-Express",
+     "DB Fernverkehr",
+     "Trenitalia Euronight",
+     "DB Intercity",
+     "MÁV EuroNight",
+     "ÖBB ICE",
+     "ÖBB Railjet Xpress",
+     "SNCF Train",
+     "NS Nightjet",
+     "SNCF TGV INOUI",
+     "Trenitalia Eurocity",
+     "Trenitalia Intercity",
+     "Bayerische Regionalbahn Regional-Express",
+     "NS Eurocity Direct",
+     "PKP Intercity EuroNight",
+     "Go-Ahead Regional-Express",
+     "DB Railjet",
+     "PKP Intercity EuroCity",
+     "SNCB InterCity"
     ]
    }
   },
@@ -1639,22 +1831,68 @@
     "lon": 4.3516665
    },
    "guide": "bruxelles",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 82,
     "min_transfers": 0,
-    "direct": 27,
-    "count": 39,
-    "first": "06:20",
+    "direct": 25,
+    "count": 34,
+    "first": "06:22",
     "last": "22:34",
     "train_types": [
      "Eurostar",
      "SNCF TER",
      "SNCB InterCity",
-     "SNCF Train",
      "SNCF TGV INOUI",
+     "SNCF Train",
      "European Sleeper",
      "SNCF Car TER"
+    ]
+   }
+  },
+  {
+   "slug": "paris-copenhague",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Copenhague",
+    "id": "city:Q1748",
+    "country": "DK",
+    "lat": 55.67611,
+    "lon": 12.568889
+   },
+   "guide": "copenhagen",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 832,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 11,
+    "first": "07:36",
+    "last": "21:25",
+    "train_types": [
+     "DSB EuroCity-Express",
+     "Snälltåget",
+     "DB ICE",
+     "SNCF TER",
+     "DB EuroCity-Express",
+     "Eurostar",
+     "DB SNCF en coopération",
+     "DSB Railjet",
+     "SNCB InterCity",
+     "Arriva RE18",
+     "National Express Regional-Express",
+     "ÖBB Nightjet",
+     "European Sleeper",
+     "SNCF Train",
+     "FlixTrain",
+     "metronom Regional-Express",
+     "SNCF TGV INOUI"
     ]
    }
   },
@@ -1675,23 +1913,23 @@
     "lon": -3.7033334
    },
    "guide": "madrid",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 635,
+    "fastest_min": 648,
     "min_transfers": 1,
     "direct": 0,
-    "count": 10,
-    "first": "07:42",
-    "last": "22:13",
+    "count": 8,
+    "first": "06:56",
+    "last": "22:14",
     "train_types": [
-     "SNCF TER",
      "Renfe AVE",
-     "Renfe Intercity",
+     "SNCF TER",
      "SNCF TGV INOUI",
-     "Brittany Ferries",
-     "SNCF Intercités",
      "Renfe Regional",
-     "SNCF Intercités de nuit"
+     "Brittany Ferries",
+     "Renfe Intercity",
+     "SNCF Intercités de nuit",
+     "Renfe Avant"
     ]
    }
   },
@@ -1712,21 +1950,19 @@
     "lon": -5.995
    },
    "guide": "seville",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 810,
+    "fastest_min": 823,
     "min_transfers": 1,
     "direct": 0,
-    "count": 7,
-    "first": "07:42",
-    "last": "22:13",
+    "count": 4,
+    "first": "06:56",
+    "last": "22:14",
     "train_types": [
      "Renfe AVE",
      "SNCF TGV INOUI",
      "SNCF Intercités de nuit",
      "Renfe Avlo",
-     "Ouigo España",
-     "Renfe Intercity",
      "SNCF TER"
     ]
    }
@@ -1748,20 +1984,52 @@
     "lon": -0.5555556
    },
    "guide": "angers",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 81,
     "min_transfers": 0,
-    "direct": 16,
-    "count": 31,
-    "first": "06:32",
-    "last": "23:02",
+    "direct": 14,
+    "count": 27,
+    "first": "06:33",
+    "last": "22:52",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
-     "SNCF OUIGO Train Classique",
-     "SNCF OUIGO",
      "SNCF Intercités",
+     "SNCF OUIGO",
+     "SNCF Car TER"
+    ]
+   }
+  },
+  {
+   "slug": "paris-lille",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Lille",
+    "id": "city:Q648",
+    "country": "FR",
+    "lat": 50.631943,
+    "lon": 3.0575
+   },
+   "guide": "lille",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 62,
+    "min_transfers": 0,
+    "direct": 21,
+    "count": 36,
+    "first": "06:03",
+    "last": "22:34",
+    "train_types": [
+     "SNCF TGV INOUI",
+     "SNCF TER",
+     "SNCF Train",
      "SNCF Car TER"
     ]
    }
@@ -1783,21 +2051,336 @@
     "lon": 5.376389
    },
    "guide": "marseille",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 183,
+    "fastest_min": 184,
     "min_transfers": 0,
     "direct": 21,
-    "count": 33,
-    "first": "05:42",
-    "last": "22:20",
+    "count": 31,
+    "first": "06:04",
+    "last": "22:14",
+    "train_types": [
+     "SNCF TGV INOUI",
+     "SNCF Intercités",
+     "SNCF TER",
+     "SNCF OUIGO",
+     "Trenitalia Frecciarossa",
+     "SNCF Intercités de nuit"
+    ]
+   }
+  },
+  {
+   "slug": "paris-montpellier",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Montpellier",
+    "id": "city:Q6441",
+    "country": "FR",
+    "lat": 43.61092,
+    "lon": 3.8772306
+   },
+   "guide": "montpellier",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 193,
+    "min_transfers": 0,
+    "direct": 8,
+    "count": 23,
+    "first": "06:28",
+    "last": "22:14",
+    "train_types": [
+     "SNCF TGV INOUI",
+     "SNCF Intercités",
+     "SNCF TER",
+     "SNCF OUIGO",
+     "SNCF Intercités de nuit",
+     "Trenitalia Frecciarossa"
+    ]
+   }
+  },
+  {
+   "slug": "paris-nantes",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Nantes",
+    "id": "city:Q12191",
+    "country": "FR",
+    "lat": 47.217224,
+    "lon": -1.5538889
+   },
+   "guide": "nantes",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 121,
+    "min_transfers": 0,
+    "direct": 16,
+    "count": 29,
+    "first": "06:33",
+    "last": "22:52",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF Intercités",
      "SNCF OUIGO",
-     "Trenitalia Frecciarossa",
+     "SNCF Car TER"
+    ]
+   }
+  },
+  {
+   "slug": "paris-nice",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Nice",
+    "id": "city:Q33959",
+    "country": "FR",
+    "lat": 43.701946,
+    "lon": 7.2683334
+   },
+   "guide": "nice",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 344,
+    "min_transfers": 0,
+    "direct": 7,
+    "count": 18,
+    "first": "06:08",
+    "last": "22:14",
+    "train_types": [
+     "ZOU! Intermétropole",
+     "SNCF TGV INOUI",
+     "SNCF OUIGO",
+     "SNCF Intercités de nuit",
+     "SNCF Intercités",
+     "SNCF TER",
+     "Trenitalia Frecciarossa"
+    ]
+   }
+  },
+  {
+   "slug": "paris-strasbourg",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Strasbourg",
+    "id": "city:Q6602",
+    "country": "FR",
+    "lat": 48.573334,
+    "lon": 7.752222
+   },
+   "guide": "strasbourg",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 104,
+    "min_transfers": 0,
+    "direct": 19,
+    "count": 27,
+    "first": "06:40",
+    "last": "22:12",
+    "train_types": [
+     "SNCF TER",
+     "SNCF TGV INOUI",
+     "DB SNCF en coopération",
+     "SNCF OUIGO",
+     "SNCF Car TER"
+    ]
+   }
+  },
+  {
+   "slug": "paris-toulouse",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Toulouse",
+    "id": "city:Q7880",
+    "country": "FR",
+    "lat": 43.604443,
+    "lon": 1.4433334
+   },
+   "guide": "toulouse",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 274,
+    "min_transfers": 0,
+    "direct": 11,
+    "count": 13,
+    "first": "05:58",
+    "last": "22:14",
+    "train_types": [
+     "SNCF TGV INOUI",
+     "SNCF Intercités",
+     "SNCF OUIGO",
+     "SNCF TER",
      "SNCF Intercités de nuit"
+    ]
+   }
+  },
+  {
+   "slug": "paris-budapest",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Budapest",
+    "id": "city:Q1781",
+    "country": "HU",
+    "lat": 47.498333,
+    "lon": 19.040833
+   },
+   "guide": "budapest",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 823,
+    "min_transfers": 2,
+    "direct": 0,
+    "count": 15,
+    "first": "07:53",
+    "last": "20:25",
+    "train_types": [
+     "DB SNCF en coopération",
+     "DB ICE",
+     "MÁV EuroCity",
+     "ÖBB Railjet Xpress",
+     "WESTbahn",
+     "MÁV EuroNight",
+     "ÖBB Nightjet",
+     "SNCF TER",
+     "DB Fernverkehr",
+     "ÖBB ICE",
+     "MÁV Személyvonat",
+     "NS Nightjet",
+     "MÁV Railjet Xpress",
+     "European Sleeper",
+     "DB Regional-Express",
+     "SNCF TGV INOUI",
+     "Bayerische Regionalbahn Regional-Express",
+     "MÁV Gyorsvonat",
+     "SNCF Train",
+     "NS Eurocity Direct",
+     "Go-Ahead Regional-Express",
+     "Arriva RE18",
+     "National Express Regional-Express",
+     "metronom Regional-Express",
+     "DB Railjet",
+     "RegioJet",
+     "PKP Intercity EuroCity"
+    ]
+   }
+  },
+  {
+   "slug": "paris-dublin",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Dublin",
+    "id": "city:Q1761",
+    "country": "IE",
+    "lat": 53.349724,
+    "lon": -6.2602777
+   },
+   "guide": "dublin",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 688,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 9,
+    "first": "07:02",
+    "last": "21:02",
+    "train_types": [
+     "Ferry",
+     "Avanti West Coast",
+     "Eurostar",
+     "SNCF TER",
+     "Transport for Wales",
+     "Brittany Ferries",
+     "South Western Railway",
+     "Irish Ferries",
+     "Great Western Railway"
+    ]
+   }
+  },
+  {
+   "slug": "paris-naples",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Naples",
+    "id": "city:Q2634",
+    "country": "IT",
+    "lat": 40.835835,
+    "lon": 14.248611
+   },
+   "guide": "naples",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 703,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 18,
+    "first": "06:41",
+    "last": "21:25",
+    "train_types": [
+     "Trenitalia InterCityNotte",
+     "Trenitalia Eurocity",
+     "Trenitalia Frecciarossa",
+     "SNCF TER",
+     "SNCF TGV Lyria",
+     "Italo Train",
+     "Trenitalia Intercity",
+     "DB SNCF en coopération",
+     "Trenitalia Metropolitano",
+     "SNCF TGV INOUI",
+     "European Sleeper",
+     "ÖBB Nightjet",
+     "SNCF Intercités de nuit",
+     "Eurostar",
+     "SNCF Train",
+     "DB Railjet",
+     "DB ICE",
+     "MÁV EuroNight",
+     "Trenitalia Regionale Veloce"
     ]
    }
   },
@@ -1818,23 +2401,24 @@
     "lon": 13.361262
    },
    "guide": "palermo",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 1515,
-    "min_transfers": 2,
+    "fastest_min": 1399,
+    "min_transfers": 1,
     "direct": 0,
-    "count": 8,
-    "first": "06:42",
-    "last": "15:25",
+    "count": 7,
+    "first": "06:41",
+    "last": "12:22",
     "train_types": [
      "Trenitalia InterCityNotte",
      "Trenitalia Eurocity",
-     "Trenitalia Frecciarossa",
      "SNCF TER",
+     "Trenitalia Intercity",
      "SNCF TGV INOUI",
      "SNCF TGV Lyria",
+     "Trenitalia Frecciarossa",
      "Italo Train",
-     "Trenitalia Intercity"
+     "DB SNCF en coopération"
     ]
    }
   },
@@ -1855,27 +2439,79 @@
     "lon": 12.482778
    },
    "guide": "rome",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 639,
+    "fastest_min": 614,
     "min_transfers": 1,
     "direct": 0,
-    "count": 19,
-    "first": "06:30",
-    "last": "20:57",
+    "count": 17,
+    "first": "06:41",
+    "last": "21:25",
+    "train_types": [
+     "Trenitalia Frecciarossa",
+     "SNCF TER",
+     "Trenitalia Eurocity",
+     "Trenitalia InterCityNotte",
+     "DB SNCF en coopération",
+     "ÖBB Nightjet",
+     "Italo Train",
+     "Trenitalia Intercity",
+     "SNCF TGV INOUI",
+     "SNCF TGV Lyria",
+     "European Sleeper",
+     "DB Railjet",
+     "DB ICE",
+     "MÁV EuroNight",
+     "SNCF Intercités de nuit",
+     "Trenitalia Regionale Veloce",
+     "Eurostar",
+     "SNCF Train",
+     "Trenitalia Regionale"
+    ]
+   }
+  },
+  {
+   "slug": "paris-venise",
+   "from": {
+    "name": "Paris",
+    "id": "city:Q90",
+    "country": "FR",
+    "lat": 48.856667,
+    "lon": 2.3522222
+   },
+   "to": {
+    "name": "Venise",
+    "id": "city:Q641",
+    "country": "IT",
+    "lat": 45.439724,
+    "lon": 12.331944
+   },
+   "guide": "venice",
+   "date": "2026-12-15",
+   "summary": {
+    "fastest_min": 570,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 13,
+    "first": "06:41",
+    "last": "21:25",
     "train_types": [
      "Trenitalia Eurocity",
-     "SNCF TER",
-     "Italo Train",
      "Trenitalia Frecciarossa",
-     "SNCF TGV INOUI",
-     "Trenitalia InterCityNotte",
-     "SNCF TGV Lyria",
-     "Trenitalia Intercity",
+     "SNCF TER",
+     "DB SNCF en coopération",
      "Trenitalia Regionale Veloce",
-     "SNCF Intercités de nuit",
+     "SNCF TGV INOUI",
+     "Trenitalia Intercity",
+     "Trenitalia InterCityNotte",
+     "Italo Train",
+     "SNCF TGV Lyria",
      "DB ICE",
-     "Trenitalia Regionale"
+     "ÖBB Nightjet",
+     "Trenitalia Euronight",
+     "DB Railjet",
+     "MÁV EuroNight",
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -1896,31 +2532,31 @@
     "lon": 4.883333
    },
    "guide": "amsterdam",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 205,
     "min_transfers": 0,
-    "direct": 11,
-    "count": 37,
-    "first": "06:20",
+    "direct": 10,
+    "count": 24,
+    "first": "06:22",
     "last": "22:34",
     "train_types": [
-     "SNCF TER",
-     "SNCB InterCity",
      "Eurostar",
      "NS Eurocity Direct",
-     "SNCF Train",
+     "SNCB InterCity",
+     "SNCF TER",
      "SNCB EuroCity",
-     "NS Intercity direct",
-     "Arriva RE18",
-     "NS Intercity",
+     "NS ICD18",
+     "SNCF Train",
      "SNCF Car TER",
-     "European Sleeper"
+     "European Sleeper",
+     "Arriva RE18",
+     "NS IC27"
     ]
    }
   },
   {
-   "slug": "paris-lisbonne",
+   "slug": "paris-cracovie",
    "from": {
     "name": "Paris",
     "id": "city:Q90",
@@ -1929,66 +2565,53 @@
     "lon": 2.3522222
    },
    "to": {
-    "name": "Lisbonne",
-    "id": "city:Q597",
-    "country": "PT",
-    "lat": 38.708042,
-    "lon": -9.139016
+    "name": "Cracovie",
+    "id": "city:Q31487",
+    "country": "PL",
+    "lat": 50.06139,
+    "lon": 19.937222
    },
-   "guide": "lisbonne",
-   "date": "2026-12-08",
+   "guide": "krakow",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 1860,
-    "min_transfers": 4,
+    "fastest_min": 835,
+    "min_transfers": 1,
     "direct": 0,
-    "count": 5,
-    "first": "07:42",
-    "last": "14:42",
+    "count": 22,
+    "first": "07:16",
+    "last": "20:25",
     "train_types": [
+     "PKP Intercity EuroCity",
+     "DB ICE",
+     "PKP Intercity InterCity",
+     "DB SNCF en coopération",
+     "SNCF TER",
+     "DB Regional-Express",
+     "Eurostar",
+     "Koleje Dolnośląskie Osobowy",
+     "Koleje Dolnośląskie Przyspieszony",
+     "European Sleeper",
+     "PKP Intercity TLK",
+     "DB EuroCity",
+     "DB Intercity",
+     "ODEG HAFAS Regional-Express",
+     "PolRegio Osobowy",
+     "ÖBB ICE",
+     "SNCF Train",
+     "SNCB InterCity",
+     "Arriva RE18",
+     "National Express Regional-Express",
+     "FlixTrain",
+     "DB EuroCity-Express",
+     "ODEG Regional-Express",
+     "NEB Regionalbahn",
+     "PKP EuroCity",
+     "ŁKA Przyspieszony",
+     "metronom Regional-Express",
+     "DB Railjet",
+     "PKP Intercity Express InterCity Premium",
      "SNCF TGV INOUI",
-     "Renfe AVE",
-     "CP Intercidades",
-     "Renfe Intercity",
-     "CP Regional",
-     "Renfe Regional",
-     "Renfe Avlo",
-     "Renfe Avant"
-    ]
-   }
-  },
-  {
-   "slug": "paris-porto",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Porto",
-    "id": "city:Q36433",
-    "country": "PT",
-    "lat": 41.15,
-    "lon": -8.610833
-   },
-   "guide": "porto",
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 1662,
-    "min_transfers": 3,
-    "direct": 0,
-    "count": 3,
-    "first": "07:42",
-    "last": "14:42",
-    "train_types": [
-     "SNCF TGV INOUI",
-     "Renfe AVE",
-     "Renfe Intercity",
-     "Renfe Avlo",
-     "Renfe Regional",
-     "CP Regional",
-     "CP Intercidades"
+     "ÖBB Nightjet"
     ]
    }
   },
@@ -2009,26 +2632,24 @@
     "lon": -3.1891668
    },
    "guide": "edinburgh",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 413,
+    "fastest_min": 420,
     "min_transfers": 1,
     "direct": 0,
-    "count": 23,
-    "first": "07:09",
-    "last": "21:09",
+    "count": 19,
+    "first": "07:02",
+    "last": "21:02",
     "train_types": [
-     "LNER",
      "Eurostar",
+     "LNER",
      "SNCF TER",
      "Brittany Ferries",
      "South Western Railway",
-     "Lumo",
      "Caledonian Sleeper",
      "ScotRail",
-     "Southern",
-     "Thameslink",
-     "West Midlands Trains",
+     "Lumo",
+     "Avanti West Coast",
      "TransPennine Express"
     ]
    }
@@ -2050,252 +2671,35 @@
     "lon": 14.421389
    },
    "guide": "prague",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 666,
+    "fastest_min": 664,
     "min_transfers": 1,
     "direct": 0,
-    "count": 26,
-    "first": "06:41",
-    "last": "21:23",
+    "count": 17,
+    "first": "07:16",
+    "last": "20:25",
     "train_types": [
-     "DB Fernverkehr",
      "DB SNCF en coopération",
      "DB ICE",
-     "SNCF TER",
+     "DB Railjet",
+     "DB Regional-Express",
+     "ČD InterCity",
      "DB Intercity",
      "ÖBB Nightjet",
-     "ČD Railjet",
-     "DB Regional-Express",
+     "SNCF TER",
+     "agilis Regionalbahn",
+     "DB EuroCity",
+     "ČD Rychlík",
      "European Sleeper",
-     "ČD InterCity",
-     "FlixTrain",
-     "Eurostar",
      "SNCF TGV INOUI",
-     "DB EuroNight",
-     "alex Regional-Express",
-     "metronom Regionalbahn",
-     "DB EuroCity-Express",
+     "DSB Railjet",
+     "metronom Regional-Express",
      "SNCF Train",
      "SNCB InterCity",
      "Arriva RE18",
      "National Express Regional-Express",
-     "Go-Ahead Regional-Express",
-     "agilis Regionalbahn",
-     "SNCF Tram-train",
-     "SÜWEX Regional-Express"
-    ]
-   }
-  },
-  {
-   "slug": "paris-lille",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Lille",
-    "id": "city:Q648",
-    "country": "FR",
-    "lat": 50.631943,
-    "lon": 3.0575
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 64,
-    "min_transfers": 0,
-    "direct": 21,
-    "count": 38,
-    "first": "06:03",
-    "last": "22:34",
-    "train_types": [
-     "SNCF TGV INOUI",
-     "SNCF TER",
-     "SNCF Train",
-     "SNCF Car TER"
-    ]
-   }
-  },
-  {
-   "slug": "paris-toulouse",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Toulouse",
-    "id": "city:Q7880",
-    "country": "FR",
-    "lat": 43.604443,
-    "lon": 1.4433334
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 269,
-    "min_transfers": 0,
-    "direct": 10,
-    "count": 18,
-    "first": "06:11",
-    "last": "22:13",
-    "train_types": [
-     "SNCF TGV INOUI",
-     "SNCF Intercités",
-     "SNCF TER",
-     "SNCF OUIGO",
-     "Trenitalia Frecciarossa",
-     "SNCF Intercités de nuit"
-    ]
-   }
-  },
-  {
-   "slug": "paris-nantes",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Nantes",
-    "id": "city:Q12191",
-    "country": "FR",
-    "lat": 47.217224,
-    "lon": -1.5538889
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 117,
-    "min_transfers": 0,
-    "direct": 19,
-    "count": 35,
-    "first": "06:32",
-    "last": "23:02",
-    "train_types": [
-     "SNCF TGV INOUI",
-     "SNCF TER",
-     "SNCF OUIGO Train Classique",
-     "SNCF OUIGO",
-     "SNCF Intercités",
-     "SNCF Car TER"
-    ]
-   }
-  },
-  {
-   "slug": "paris-strasbourg",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Strasbourg",
-    "id": "city:Q6602",
-    "country": "FR",
-    "lat": 48.573334,
-    "lon": 7.752222
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 105,
-    "min_transfers": 0,
-    "direct": 20,
-    "count": 31,
-    "first": "06:41",
-    "last": "22:12",
-    "train_types": [
-     "SNCF TER",
-     "SNCF TGV INOUI",
-     "DB SNCF en coopération",
-     "SNCF OUIGO",
-     "SNCF Car TER"
-    ]
-   }
-  },
-  {
-   "slug": "paris-montpellier",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Montpellier",
-    "id": "city:Q6441",
-    "country": "FR",
-    "lat": 43.61092,
-    "lon": 3.8772306
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 192,
-    "min_transfers": 0,
-    "direct": 10,
-    "count": 31,
-    "first": "05:42",
-    "last": "22:20",
-    "train_types": [
-     "SNCF TER",
-     "SNCF TGV INOUI",
-     "SNCF Intercités",
-     "SNCF OUIGO",
-     "Trenitalia Frecciarossa",
-     "SNCF Intercités de nuit",
-     "Renfe AVE"
-    ]
-   }
-  },
-  {
-   "slug": "paris-nice",
-   "from": {
-    "name": "Paris",
-    "id": "city:Q90",
-    "country": "FR",
-    "lat": 48.856667,
-    "lon": 2.3522222
-   },
-   "to": {
-    "name": "Nice",
-    "id": "city:Q33959",
-    "country": "FR",
-    "lat": 43.701946,
-    "lon": 7.2683334
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 342,
-    "min_transfers": 0,
-    "direct": 7,
-    "count": 25,
-    "first": "05:42",
-    "last": "22:20",
-    "train_types": [
-     "ZOU! Intermétropole",
-     "SNCF TGV INOUI",
-     "SNCF TER",
-     "SNCF Intercités",
-     "SNCF OUIGO",
-     "Trenitalia Eurocity",
-     "Trenitalia Intercity",
-     "SNCF Intercités de nuit",
-     "SNCF Car TER",
-     "Trenitalia Frecciarossa"
+     "FlixTrain"
     ]
    }
   },
@@ -2316,20 +2720,20 @@
     "lon": 5.376389
    },
    "guide": "marseille",
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 99,
     "min_transfers": 0,
-    "direct": 16,
-    "count": 27,
-    "first": "06:28",
-    "last": "23:34",
+    "direct": 17,
+    "count": 28,
+    "first": "05:45",
+    "last": "22:06",
     "train_types": [
      "SNCF TER",
      "SNCF TGV INOUI",
      "SNCF OUIGO",
-     "Renfe AVE",
-     "DB SNCF en coopération"
+     "DB SNCF en coopération",
+     "Trenitalia Frecciarossa"
     ]
    }
   },
@@ -2349,26 +2753,24 @@
     "lat": 50.631943,
     "lon": 3.0575
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "lille",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 178,
     "min_transfers": 0,
     "direct": 8,
-    "count": 36,
-    "first": "05:50",
-    "last": "23:25",
+    "count": 24,
+    "first": "05:49",
+    "last": "19:04",
     "train_types": [
-     "SNCF TER",
      "SNCF TGV INOUI",
+     "SNCF TER",
      "SNCF Intercités",
-     "Trenitalia Frecciarossa",
-     "SNCB InterCity",
-     "SNCF Car TER",
-     "SNCF Train",
      "SNCF OUIGO",
+     "Trenitalia Frecciarossa",
+     "SNCF Car TER",
      "SNCB Local",
-     "SNCF Car"
+     "SNCB InterCity"
     ]
    }
   },
@@ -2388,21 +2790,21 @@
     "lat": 44.837776,
     "lon": -0.57944447
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "bordeaux",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 263,
     "min_transfers": 1,
     "direct": 0,
-    "count": 35,
+    "count": 20,
     "first": "06:20",
-    "last": "21:04",
+    "last": "20:04",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF Intercités",
-     "SNCF OUIGO",
      "Trenitalia Frecciarossa",
+     "SNCF OUIGO",
      "SNCF Intercités de nuit",
      "SNCF Car TER"
     ]
@@ -2424,23 +2826,20 @@
     "lat": 43.604443,
     "lon": 1.4433334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "toulouse",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 249,
+    "fastest_min": 250,
     "min_transfers": 0,
-    "direct": 2,
-    "count": 28,
+    "direct": 3,
+    "count": 17,
     "first": "06:20",
-    "last": "23:34",
+    "last": "19:04",
     "train_types": [
      "SNCF TER",
-     "SNCF TGV INOUI",
      "SNCF Intercités",
-     "SNCF OUIGO",
+     "SNCF TGV INOUI",
      "Renfe AVE",
-     "SNCF Car TER",
-     "Trenitalia Frecciarossa",
      "SNCF Intercités de nuit"
     ]
    }
@@ -2461,23 +2860,21 @@
     "lat": 47.217224,
     "lon": -1.5538889
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nantes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 260,
     "min_transfers": 0,
     "direct": 6,
-    "count": 28,
+    "count": 21,
     "first": "06:30",
-    "last": "21:04",
+    "last": "20:04",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF Intercités",
-     "SNCF OUIGO",
      "Trenitalia Frecciarossa",
-     "SNCF Car",
-     "SNCF OUIGO Train Classique",
+     "SNCF OUIGO",
      "SNCF Car TER"
     ]
    }
@@ -2498,23 +2895,21 @@
     "lat": 48.573334,
     "lon": 7.752222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "strasbourg",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 222,
     "min_transfers": 0,
     "direct": 5,
-    "count": 39,
-    "first": "05:50",
-    "last": "23:25",
+    "count": 26,
+    "first": "05:49",
+    "last": "18:18",
     "train_types": [
-     "SNCF TER",
      "SNCF TGV INOUI",
-     "SNCF Intercités",
+     "SNCF TER",
      "DB SNCF en coopération",
-     "SNCF OUIGO",
-     "Trenitalia Frecciarossa",
-     "Trenitalia Eurocity"
+     "SNCF Intercités",
+     "SNCF OUIGO"
     ]
    }
   },
@@ -2534,15 +2929,15 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 100,
+    "fastest_min": 99,
     "min_transfers": 0,
-    "direct": 11,
-    "count": 27,
+    "direct": 9,
+    "count": 21,
     "first": "06:20",
-    "last": "23:34",
+    "last": "20:10",
     "train_types": [
      "SNCF TER",
      "SNCF TGV INOUI",
@@ -2567,21 +2962,20 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 276,
+    "fastest_min": 272,
     "min_transfers": 0,
     "direct": 2,
-    "count": 23,
-    "first": "06:28",
-    "last": "23:34",
+    "count": 18,
+    "first": "05:45",
+    "last": "17:10",
     "train_types": [
      "ZOU! Intermétropole",
      "SNCF TER",
      "SNCF TGV INOUI",
-     "SNCF OUIGO",
-     "Renfe AVE"
+     "SNCF OUIGO"
     ]
    }
   },
@@ -2601,23 +2995,21 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 229,
     "min_transfers": 0,
     "direct": 3,
-    "count": 26,
+    "count": 16,
     "first": "06:30",
-    "last": "21:04",
+    "last": "18:04",
     "train_types": [
      "SNCF TGV INOUI",
-     "SNCF TER",
      "SNCF Intercités",
-     "SNCF OUIGO Train Classique",
+     "SNCF TER",
      "SNCF OUIGO",
-     "Trenitalia Frecciarossa",
-     "SNCF Car"
+     "Trenitalia Frecciarossa"
     ]
    }
   },
@@ -2637,25 +3029,25 @@
     "lat": 50.631943,
     "lon": 3.0575
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "lille",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 272,
+    "fastest_min": 274,
     "min_transfers": 0,
     "direct": 6,
-    "count": 27,
-    "first": "06:13",
-    "last": "21:31",
+    "count": 23,
+    "first": "06:12",
+    "last": "21:32",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF OUIGO",
-     "Trenitalia Frecciarossa",
      "SNCF Intercités",
+     "Trenitalia Frecciarossa",
      "SNCF Intercités de nuit",
+     "DB SNCF en coopération",
      "SNCB Local",
      "SNCB InterCity",
-     "SNCF Car TER",
      "SNCF Train"
     ]
    }
@@ -2676,18 +3068,18 @@
     "lat": 43.604443,
     "lon": 1.4433334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "toulouse",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 228,
     "min_transfers": 0,
-    "direct": 5,
-    "count": 14,
-    "first": "06:21",
-    "last": "20:14",
+    "direct": 7,
+    "count": 10,
+    "first": "05:17",
+    "last": "19:25",
     "train_types": [
-     "SNCF TER",
      "SNCF Intercités",
+     "SNCF TER",
      "SNCF TGV INOUI",
      "Renfe AVE"
     ]
@@ -2709,23 +3101,23 @@
     "lat": 47.217224,
     "lon": -1.5538889
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nantes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 367,
+    "fastest_min": 368,
     "min_transfers": 1,
     "direct": 0,
-    "count": 24,
-    "first": "05:14",
-    "last": "21:31",
+    "count": 21,
+    "first": "05:17",
+    "last": "21:32",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF Intercités",
      "SNCF OUIGO",
-     "SNCF Intercités de nuit",
      "Trenitalia Frecciarossa",
-     "SNCF OUIGO Train Classique",
+     "SNCF Intercités de nuit",
+     "DB SNCF en coopération",
      "SNCF Car TER"
     ]
    }
@@ -2746,26 +3138,23 @@
     "lat": 48.573334,
     "lon": 7.752222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "strasbourg",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 331,
+    "fastest_min": 330,
     "min_transfers": 0,
     "direct": 3,
-    "count": 34,
-    "first": "05:14",
-    "last": "21:31",
+    "count": 22,
+    "first": "05:17",
+    "last": "21:32",
     "train_types": [
-     "SNCF TER",
      "SNCF TGV INOUI",
+     "SNCF TER",
      "DB SNCF en coopération",
+     "Trenitalia Frecciarossa",
      "SNCF OUIGO",
      "SNCF Intercités",
-     "SNCF Intercités de nuit",
-     "Trenitalia Frecciarossa",
-     "ZOU! Intermétropole",
-     "Trenitalia Intercity",
-     "Trenitalia Eurocity"
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -2785,21 +3174,22 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 85,
     "min_transfers": 0,
-    "direct": 11,
-    "count": 25,
-    "first": "05:14",
-    "last": "20:49",
+    "direct": 13,
+    "count": 23,
+    "first": "05:17",
+    "last": "20:28",
     "train_types": [
      "SNCF TER",
-     "SNCF TGV INOUI",
      "SNCF Intercités",
      "SNCF OUIGO",
-     "Renfe AVE"
+     "SNCF TGV INOUI",
+     "Renfe AVE",
+     "Trenitalia Frecciarossa"
     ]
    }
   },
@@ -2819,15 +3209,15 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 150,
+    "fastest_min": 149,
     "min_transfers": 0,
     "direct": 20,
     "count": 22,
     "first": "05:57",
-    "last": "20:01",
+    "last": "19:57",
     "train_types": [
      "ZOU! Intermétropole",
      "SNCF TGV INOUI",
@@ -2852,24 +3242,22 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 339,
     "min_transfers": 0,
     "direct": 1,
-    "count": 23,
-    "first": "05:14",
-    "last": "21:31",
+    "count": 17,
+    "first": "05:17",
+    "last": "21:32",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF OUIGO",
      "SNCF TER",
      "SNCF Intercités",
      "Trenitalia Frecciarossa",
-     "SNCF Intercités de nuit",
-     "Renfe AVE",
-     "SNCF OUIGO Train Classique"
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -2889,21 +3277,22 @@
     "lat": 44.837776,
     "lon": -0.57944447
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "bordeaux",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 242,
     "min_transfers": 0,
-    "direct": 2,
-    "count": 26,
+    "direct": 1,
+    "count": 19,
     "first": "05:52",
-    "last": "21:02",
+    "last": "20:12",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
-     "SNCF Intercités",
+     "SNCF OUIGO",
      "SNCF Intercités de nuit",
-     "SNCF OUIGO"
+     "SNCF Intercités",
+     "SNCF Car TER"
     ]
    }
   },
@@ -2923,21 +3312,22 @@
     "lat": 43.604443,
     "lon": 1.4433334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "toulouse",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 388,
     "min_transfers": 1,
     "direct": 0,
-    "count": 16,
-    "first": "06:15",
-    "last": "21:02",
+    "count": 14,
+    "first": "05:52",
+    "last": "20:12",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF Intercités",
      "SNCF TER",
      "SNCF OUIGO",
-     "SNCF Intercités de nuit"
+     "SNCF Intercités de nuit",
+     "Renfe AVE"
     ]
    }
   },
@@ -2957,23 +3347,22 @@
     "lat": 47.217224,
     "lon": -1.5538889
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nantes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 236,
+    "fastest_min": 239,
     "min_transfers": 0,
     "direct": 2,
-    "count": 35,
-    "first": "05:59",
-    "last": "21:35",
+    "count": 26,
+    "first": "05:53",
+    "last": "20:12",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
-     "SNCF OUIGO Train Classique",
-     "SNCF OUIGO",
      "SNCF Intercités",
-     "SNCF Train",
-     "SNCF Car TER"
+     "SNCF OUIGO",
+     "SNCF Car TER",
+     "SNCF Train"
     ]
    }
   },
@@ -2993,26 +3382,31 @@
     "lat": 48.573334,
     "lon": 7.752222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "strasbourg",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 183,
+    "fastest_min": 184,
     "min_transfers": 0,
     "direct": 2,
-    "count": 34,
+    "count": 30,
     "first": "05:52",
     "last": "22:09",
     "train_types": [
-     "SNCF TER",
      "SNCF TGV INOUI",
+     "SNCF TER",
      "SNCB InterCity",
      "DB SNCF en coopération",
      "NS Nightjet",
      "SNCF OUIGO",
-     "NS Intercity",
-     "SNCF Car TER",
      "SNCB EuroCity",
+     "NS Intercity",
      "NS Eurocity Direct",
+     "NS IC17",
+     "Arriva RE18",
+     "National Express Regional-Express",
+     "DB Regionalbahn",
+     "DB Fernverkehr",
+     "SNCF Car TER",
      "Eurostar",
      "DB ICE"
     ]
@@ -3034,22 +3428,23 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 291,
+    "fastest_min": 289,
     "min_transfers": 0,
     "direct": 3,
-    "count": 28,
-    "first": "05:59",
-    "last": "21:35",
+    "count": 17,
+    "first": "05:53",
+    "last": "19:22",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF OUIGO",
      "SNCF Intercités",
      "SNCF Intercités de nuit",
-     "Trenitalia Frecciarossa"
+     "SNCF Train",
+     "SNCF Car TER"
     ]
    }
   },
@@ -3069,23 +3464,24 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 453,
+    "fastest_min": 450,
     "min_transfers": 1,
     "direct": 0,
-    "count": 26,
+    "count": 18,
     "first": "05:59",
-    "last": "21:02",
+    "last": "19:22",
     "train_types": [
      "SNCF TGV INOUI",
      "ZOU! Intermétropole",
+     "SNCF Intercités de nuit",
      "SNCF OUIGO",
      "SNCF TER",
-     "SNCF Intercités",
      "Trenitalia Frecciarossa",
-     "SNCF Intercités de nuit"
+     "SNCF Intercités",
+     "SNCF Car TER"
     ]
    }
   },
@@ -3105,22 +3501,20 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 205,
     "min_transfers": 0,
     "direct": 2,
-    "count": 24,
+    "count": 16,
     "first": "06:42",
-    "last": "21:35",
+    "last": "18:52",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF OUIGO",
-     "SNCF OUIGO Train Classique",
-     "SNCF Car TER",
-     "SNCF Train"
+     "SNCF Car TER"
     ]
    }
   },
@@ -3140,15 +3534,15 @@
     "lat": 43.604443,
     "lon": 1.4433334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "toulouse",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 140,
     "min_transfers": 0,
-    "direct": 11,
-    "count": 17,
+    "direct": 14,
+    "count": 18,
     "first": "06:10",
-    "last": "21:39",
+    "last": "20:24",
     "train_types": [
      "SNCF Intercités",
      "SNCF TGV INOUI",
@@ -3173,14 +3567,14 @@
     "lat": 47.217224,
     "lon": -1.5538889
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nantes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 237,
+    "fastest_min": 233,
     "min_transfers": 0,
     "direct": 4,
-    "count": 19,
-    "first": "05:56",
+    "count": 17,
+    "first": "05:43",
     "last": "21:03",
     "train_types": [
      "SNCF TGV INOUI",
@@ -3208,20 +3602,20 @@
     "lat": 48.573334,
     "lon": 7.752222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "strasbourg",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 287,
+    "fastest_min": 284,
     "min_transfers": 0,
     "direct": 1,
-    "count": 26,
-    "first": "05:39",
+    "count": 18,
+    "first": "06:06",
     "last": "21:03",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
-     "SNCF Intercités",
      "DB SNCF en coopération",
+     "SNCF Intercités",
      "SNCF OUIGO",
      "SNCF Intercités de nuit",
      "SNCF Car TER"
@@ -3244,21 +3638,19 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 284,
     "min_transfers": 0,
-    "direct": 5,
-    "count": 15,
+    "direct": 7,
+    "count": 8,
     "first": "06:10",
-    "last": "21:39",
+    "last": "18:09",
     "train_types": [
-     "SNCF TGV INOUI",
-     "SNCF TER",
      "SNCF Intercités",
-     "SNCF OUIGO",
-     "Renfe AVE"
+     "SNCF TGV INOUI",
+     "SNCF TER"
     ]
    }
   },
@@ -3278,23 +3670,22 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 534,
     "min_transfers": 1,
     "direct": 0,
-    "count": 20,
-    "first": "05:39",
+    "count": 13,
+    "first": "05:37",
     "last": "21:03",
     "train_types": [
-     "ZOU! Intermétropole",
      "SNCF TGV INOUI",
-     "SNCF OUIGO",
+     "ZOU! Intermétropole",
      "SNCF Intercités",
-     "SNCF TER",
+     "SNCF OUIGO",
      "SNCF Intercités de nuit",
-     "Trenitalia Frecciarossa"
+     "SNCF TER"
     ]
    }
   },
@@ -3314,14 +3705,14 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 249,
+    "fastest_min": 219,
     "min_transfers": 1,
     "direct": 0,
-    "count": 21,
-    "first": "05:39",
+    "count": 17,
+    "first": "05:37",
     "last": "21:03",
     "train_types": [
      "SNCF TGV INOUI",
@@ -3329,8 +3720,7 @@
      "SNCF Intercités",
      "SNCF OUIGO",
      "SNCF Tram-train",
-     "SNCF Intercités de nuit",
-     "SNCF OUIGO Train Classique"
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -3350,22 +3740,22 @@
     "lat": 47.217224,
     "lon": -1.5538889
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nantes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 409,
+    "fastest_min": 426,
     "min_transfers": 1,
     "direct": 0,
-    "count": 25,
-    "first": "06:10",
-    "last": "20:43",
+    "count": 18,
+    "first": "06:08",
+    "last": "19:45",
     "train_types": [
-     "SNCF Intercités",
      "SNCF TGV INOUI",
+     "SNCF Intercités",
      "SNCF TER",
      "SNCF Intercités de nuit",
+     "SNCF Navette",
      "SNCF OUIGO",
-     "SNCF OUIGO Train Classique",
      "SNCF Car TER"
     ]
    }
@@ -3386,21 +3776,21 @@
     "lat": 48.573334,
     "lon": 7.752222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "strasbourg",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 446,
+    "fastest_min": 441,
     "min_transfers": 1,
     "direct": 0,
-    "count": 22,
-    "first": "06:10",
-    "last": "20:43",
+    "count": 11,
+    "first": "06:08",
+    "last": "19:45",
     "train_types": [
+     "SNCF TGV INOUI",
      "SNCF TER",
      "SNCF Intercités",
-     "SNCF TGV INOUI",
-     "SNCF Intercités de nuit",
      "DB SNCF en coopération",
+     "SNCF Intercités de nuit",
      "SNCF OUIGO"
     ]
    }
@@ -3421,15 +3811,15 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 131,
+    "fastest_min": 129,
     "min_transfers": 0,
-    "direct": 11,
-    "count": 19,
-    "first": "05:23",
-    "last": "20:43",
+    "direct": 13,
+    "count": 20,
+    "first": "05:45",
+    "last": "20:42",
     "train_types": [
      "SNCF TER",
      "SNCF Intercités",
@@ -3453,18 +3843,18 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 408,
+    "fastest_min": 405,
     "min_transfers": 1,
     "direct": 0,
-    "count": 8,
-    "first": "06:43",
-    "last": "20:43",
+    "count": 6,
+    "first": "06:44",
+    "last": "14:45",
     "train_types": [
-     "ZOU! Intermétropole",
      "SNCF Intercités",
+     "ZOU! Intermétropole",
      "SNCF TER",
      "SNCF TGV INOUI"
     ]
@@ -3486,22 +3876,22 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 421,
+    "fastest_min": 374,
     "min_transfers": 1,
     "direct": 0,
-    "count": 15,
-    "first": "06:10",
-    "last": "20:43",
+    "count": 11,
+    "first": "07:18",
+    "last": "19:45",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF Intercités",
      "SNCF TER",
      "SNCF OUIGO",
      "SNCF Intercités de nuit",
-     "SNCF OUIGO Train Classique"
+     "SNCF Car TER"
     ]
    }
   },
@@ -3521,21 +3911,20 @@
     "lat": 48.573334,
     "lon": 7.752222
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "strasbourg",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 290,
+    "fastest_min": 289,
     "min_transfers": 0,
     "direct": 2,
-    "count": 24,
-    "first": "06:04",
-    "last": "20:09",
+    "count": 18,
+    "first": "06:26",
+    "last": "17:08",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
-     "SNCF OUIGO Train Classique",
-     "SNCF Intercités",
      "SNCF OUIGO",
+     "SNCF Intercités",
      "DB SNCF en coopération"
     ]
    }
@@ -3556,23 +3945,21 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 367,
+    "fastest_min": 366,
     "min_transfers": 0,
     "direct": 1,
-    "count": 32,
+    "count": 20,
     "first": "04:50",
-    "last": "20:09",
+    "last": "18:12",
     "train_types": [
      "SNCF TGV INOUI",
-     "SNCF TER",
      "SNCF Intercités",
      "SNCF OUIGO",
-     "SNCF Intercités de nuit",
-     "SNCF OUIGO Train Classique",
-     "Trenitalia Frecciarossa"
+     "SNCF TER",
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -3592,23 +3979,23 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 540,
+    "fastest_min": 538,
     "min_transfers": 1,
     "direct": 0,
-    "count": 19,
-    "first": "06:04",
-    "last": "20:09",
+    "count": 15,
+    "first": "05:08",
+    "last": "18:12",
     "train_types": [
      "SNCF TGV INOUI",
+     "SNCF TER",
      "ZOU! Intermétropole",
      "SNCF OUIGO",
-     "SNCF Intercités",
-     "SNCF TER",
      "SNCF Intercités de nuit",
-     "SNCF OUIGO Train Classique"
+     "SNCF Intercités",
+     "Trenitalia Frecciarossa"
     ]
    }
   },
@@ -3628,8 +4015,8 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 75,
     "min_transfers": 0,
@@ -3661,15 +4048,15 @@
     "lat": 43.61092,
     "lon": 3.8772306
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "montpellier",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 346,
+    "fastest_min": 347,
     "min_transfers": 0,
     "direct": 2,
-    "count": 22,
+    "count": 17,
     "first": "04:44",
-    "last": "20:25",
+    "last": "16:21",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
@@ -3696,30 +4083,28 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 494,
-    "min_transfers": 0,
-    "direct": 1,
-    "count": 30,
-    "first": "04:44",
+    "fastest_min": 515,
+    "min_transfers": 1,
+    "direct": 0,
+    "count": 20,
+    "first": "00:11",
     "last": "23:20",
     "train_types": [
-     "SNCF TER",
      "SNCF TGV INOUI",
+     "SNCF TER",
      "ZOU! Intermétropole",
      "Trenitalia Eurocity",
      "Trenitalia Intercity",
      "SNCF OUIGO",
-     "DB SNCF en coopération",
-     "SNCF Intercités",
      "SNCF Intercités de nuit",
-     "SNCF Car TER",
-     "Trenitalia Regionale Veloce",
-     "Trenitalia Frecciarossa",
-     "Trenitalia Autobus",
-     "Trenitalia Regionale"
+     "Trenitalia Regionale",
+     "DB SNCF en coopération",
+     "ÖBB Nightjet",
+     "DB Regional-Express",
+     "SNCF TGV Lyria"
     ]
    }
   },
@@ -3739,22 +4124,22 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 243,
     "min_transfers": 0,
     "direct": 1,
-    "count": 25,
+    "count": 17,
     "first": "04:44",
-    "last": "22:14",
+    "last": "18:22",
     "train_types": [
      "SNCF TGV INOUI",
      "SNCF TER",
      "DB SNCF en coopération",
-     "SNCF OUIGO Train Classique",
-     "SNCF OUIGO",
-     "SNCF Intercités"
+     "SNCF Car TER",
+     "SNCF Intercités",
+     "SNCF OUIGO"
     ]
    }
   },
@@ -3774,22 +4159,21 @@
     "lat": 43.701946,
     "lon": 7.2683334
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "nice",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 271,
     "min_transfers": 1,
     "direct": 0,
-    "count": 19,
-    "first": "05:35",
-    "last": "20:25",
+    "count": 12,
+    "first": "05:33",
+    "last": "17:35",
     "train_types": [
      "ZOU! Intermétropole",
      "SNCF TER",
      "SNCF Intercités",
      "SNCF TGV INOUI",
-     "SNCF OUIGO",
-     "Renfe AVE"
+     "SNCF OUIGO"
     ]
    }
   },
@@ -3809,23 +4193,21 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 335,
+    "fastest_min": 333,
     "min_transfers": 1,
     "direct": 0,
-    "count": 20,
-    "first": "05:50",
-    "last": "20:25",
+    "count": 13,
+    "first": "05:49",
+    "last": "18:58",
     "train_types": [
      "SNCF TGV INOUI",
-     "SNCF OUIGO",
      "SNCF Intercités",
      "SNCF TER",
-     "Renfe AVE",
-     "SNCF Intercités de nuit",
-     "SNCF OUIGO Train Classique"
+     "SNCF OUIGO",
+     "SNCF Intercités de nuit"
     ]
    }
   },
@@ -3845,24 +4227,22 @@
     "lat": 48.114166,
     "lon": -1.6808333
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "rennes",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 507,
     "min_transfers": 1,
     "direct": 0,
-    "count": 15,
-    "first": "05:55",
-    "last": "19:32",
+    "count": 10,
+    "first": "05:58",
+    "last": "19:00",
     "train_types": [
      "SNCF TGV INOUI",
      "ZOU! Intermétropole",
      "SNCF OUIGO",
-     "SNCF TER",
      "Trenitalia Frecciarossa",
-     "SNCF Intercités",
      "SNCF Intercités de nuit",
-     "SNCF OUIGO Train Classique"
+     "SNCF TER"
     ]
    }
   },
@@ -3883,7 +4263,7 @@
     "lon": -4.25
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 40,
     "min_transfers": 0,
@@ -3916,14 +4296,14 @@
     "lon": -4.2258334
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 204,
     "min_transfers": 0,
     "direct": 6,
-    "count": 14,
+    "count": 12,
     "first": "06:13",
-    "last": "23:10",
+    "last": "19:39",
     "train_types": [
      "ScotRail",
      "LNER"
@@ -3947,19 +4327,20 @@
     "lon": -1.89823
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 76,
+    "fastest_min": 77,
     "min_transfers": 0,
-    "direct": 44,
-    "count": 50,
+    "direct": 45,
+    "count": 51,
     "first": "00:51",
     "last": "23:30",
     "train_types": [
      "Avanti West Coast",
      "West Midlands Trains",
      "Chiltern Railways",
-     "CrossCountry"
+     "CrossCountry",
+     "Bus"
     ]
    }
   },
@@ -3980,20 +4361,20 @@
     "lon": -2.91667
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 129,
+    "fastest_min": 131,
     "min_transfers": 0,
     "direct": 21,
-    "count": 39,
+    "count": 44,
     "first": "00:51",
     "last": "23:45",
     "train_types": [
      "Avanti West Coast",
      "West Midlands Trains",
      "TransPennine Express",
-     "East Midlands Railway",
      "Northern",
+     "East Midlands Railway",
      "Caledonian Sleeper"
     ]
    }
@@ -4015,19 +4396,19 @@
     "lon": -1.5436112
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 129,
     "min_transfers": 0,
     "direct": 33,
-    "count": 38,
+    "count": 36,
     "first": "05:40",
-    "last": "23:35",
+    "last": "23:39",
     "train_types": [
      "LNER",
      "Northern",
-     "East Midlands Railway",
-     "TransPennine Express"
+     "TransPennine Express",
+     "East Midlands Railway"
     ]
    }
   },
@@ -4048,19 +4429,17 @@
     "lon": -1.09373
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 106,
     "min_transfers": 0,
     "direct": 58,
-    "count": 59,
+    "count": 58,
     "first": "05:48",
-    "last": "22:32",
+    "last": "22:03",
     "train_types": [
      "LNER",
-     "Grand Central",
-     "East Midlands Railway",
-     "Northern"
+     "Grand Central"
     ]
    }
   },
@@ -4081,11 +4460,11 @@
     "lon": -1.616046
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 158,
     "min_transfers": 0,
-    "direct": 50,
+    "direct": 51,
     "count": 52,
     "first": "05:45",
     "last": "23:45",
@@ -4114,14 +4493,14 @@
     "lon": -1.269954
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 45,
     "min_transfers": 0,
-    "direct": 40,
-    "count": 67,
+    "direct": 39,
+    "count": 68,
     "first": "00:01",
-    "last": "23:20",
+    "last": "22:53",
     "train_types": [
      "Great Western Railway",
      "CrossCountry",
@@ -4146,7 +4525,7 @@
     "lon": 0.12823
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 45,
     "min_transfers": 0,
@@ -4178,14 +4557,14 @@
     "lon": -2.3597221
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 73,
     "min_transfers": 0,
     "direct": 35,
-    "count": 36,
+    "count": 37,
     "first": "05:23",
-    "last": "23:32",
+    "last": "23:33",
     "train_types": [
      "Great Western Railway"
     ]
@@ -4208,18 +4587,18 @@
     "lon": -0.1375
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 49,
+    "fastest_min": 48,
     "min_transfers": 0,
-    "direct": 81,
-    "count": 82,
+    "direct": 109,
+    "count": 115,
     "first": "00:02",
-    "last": "23:46",
+    "last": "23:45",
     "train_types": [
      "Thameslink",
-     "Southern",
-     "Gatwick Express"
+     "Gatwick Express",
+     "Southern"
     ]
    }
   },
@@ -4240,14 +4619,14 @@
     "lon": -1.4702778
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 118,
     "min_transfers": 0,
-    "direct": 32,
-    "count": 73,
+    "direct": 31,
+    "count": 74,
     "first": "00:51",
-    "last": "23:35",
+    "last": "23:39",
     "train_types": [
      "East Midlands Railway",
      "LNER",
@@ -4255,9 +4634,10 @@
      "TransPennine Express",
      "CrossCountry",
      "Hull Trains",
+     "West Midlands Trains",
      "Grand Central",
      "Avanti West Coast",
-     "West Midlands Trains"
+     "Bus"
     ]
    }
   },
@@ -4278,14 +4658,14 @@
     "lon": -1.1491667
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 81,
     "min_transfers": 0,
     "direct": 51,
     "count": 54,
-    "first": "05:27",
-    "last": "23:35",
+    "first": "05:12",
+    "last": "23:39",
     "train_types": [
      "East Midlands Railway",
      "LNER"
@@ -4309,13 +4689,13 @@
     "lon": -2.91667
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 31,
     "min_transfers": 0,
-    "direct": 87,
-    "count": 87,
-    "first": "00:08",
+    "direct": 88,
+    "count": 88,
+    "first": "00:20",
     "last": "23:30",
     "train_types": [
      "TransPennine Express",
@@ -4341,13 +4721,13 @@
     "lon": -1.5436112
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 47,
     "min_transfers": 0,
-    "direct": 75,
-    "count": 75,
-    "first": "00:20",
+    "direct": 74,
+    "count": 74,
+    "first": "00:15",
     "last": "23:21",
     "train_types": [
      "TransPennine Express",
@@ -4372,12 +4752,12 @@
     "lon": -1.89823
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 88,
     "min_transfers": 0,
     "direct": 33,
-    "count": 37,
+    "count": 36,
     "first": "05:11",
     "last": "22:14",
     "train_types": [
@@ -4406,14 +4786,14 @@
     "lon": -1.09373
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 14,
     "min_transfers": 0,
     "direct": 90,
     "count": 90,
-    "first": "00:09",
-    "last": "23:31",
+    "first": "00:30",
+    "last": "23:54",
     "train_types": [
      "TransPennine Express",
      "Northern",
@@ -4439,14 +4819,14 @@
     "lon": -1.616046
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 49,
     "min_transfers": 0,
     "direct": 86,
     "count": 86,
     "first": "05:45",
-    "last": "23:24",
+    "last": "23:23",
     "train_types": [
      "LNER",
      "CrossCountry",
@@ -4471,14 +4851,14 @@
     "lon": -2.5975
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 68,
     "min_transfers": 0,
     "direct": 28,
-    "count": 33,
+    "count": 32,
     "first": "05:00",
-    "last": "22:22",
+    "last": "23:11",
     "train_types": [
      "CrossCountry",
      "Great Western Railway",
@@ -4503,26 +4883,26 @@
     "lat": 53.349724,
     "lon": -6.2602777
    },
-   "guide": null,
-   "date": "2026-12-08",
+   "guide": "dublin",
+   "date": "2026-12-15",
    "summary": {
     "fastest_min": 910,
-    "min_transfers": 3,
+    "min_transfers": 2,
     "direct": 0,
-    "count": 10,
+    "count": 7,
     "first": "07:42",
-    "last": "21:35",
+    "last": "18:10",
     "train_types": [
      "Ferry",
      "Avanti West Coast",
-     "Brittany Ferries",
      "SNCF TER",
-     "South Western Railway",
+     "Brittany Ferries",
      "SNCF TGV INOUI",
      "Eurostar",
-     "SNCF Car TER",
+     "South Western Railway",
      "Transport for Wales",
-     "Irish Rail InterCity",
+     "SNCF Car TER",
+     "Irish Ferries",
      "Great Western Railway"
     ]
    }
@@ -4544,94 +4924,25 @@
     "lon": -8.473056
    },
    "guide": null,
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "summary": {
-    "fastest_min": 1197,
-    "min_transfers": 4,
+    "fastest_min": 1320,
+    "min_transfers": 3,
     "direct": 0,
     "count": 5,
-    "first": "11:31",
-    "last": "21:35",
+    "first": "11:23",
+    "last": "18:10",
     "train_types": [
+     "Irish Rail InterCity",
      "Avanti West Coast",
      "Ferry",
-     "Irish Rail InterCity",
      "SNCF TGV INOUI",
      "Eurostar",
      "SNCF TER",
+     "Irish Ferries",
      "Brittany Ferries",
      "South Western Railway",
      "Transport for Wales"
-    ]
-   }
-  },
-  {
-   "slug": "madrid-plymouth",
-   "from": {
-    "name": "Madrid",
-    "id": "city:Q2807",
-    "country": "ES",
-    "lat": 40.416943,
-    "lon": -3.7033334
-   },
-   "to": {
-    "name": "Plymouth",
-    "id": "city:Q43382",
-    "country": "GB",
-    "lat": 50.371387,
-    "lon": -4.1422224
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 1513,
-    "min_transfers": 3,
-    "direct": 0,
-    "count": 6,
-    "first": "12:27",
-    "last": "20:30",
-    "train_types": [
-     "SNCF TGV INOUI",
-     "Eurostar",
-     "Great Western Railway",
-     "Renfe AVE",
-     "Ouigo España",
-     "Renfe Regional",
-     "SNCF TER"
-    ]
-   }
-  },
-  {
-   "slug": "bilbao-plymouth",
-   "from": {
-    "name": "Bilbao",
-    "id": "city:Q8692",
-    "country": "ES",
-    "lat": 43.263054,
-    "lon": -2.935
-   },
-   "to": {
-    "name": "Plymouth",
-    "id": "city:Q43382",
-    "country": "GB",
-    "lat": 50.371387,
-    "lon": -4.1422224
-   },
-   "guide": null,
-   "date": "2026-12-08",
-   "summary": {
-    "fastest_min": 1870,
-    "min_transfers": 3,
-    "direct": 0,
-    "count": 4,
-    "first": "06:53",
-    "last": "15:02",
-    "train_types": [
-     "Renfe Intercity",
-     "SNCF TGV INOUI",
-     "Eurostar",
-     "Great Western Railway",
-     "Renfe AVE"
     ]
    }
   }
@@ -4656,22 +4967,22 @@
     "summary": {
      "fastest_min": 205,
      "min_transfers": 0,
-     "direct": 11,
-     "count": 37,
-     "first": "06:20",
+     "direct": 10,
+     "count": 24,
+     "first": "06:22",
      "last": "22:34",
      "train_types": [
-      "SNCF TER",
-      "SNCB InterCity",
       "Eurostar",
       "NS Eurocity Direct",
-      "SNCF Train",
+      "SNCB InterCity",
+      "SNCF TER",
       "SNCB EuroCity",
-      "NS Intercity direct",
-      "Arriva RE18",
-      "NS Intercity",
+      "NS ICD18",
+      "SNCF Train",
       "SNCF Car TER",
-      "European Sleeper"
+      "European Sleeper",
+      "Arriva RE18",
+      "NS IC27"
      ]
     },
     "liaison": "paris-amsterdam",
@@ -4696,27 +5007,25 @@
      "fastest_min": 372,
      "min_transfers": 1,
      "direct": 0,
-     "count": 31,
+     "count": 18,
      "first": "06:38",
-     "last": "23:25",
+     "last": "17:00",
      "train_types": [
-      "SNCF TER",
-      "NS Eurocity Direct",
       "Eurostar",
       "SNCF TGV INOUI",
-      "SNCF Train",
+      "NS Eurocity Direct",
+      "SNCF TER",
       "SNCB InterCity",
-      "SNCF Intercités",
-      "NS Intercity",
       "Trenitalia Frecciarossa",
-      "Arriva RE18",
-      "European Sleeper",
+      "SNCF Intercités",
       "SNCF OUIGO",
-      "SNCB EuroCity",
-      "NS Intercity direct",
-      "DB EuroNight",
-      "SNCB Local",
-      "SNCF Car"
+      "European Sleeper",
+      "SNCF Train",
+      "Arriva RE18",
+      "NS IC27",
+      "ÖBB Nightjet",
+      "NS IC28",
+      "SNCB Local"
      ]
     },
     "liaison": null,
@@ -4738,32 +5047,28 @@
      "lon": 4.883333
     },
     "summary": {
-     "fastest_min": 459,
+     "fastest_min": 466,
      "min_transfers": 1,
      "direct": 0,
-     "count": 25,
-     "first": "05:14",
-     "last": "21:31",
+     "count": 19,
+     "first": "05:17",
+     "last": "21:32",
      "train_types": [
-      "Eurostar",
       "SNCF TGV INOUI",
+      "Eurostar",
       "NS Eurocity Direct",
-      "SNCF TER",
-      "NS Intercity",
-      "European Sleeper",
-      "SNCF Intercités",
       "SNCF OUIGO",
+      "SNCF TER",
+      "SNCF Train",
       "SNCB InterCity",
-      "Arriva RE18",
-      "DB EuroNight",
       "SNCF Intercités de nuit",
-      "ZOU! Intermétropole",
-      "Trenitalia Intercity",
-      "Trenitalia Eurocity",
-      "Renfe AVE",
-      "Trenitalia Frecciarossa",
-      "SNCB Local",
-      "SNCF Train"
+      "European Sleeper",
+      "Arriva RE18",
+      "NS IC27",
+      "ÖBB Nightjet",
+      "NS IC28",
+      "SNCF Intercités",
+      "SNCB Local"
      ]
     },
     "liaison": null,
@@ -4789,16 +5094,15 @@
     "summary": {
      "fastest_min": 81,
      "min_transfers": 0,
-     "direct": 16,
-     "count": 31,
-     "first": "06:32",
-     "last": "23:02",
+     "direct": 14,
+     "count": 27,
+     "first": "06:33",
+     "last": "22:52",
      "train_types": [
       "SNCF TGV INOUI",
       "SNCF TER",
-      "SNCF OUIGO Train Classique",
-      "SNCF OUIGO",
       "SNCF Intercités",
+      "SNCF OUIGO",
       "SNCF Car TER"
      ]
     },
@@ -4824,20 +5128,18 @@
      "lon": -0.5555556
     },
     "summary": {
-     "fastest_min": 219,
+     "fastest_min": 220,
      "min_transfers": 0,
      "direct": 6,
-     "count": 27,
+     "count": 21,
      "first": "06:30",
-     "last": "21:04",
+     "last": "20:04",
      "train_types": [
       "SNCF TGV INOUI",
       "SNCF TER",
       "SNCF Intercités",
       "SNCF OUIGO",
       "Trenitalia Frecciarossa",
-      "SNCF Car",
-      "SNCF OUIGO Train Classique",
       "SNCF Car TER"
      ]
     },
@@ -4863,21 +5165,21 @@
      "lon": -0.5555556
     },
     "summary": {
-     "fastest_min": 326,
+     "fastest_min": 327,
      "min_transfers": 1,
      "direct": 0,
-     "count": 23,
-     "first": "05:14",
-     "last": "21:31",
+     "count": 21,
+     "first": "05:17",
+     "last": "21:32",
      "train_types": [
       "SNCF TGV INOUI",
       "SNCF TER",
       "SNCF Intercités",
-      "SNCF Intercités de nuit",
       "SNCF OUIGO",
       "Trenitalia Frecciarossa",
-      "SNCF OUIGO Train Classique",
-      "SNCF Car TER"
+      "SNCF Car TER",
+      "SNCF Intercités de nuit",
+      "DB SNCF en coopération"
      ]
     },
     "liaison": null,
@@ -4904,19 +5206,20 @@
      "lon": 2.1769445
     },
     "summary": {
-     "fastest_min": 410,
+     "fastest_min": 413,
      "min_transfers": 0,
      "direct": 2,
-     "count": 9,
-     "first": "07:42",
-     "last": "22:20",
+     "count": 10,
+     "first": "06:28",
+     "last": "22:14",
      "train_types": [
       "SNCF TER",
       "Renfe Regional",
       "SNCF TGV INOUI",
       "SNCF Intercités",
       "Renfe AVE",
-      "SNCF Intercités de nuit"
+      "SNCF Intercités de nuit",
+      "Renfe Avant"
      ]
     },
     "liaison": "paris-barcelone",
@@ -4941,14 +5244,15 @@
      "fastest_min": 288,
      "min_transfers": 0,
      "direct": 1,
-     "count": 9,
+     "count": 10,
      "first": "06:20",
-     "last": "18:20",
+     "last": "14:35",
      "train_types": [
       "SNCF TER",
       "Renfe Regional",
       "SNCF TGV INOUI",
-      "Renfe AVE"
+      "Renfe AVE",
+      "Renfe Avant"
      ]
     },
     "liaison": null,
@@ -4973,15 +5277,18 @@
      "fastest_min": 272,
      "min_transfers": 0,
      "direct": 1,
-     "count": 10,
+     "count": 11,
      "first": "08:04",
-     "last": "19:51",
+     "last": "15:26",
      "train_types": [
       "SNCF TER",
       "Renfe Regional",
       "SNCF Intercités",
       "Renfe AVE",
-      "SNCF TGV INOUI"
+      "SNCF TGV INOUI",
+      "SNCF OUIGO",
+      "Renfe Avant",
+      "Trenitalia Frecciarossa"
      ]
     },
     "liaison": null,
@@ -5005,40 +5312,31 @@
      "lon": 13.383333
     },
     "summary": {
-     "fastest_min": 485,
+     "fastest_min": 459,
      "min_transfers": 0,
-     "direct": 1,
-     "count": 39,
-     "first": "06:41",
-     "last": "21:23",
+     "direct": 2,
+     "count": 28,
+     "first": "07:16",
+     "last": "20:25",
      "train_types": [
       "DB ICE",
       "DB SNCF en coopération",
       "SNCF TER",
-      "Eurostar",
-      "DB Regionalbahn",
-      "FlixTrain",
       "DB Intercity",
-      "ODEG Regional-Express",
-      "SNCF Train",
+      "Eurostar",
+      "FlixTrain",
+      "DB Regional-Express",
       "European Sleeper",
+      "DB EuroCity-Express",
+      "ODEG Regional-Express",
+      "metronom Regional-Express",
+      "DB Railjet",
+      "SNCF Train",
       "SNCB InterCity",
       "Arriva RE18",
       "National Express Regional-Express",
-      "DB Fernverkehr",
-      "ÖBB Nightjet",
       "SNCF TGV INOUI",
-      "DB EuroCity-Express",
-      "SNCB EuroCity",
-      "NS Intercity",
-      "eurobahn Regional-Express",
-      "Trenitalia Eurocity",
-      "vlexx Regional-Express",
-      "SNCF Tram-train",
-      "SÜWEX Regional-Express",
-      "metronom Regionalbahn",
-      "DB Regional-Express",
-      "DB EuroNight"
+      "ÖBB Nightjet"
      ]
     },
     "liaison": "paris-berlin",
@@ -5060,36 +5358,31 @@
      "lon": 13.383333
     },
     "summary": {
-     "fastest_min": 616,
+     "fastest_min": 614,
      "min_transfers": 1,
      "direct": 0,
-     "count": 39,
-     "first": "06:22",
-     "last": "23:25",
+     "count": 21,
+     "first": "06:04",
+     "last": "18:00",
      "train_types": [
       "DB ICE",
-      "SNCF TER",
       "SNCF TGV INOUI",
       "DB SNCF en coopération",
-      "DB EuroCity-Express",
-      "European Sleeper",
-      "SNCF Intercités",
-      "DB Fernverkehr",
-      "DB EuroNight",
+      "SNCF TER",
       "DB Intercity",
-      "ODEG Regional-Express",
-      "DB Regionalbahn",
+      "European Sleeper",
       "SNCF TGV Lyria",
-      "FlixTrain",
-      "Trenitalia Frecciarossa",
-      "DB Regional-Express",
-      "ÖBB Nightjet",
-      "metronom Regionalbahn",
-      "Eurostar",
-      "SÜWEX Regional-Express",
       "Trenitalia Eurocity",
+      "DB Railjet",
       "SNCF OUIGO",
-      "SNCF Train"
+      "ÖBB Nightjet",
+      "Eurostar",
+      "DB EuroCity-Express",
+      "DB Regional-Express",
+      "ODEG Regional-Express",
+      "metronom Regional-Express",
+      "FlixTrain",
+      "Trenitalia Frecciarossa"
      ]
     },
     "liaison": null,
@@ -5111,42 +5404,153 @@
      "lon": 13.383333
     },
     "summary": {
-     "fastest_min": 725,
+     "fastest_min": 703,
      "min_transfers": 1,
      "direct": 0,
-     "count": 37,
-     "first": "06:03",
-     "last": "21:31",
+     "count": 22,
+     "first": "05:17",
+     "last": "21:32",
      "train_types": [
       "DB ICE",
-      "SNCF TGV INOUI",
       "DB SNCF en coopération",
+      "SNCF TGV INOUI",
       "SNCF TER",
       "European Sleeper",
-      "SNCF Intercités",
-      "DB Fernverkehr",
-      "SNCF TGV Lyria",
-      "DB EuroNight",
-      "DB EuroCity-Express",
-      "SNCF Intercités de nuit",
-      "SNCF OUIGO",
-      "metronom Regionalbahn",
-      "FlixTrain",
       "Trenitalia Frecciarossa",
-      "Eurostar",
       "DB Intercity",
-      "ODEG Regional-Express",
+      "SNCF OUIGO",
+      "SNCF TGV Lyria",
+      "SNCF Intercités de nuit",
+      "Trenitalia Eurocity",
+      "Eurostar",
+      "ÖBB Nightjet",
+      "metronom Regional-Express",
+      "DB Railjet",
+      "FlixTrain",
       "ZOU! Intermétropole",
       "Trenitalia Intercity",
-      "Trenitalia Eurocity",
-      "SBB EuroCity",
-      "ÖBB Nightjet",
-      "DB Regionalbahn",
-      "SNCF Train"
+      "DB EuroCity-Express",
+      "DB Regional-Express",
+      "ODEG Regional-Express"
      ]
     },
     "liaison": null,
     "tgvmax": null
+   }
+  ],
+  "bordeaux": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Bordeaux",
+     "id": "city:Q1479",
+     "country": "FR",
+     "lat": 44.837776,
+     "lon": -0.57944447
+    },
+    "summary": {
+     "fastest_min": 127,
+     "min_transfers": 0,
+     "direct": 19,
+     "count": 28,
+     "first": "05:58",
+     "last": "22:52",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "SNCF Intercités de nuit",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "paris-bordeaux",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "station:8758100"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Bordeaux",
+     "id": "city:Q1479",
+     "country": "FR",
+     "lat": 44.837776,
+     "lon": -0.57944447
+    },
+    "summary": {
+     "fastest_min": 263,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 20,
+     "first": "06:20",
+     "last": "20:04",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Intercités",
+      "Trenitalia Frecciarossa",
+      "SNCF OUIGO",
+      "SNCF Intercités de nuit",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "lyon-bordeaux",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "station:8758100"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Bordeaux",
+     "id": "city:Q1479",
+     "country": "FR",
+     "lat": 44.837776,
+     "lon": -0.57944447
+    },
+    "summary": {
+     "fastest_min": 361,
+     "min_transfers": 0,
+     "direct": 5,
+     "count": 18,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "Trenitalia Frecciarossa",
+      "SNCF Intercités de nuit",
+      "SNCF TER",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "marseille-bordeaux",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "station:8758100"
+    }
    }
   ],
   "bruxelles": [
@@ -5168,16 +5572,16 @@
     "summary": {
      "fastest_min": 82,
      "min_transfers": 0,
-     "direct": 27,
-     "count": 39,
-     "first": "06:20",
+     "direct": 25,
+     "count": 34,
+     "first": "06:22",
      "last": "22:34",
      "train_types": [
       "Eurostar",
       "SNCF TER",
       "SNCB InterCity",
-      "SNCF Train",
       "SNCF TGV INOUI",
+      "SNCF Train",
       "European Sleeper",
       "SNCF Car TER"
      ]
@@ -5207,21 +5611,20 @@
      "fastest_min": 223,
      "min_transfers": 0,
      "direct": 6,
-     "count": 31,
-     "first": "05:50",
-     "last": "23:25",
+     "count": 21,
+     "first": "05:49",
+     "last": "19:00",
      "train_types": [
       "SNCF TGV INOUI",
       "Eurostar",
       "SNCF TER",
-      "SNCF Intercités",
       "SNCB InterCity",
-      "SNCF Train",
       "Trenitalia Frecciarossa",
+      "SNCF Intercités",
       "SNCF OUIGO",
       "European Sleeper",
-      "SNCB Local",
-      "SNCF Car"
+      "SNCF Train",
+      "SNCB Local"
      ]
     },
     "liaison": null,
@@ -5246,25 +5649,24 @@
      "lon": 4.3516665
     },
     "summary": {
-     "fastest_min": 324,
+     "fastest_min": 326,
      "min_transfers": 0,
      "direct": 4,
-     "count": 24,
-     "first": "05:14",
-     "last": "21:31",
+     "count": 19,
+     "first": "05:17",
+     "last": "21:32",
      "train_types": [
       "SNCF TGV INOUI",
       "Eurostar",
       "SNCF TER",
-      "SNCF Intercités",
+      "SNCF Train",
       "SNCF OUIGO",
-      "SNCB InterCity",
+      "SNCF Intercités de nuit",
       "European Sleeper",
       "Trenitalia Frecciarossa",
-      "SNCF Intercités de nuit",
-      "Renfe AVE",
+      "SNCF Intercités",
       "SNCB Local",
-      "SNCF Train"
+      "SNCB InterCity"
      ]
     },
     "liaison": null,
@@ -5272,6 +5674,417 @@
      "from": "city:TL4790",
      "to": "station:8814001"
     }
+   }
+  ],
+  "budapest": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Budapest",
+     "id": "city:Q1781",
+     "country": "HU",
+     "lat": 47.498333,
+     "lon": 19.040833
+    },
+    "summary": {
+     "fastest_min": 823,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 15,
+     "first": "07:53",
+     "last": "20:25",
+     "train_types": [
+      "DB SNCF en coopération",
+      "DB ICE",
+      "MÁV EuroCity",
+      "ÖBB Railjet Xpress",
+      "WESTbahn",
+      "MÁV EuroNight",
+      "ÖBB Nightjet",
+      "SNCF TER",
+      "DB Fernverkehr",
+      "ÖBB ICE",
+      "MÁV Személyvonat",
+      "NS Nightjet",
+      "MÁV Railjet Xpress",
+      "European Sleeper",
+      "DB Regional-Express",
+      "SNCF TGV INOUI",
+      "Bayerische Regionalbahn Regional-Express",
+      "MÁV Gyorsvonat",
+      "SNCF Train",
+      "NS Eurocity Direct",
+      "Go-Ahead Regional-Express",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "metronom Regional-Express",
+      "DB Railjet",
+      "RegioJet",
+      "PKP Intercity EuroCity"
+     ]
+    },
+    "liaison": "paris-budapest",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Budapest",
+     "id": "city:Q1781",
+     "country": "HU",
+     "lat": 47.498333,
+     "lon": 19.040833
+    },
+    "summary": {
+     "fastest_min": 1018,
+     "min_transfers": 3,
+     "direct": 0,
+     "count": 10,
+     "first": "06:04",
+     "last": "18:00",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "DB SNCF en coopération",
+      "DB ICE",
+      "ÖBB Railjet Xpress",
+      "MÁV EuroNight",
+      "WESTbahn",
+      "MÁV EuroCity",
+      "MÁV Személyvonat",
+      "SNCF TER",
+      "MÁV Railjet Xpress",
+      "ÖBB Nightjet",
+      "DB Fernverkehr",
+      "Trenitalia Eurocity",
+      "Trenitalia InterCityNotte",
+      "Trenitalia Euronight",
+      "ÖBB ICE",
+      "NS Nightjet",
+      "Go-Ahead Regional-Express",
+      "SNCF TGV Lyria"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Budapest",
+     "id": "city:Q1781",
+     "country": "HU",
+     "lat": 47.498333,
+     "lon": 19.040833
+    },
+    "summary": {
+     "fastest_min": 1125,
+     "min_transfers": 3,
+     "direct": 0,
+     "count": 11,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "DB ICE",
+      "DB SNCF en coopération",
+      "SNCF TGV INOUI",
+      "ÖBB Railjet Xpress",
+      "SNCF TER",
+      "MÁV Railjet Xpress",
+      "ZOU! Intermétropole",
+      "Trenitalia Euronight",
+      "MÁV EuroNight",
+      "ÖBB ICE",
+      "DB Fernverkehr",
+      "ÖBB Nightjet",
+      "MÁV EuroCity",
+      "SNCF Intercités de nuit",
+      "Trenitalia Intercity",
+      "MÁV Személyvonat",
+      "Trenitalia Regionale Veloce",
+      "Trenitalia Regionale",
+      "NS Nightjet",
+      "Trenitalia Frecciarossa",
+      "SNCF TGV Lyria",
+      "WESTbahn",
+      "Bayerische Regionalbahn Regional-Express",
+      "MÁV Gyorsvonat"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "copenhagen": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Copenhague",
+     "id": "city:Q1748",
+     "country": "DK",
+     "lat": 55.67611,
+     "lon": 12.568889
+    },
+    "summary": {
+     "fastest_min": 832,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 11,
+     "first": "07:36",
+     "last": "21:25",
+     "train_types": [
+      "DSB EuroCity-Express",
+      "Snälltåget",
+      "DB ICE",
+      "SNCF TER",
+      "DB EuroCity-Express",
+      "Eurostar",
+      "DB SNCF en coopération",
+      "DSB Railjet",
+      "SNCB InterCity",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "ÖBB Nightjet",
+      "European Sleeper",
+      "SNCF Train",
+      "FlixTrain",
+      "metronom Regional-Express",
+      "SNCF TGV INOUI"
+     ]
+    },
+    "liaison": "paris-copenhague",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Copenhague",
+     "id": "city:Q1748",
+     "country": "DK",
+     "lat": 55.67611,
+     "lon": 12.568889
+    },
+    "summary": {
+     "fastest_min": 1049,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 11,
+     "first": "07:02",
+     "last": "19:00",
+     "train_types": [
+      "DSB EuroCity-Express",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "Snälltåget",
+      "DB ICE",
+      "DB EuroCity-Express",
+      "ÖBB Nightjet",
+      "DB SNCF en coopération",
+      "European Sleeper",
+      "SNCF TGV Lyria",
+      "DB Regional-Express",
+      "SNCF OUIGO",
+      "DB Intercity",
+      "Bayerische Regionalbahn Regional-Express",
+      "SNCB InterCity",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "DSB Railjet"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Copenhague",
+     "id": "city:Q1748",
+     "country": "DK",
+     "lat": 55.67611,
+     "lon": 12.568889
+    },
+    "summary": {
+     "fastest_min": 1154,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 11,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "DSB EuroCity-Express",
+      "SNCF TGV INOUI",
+      "DB ICE",
+      "SNCF TER",
+      "DB SNCF en coopération",
+      "ÖBB Nightjet",
+      "Snälltåget",
+      "European Sleeper",
+      "DB EuroCity-Express",
+      "DSB Railjet",
+      "SNCF Intercités de nuit",
+      "ZOU! Intermétropole",
+      "Trenitalia Intercity",
+      "Trenitalia Eurocity",
+      "DB Intercity",
+      "Trenitalia Frecciarossa",
+      "SNCF TGV Lyria",
+      "SNCB InterCity",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "Eurostar"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "dublin": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Dublin",
+     "id": "city:Q1761",
+     "country": "IE",
+     "lat": 53.349724,
+     "lon": -6.2602777
+    },
+    "summary": {
+     "fastest_min": 688,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 9,
+     "first": "07:02",
+     "last": "21:02",
+     "train_types": [
+      "Ferry",
+      "Avanti West Coast",
+      "Eurostar",
+      "SNCF TER",
+      "Transport for Wales",
+      "Brittany Ferries",
+      "South Western Railway",
+      "Irish Ferries",
+      "Great Western Railway"
+     ]
+    },
+    "liaison": "paris-dublin",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Dublin",
+     "id": "city:Q1761",
+     "country": "IE",
+     "lat": 53.349724,
+     "lon": -6.2602777
+    },
+    "summary": {
+     "fastest_min": 911,
+     "min_transfers": 3,
+     "direct": 0,
+     "count": 5,
+     "first": "06:34",
+     "last": "17:34",
+     "train_types": [
+      "Avanti West Coast",
+      "Ferry",
+      "Eurostar",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "SNCF Intercités",
+      "Irish Ferries",
+      "Brittany Ferries",
+      "South Western Railway",
+      "Transport for Wales",
+      "SNCF OUIGO"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Dublin",
+     "id": "city:Q1761",
+     "country": "IE",
+     "lat": 53.349724,
+     "lon": -6.2602777
+    },
+    "summary": {
+     "fastest_min": 1005,
+     "min_transfers": 3,
+     "direct": 0,
+     "count": 4,
+     "first": "10:00",
+     "last": "21:32",
+     "train_types": [
+      "Eurostar",
+      "Avanti West Coast",
+      "Ferry",
+      "SNCF TGV INOUI",
+      "SNCF OUIGO",
+      "SNCF Intercités de nuit",
+      "Transport for Wales"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
    }
   ],
   "edinburgh": [
@@ -5291,24 +6104,22 @@
      "lon": -3.1891668
     },
     "summary": {
-     "fastest_min": 413,
+     "fastest_min": 420,
      "min_transfers": 1,
      "direct": 0,
-     "count": 23,
-     "first": "07:09",
-     "last": "21:09",
+     "count": 19,
+     "first": "07:02",
+     "last": "21:02",
      "train_types": [
-      "LNER",
       "Eurostar",
+      "LNER",
       "SNCF TER",
       "Brittany Ferries",
       "South Western Railway",
-      "Lumo",
       "Caledonian Sleeper",
       "ScotRail",
-      "Southern",
-      "Thameslink",
-      "West Midlands Trains",
+      "Lumo",
+      "Avanti West Coast",
       "TransPennine Express"
      ]
     },
@@ -5331,28 +6142,27 @@
      "lon": -3.1891668
     },
     "summary": {
-     "fastest_min": 628,
+     "fastest_min": 631,
      "min_transfers": 2,
      "direct": 0,
-     "count": 19,
+     "count": 15,
      "first": "06:34",
-     "last": "23:25",
+     "last": "17:34",
      "train_types": [
-      "LNER",
       "Eurostar",
+      "LNER",
       "SNCF TGV INOUI",
       "SNCF TER",
       "Brittany Ferries",
       "South Western Railway",
+      "Trenitalia Frecciarossa",
       "SNCF Intercités",
       "SNCF OUIGO",
-      "Lumo",
       "Caledonian Sleeper",
       "ScotRail",
-      "West Midlands Trains",
-      "TransPennine Express",
-      "Southern",
-      "Thameslink"
+      "Lumo",
+      "Avanti West Coast",
+      "TransPennine Express"
      ]
     },
     "liaison": null,
@@ -5374,34 +6184,34 @@
      "lon": -3.1891668
     },
     "summary": {
-     "fastest_min": 694,
+     "fastest_min": 696,
      "min_transfers": 2,
      "direct": 0,
-     "count": 15,
-     "first": "05:14",
-     "last": "21:31",
+     "count": 13,
+     "first": "06:03",
+     "last": "21:32",
      "train_types": [
       "Eurostar",
-      "SNCF TGV INOUI",
       "LNER",
-      "Lumo",
-      "SNCF OUIGO",
+      "SNCF TGV INOUI",
       "Caledonian Sleeper",
       "ScotRail",
       "SNCF TER",
       "Brittany Ferries",
       "South Western Railway",
+      "SNCF OUIGO",
       "Trenitalia Frecciarossa",
-      "West Midlands Trains",
+      "Avanti West Coast",
       "TransPennine Express",
-      "SNCF Intercités de nuit"
+      "SNCF Intercités de nuit",
+      "Lumo"
      ]
     },
     "liaison": null,
     "tgvmax": null
    }
   ],
-  "lisbonne": [
+  "krakow": [
    {
     "from": {
      "name": "Paris",
@@ -5411,31 +6221,54 @@
      "lon": 2.3522222
     },
     "to": {
-     "name": "Lisbonne",
-     "id": "city:Q597",
-     "country": "PT",
-     "lat": 38.708042,
-     "lon": -9.139016
+     "name": "Cracovie",
+     "id": "city:Q31487",
+     "country": "PL",
+     "lat": 50.06139,
+     "lon": 19.937222
     },
     "summary": {
-     "fastest_min": 1860,
-     "min_transfers": 4,
+     "fastest_min": 835,
+     "min_transfers": 1,
      "direct": 0,
-     "count": 5,
-     "first": "07:42",
-     "last": "14:42",
+     "count": 22,
+     "first": "07:16",
+     "last": "20:25",
      "train_types": [
+      "PKP Intercity EuroCity",
+      "DB ICE",
+      "PKP Intercity InterCity",
+      "DB SNCF en coopération",
+      "SNCF TER",
+      "DB Regional-Express",
+      "Eurostar",
+      "Koleje Dolnośląskie Osobowy",
+      "Koleje Dolnośląskie Przyspieszony",
+      "European Sleeper",
+      "PKP Intercity TLK",
+      "DB EuroCity",
+      "DB Intercity",
+      "ODEG HAFAS Regional-Express",
+      "PolRegio Osobowy",
+      "ÖBB ICE",
+      "SNCF Train",
+      "SNCB InterCity",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "FlixTrain",
+      "DB EuroCity-Express",
+      "ODEG Regional-Express",
+      "NEB Regionalbahn",
+      "PKP EuroCity",
+      "ŁKA Przyspieszony",
+      "metronom Regional-Express",
+      "DB Railjet",
+      "PKP Intercity Express InterCity Premium",
       "SNCF TGV INOUI",
-      "Renfe AVE",
-      "CP Intercidades",
-      "Renfe Intercity",
-      "CP Regional",
-      "Renfe Regional",
-      "Renfe Avlo",
-      "Renfe Avant"
+      "ÖBB Nightjet"
      ]
     },
-    "liaison": "paris-lisbonne",
+    "liaison": "paris-cracovie",
     "tgvmax": null
    },
    {
@@ -5447,27 +6280,45 @@
      "lon": 4.835
     },
     "to": {
-     "name": "Lisbonne",
-     "id": "city:Q597",
-     "country": "PT",
-     "lat": 38.708042,
-     "lon": -9.139016
+     "name": "Cracovie",
+     "id": "city:Q31487",
+     "country": "PL",
+     "lat": 50.06139,
+     "lon": 19.937222
     },
     "summary": {
-     "fastest_min": 1697,
-     "min_transfers": 4,
+     "fastest_min": 1202,
+     "min_transfers": 2,
      "direct": 0,
-     "count": 3,
-     "first": "06:40",
-     "last": "14:35",
+     "count": 15,
+     "first": "10:01",
+     "last": "18:00",
      "train_types": [
-      "Renfe AVE",
-      "Renfe Intercity",
-      "CP Intercidades",
+      "PKP Intercity EuroCity",
+      "DB ICE",
+      "DB SNCF en coopération",
+      "SNCF TER",
+      "PKP Intercity InterCity",
       "SNCF TGV INOUI",
-      "Renfe Avlo",
-      "Renfe Regional",
-      "CP Regional"
+      "Koleje Dolnośląskie Osobowy",
+      "Koleje Dolnośląskie Przyspieszony",
+      "DB Intercity",
+      "European Sleeper",
+      "Trenitalia Eurocity",
+      "DB EuroCity",
+      "SNCF TGV Lyria",
+      "DB Regional-Express",
+      "ÖBB ICE",
+      "metronom Regional-Express",
+      "DB Railjet",
+      "PKP Intercity TLK",
+      "PKP Intercity Express InterCity Premium",
+      "SNCF OUIGO",
+      "ODEG HAFAS Regional-Express",
+      "PolRegio Osobowy",
+      "Trenitalia Frecciarossa",
+      "Eurostar",
+      "ÖBB Nightjet"
      ]
     },
     "liaison": null,
@@ -5482,29 +6333,272 @@
      "lon": 5.376389
     },
     "to": {
-     "name": "Lisbonne",
-     "id": "city:Q597",
-     "country": "PT",
-     "lat": 38.708042,
-     "lon": -9.139016
+     "name": "Cracovie",
+     "id": "city:Q31487",
+     "country": "PL",
+     "lat": 50.06139,
+     "lon": 19.937222
     },
     "summary": {
-     "fastest_min": 1767,
-     "min_transfers": 3,
+     "fastest_min": 1310,
+     "min_transfers": 2,
      "direct": 0,
-     "count": 5,
-     "first": "08:04",
-     "last": "15:26",
+     "count": 14,
+     "first": "06:57",
+     "last": "21:32",
      "train_types": [
-      "Renfe AVE",
-      "CP Intercidades",
-      "Renfe Intercity",
-      "SNCF Intercités",
+      "PKP Intercity EuroCity",
+      "DB ICE",
+      "DB SNCF en coopération",
       "SNCF TGV INOUI",
-      "Renfe Avlo",
-      "Renfe Regional",
-      "CP Regional",
-      "Renfe Avant"
+      "PKP Intercity InterCity",
+      "SNCF TER",
+      "ZOU! Intermétropole",
+      "Trenitalia Frecciarossa",
+      "Trenitalia Intercity",
+      "DB Intercity",
+      "Trenitalia Euronight",
+      "DB Regional-Express",
+      "Koleje Dolnośląskie Osobowy",
+      "Koleje Dolnośląskie Przyspieszony",
+      "ÖBB ICE",
+      "Eurostar",
+      "ÖBB Nightjet",
+      "Trenitalia Eurocity",
+      "Trenitalia Regionale Veloce",
+      "Trenitalia Regionale",
+      "ODEG HAFAS Regional-Express",
+      "PolRegio Osobowy",
+      "DB EuroCity",
+      "SNCF TGV Lyria",
+      "SNCF Intercités de nuit",
+      "PKP EuroCity",
+      "PKP Intercity TLK"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "lille": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Lille",
+     "id": "city:Q648",
+     "country": "FR",
+     "lat": 50.631943,
+     "lon": 3.0575
+    },
+    "summary": {
+     "fastest_min": 62,
+     "min_transfers": 0,
+     "direct": 21,
+     "count": 36,
+     "first": "06:03",
+     "last": "22:34",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Train",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "paris-lille",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "city:TL4652"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Lille",
+     "id": "city:Q648",
+     "country": "FR",
+     "lat": 50.631943,
+     "lon": 3.0575
+    },
+    "summary": {
+     "fastest_min": 178,
+     "min_transfers": 0,
+     "direct": 8,
+     "count": 24,
+     "first": "05:49",
+     "last": "19:04",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "Trenitalia Frecciarossa",
+      "SNCF Car TER",
+      "SNCB Local",
+      "SNCB InterCity"
+     ]
+    },
+    "liaison": "lyon-lille",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "city:TL4652"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Lille",
+     "id": "city:Q648",
+     "country": "FR",
+     "lat": 50.631943,
+     "lon": 3.0575
+    },
+    "summary": {
+     "fastest_min": 274,
+     "min_transfers": 0,
+     "direct": 6,
+     "count": 23,
+     "first": "06:12",
+     "last": "21:32",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF OUIGO",
+      "SNCF Intercités",
+      "Trenitalia Frecciarossa",
+      "SNCF Intercités de nuit",
+      "DB SNCF en coopération",
+      "SNCB Local",
+      "SNCB InterCity",
+      "SNCF Train"
+     ]
+    },
+    "liaison": "marseille-lille",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "city:TL4652"
+    }
+   }
+  ],
+  "london": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Londres",
+     "id": "city:Q84",
+     "country": "GB",
+     "lat": 51.50722,
+     "lon": -0.1275
+    },
+    "summary": {
+     "fastest_min": 148,
+     "min_transfers": 0,
+     "direct": 15,
+     "count": 20,
+     "first": "07:02",
+     "last": "21:02",
+     "train_types": [
+      "Eurostar",
+      "SNCF TER",
+      "Brittany Ferries",
+      "South Western Railway",
+      "SNCF TGV INOUI"
+     ]
+    },
+    "liaison": "paris-londres",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Londres",
+     "id": "city:Q84",
+     "country": "GB",
+     "lat": 51.50722,
+     "lon": -0.1275
+    },
+    "summary": {
+     "fastest_min": 353,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 16,
+     "first": "06:34",
+     "last": "17:34",
+     "train_types": [
+      "Eurostar",
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "Brittany Ferries",
+      "South Western Railway",
+      "SNCF Intercités",
+      "Trenitalia Frecciarossa",
+      "SNCF OUIGO"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Londres",
+     "id": "city:Q84",
+     "country": "GB",
+     "lat": 51.50722,
+     "lon": -0.1275
+    },
+    "summary": {
+     "fastest_min": 417,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 14,
+     "first": "06:03",
+     "last": "21:32",
+     "train_types": [
+      "Eurostar",
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "Brittany Ferries",
+      "South Western Railway",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "Trenitalia Frecciarossa",
+      "SNCF Intercités de nuit"
      ]
     },
     "liaison": null,
@@ -5530,18 +6624,17 @@
     "summary": {
      "fastest_min": 113,
      "min_transfers": 0,
-     "direct": 34,
-     "count": 45,
+     "direct": 33,
+     "count": 41,
      "first": "05:42",
-     "last": "22:52",
+     "last": "21:00",
      "train_types": [
       "SNCF TGV INOUI",
       "SNCF TER",
       "Trenitalia Frecciarossa",
       "SNCF Intercités",
       "SNCF OUIGO",
-      "SNCF Car TER",
-      "SNCF Car"
+      "SNCF Intercités de nuit"
      ]
     },
     "liaison": "paris-lyon",
@@ -5566,17 +6659,19 @@
      "lon": 4.835
     },
     "summary": {
-     "fastest_min": 101,
+     "fastest_min": 100,
      "min_transfers": 0,
      "direct": 16,
-     "count": 29,
-     "first": "06:34",
-     "last": "20:49",
+     "count": 28,
+     "first": "06:18",
+     "last": "20:28",
      "train_types": [
       "SNCF TER",
       "SNCF TGV INOUI",
+      "SNCF OUIGO",
       "Trenitalia Frecciarossa",
-      "SNCF OUIGO"
+      "DB SNCF en coopération",
+      "SNCF Intercités"
      ]
     },
     "liaison": null,
@@ -5603,21 +6698,21 @@
      "lon": -3.7033334
     },
     "summary": {
-     "fastest_min": 635,
+     "fastest_min": 648,
      "min_transfers": 1,
      "direct": 0,
-     "count": 10,
-     "first": "07:42",
-     "last": "22:13",
+     "count": 8,
+     "first": "06:56",
+     "last": "22:14",
      "train_types": [
-      "SNCF TER",
       "Renfe AVE",
-      "Renfe Intercity",
+      "SNCF TER",
       "SNCF TGV INOUI",
-      "Brittany Ferries",
-      "SNCF Intercités",
       "Renfe Regional",
-      "SNCF Intercités de nuit"
+      "Brittany Ferries",
+      "Renfe Intercity",
+      "SNCF Intercités de nuit",
+      "Renfe Avant"
      ]
     },
     "liaison": "paris-madrid",
@@ -5642,16 +6737,15 @@
      "fastest_min": 549,
      "min_transfers": 1,
      "direct": 0,
-     "count": 8,
-     "first": "06:20",
-     "last": "18:20",
+     "count": 5,
+     "first": "06:39",
+     "last": "14:35",
      "train_types": [
+      "Renfe AVE",
+      "SNCF TGV INOUI",
       "SNCF TER",
       "Renfe Regional",
-      "Renfe Intercity",
-      "Renfe AVE Euromed",
-      "Renfe AVE",
-      "SNCF TGV INOUI"
+      "Renfe Avant"
      ]
     },
     "liaison": null,
@@ -5676,16 +6770,17 @@
      "fastest_min": 494,
      "min_transfers": 0,
      "direct": 1,
-     "count": 9,
+     "count": 8,
      "first": "08:04",
-     "last": "19:51",
+     "last": "13:25",
      "train_types": [
+      "Renfe AVE",
       "SNCF TER",
       "Renfe Regional",
-      "Renfe Intercity",
       "SNCF Intercités",
-      "Renfe AVE",
-      "Renfe AVE Euromed",
+      "SNCF OUIGO",
+      "Renfe Avant",
+      "Trenitalia Frecciarossa",
       "SNCF TGV INOUI"
      ]
     },
@@ -5710,16 +6805,16 @@
      "lon": 5.376389
     },
     "summary": {
-     "fastest_min": 183,
+     "fastest_min": 184,
      "min_transfers": 0,
      "direct": 21,
-     "count": 33,
-     "first": "05:42",
-     "last": "22:20",
+     "count": 31,
+     "first": "06:04",
+     "last": "22:14",
      "train_types": [
       "SNCF TGV INOUI",
-      "SNCF TER",
       "SNCF Intercités",
+      "SNCF TER",
       "SNCF OUIGO",
       "Trenitalia Frecciarossa",
       "SNCF Intercités de nuit"
@@ -5749,16 +6844,16 @@
     "summary": {
      "fastest_min": 99,
      "min_transfers": 0,
-     "direct": 16,
-     "count": 27,
-     "first": "06:28",
-     "last": "23:34",
+     "direct": 17,
+     "count": 28,
+     "first": "05:45",
+     "last": "22:06",
      "train_types": [
       "SNCF TER",
       "SNCF TGV INOUI",
       "SNCF OUIGO",
-      "Renfe AVE",
-      "DB SNCF en coopération"
+      "DB SNCF en coopération",
+      "Trenitalia Frecciarossa"
      ]
     },
     "liaison": "lyon-marseille",
@@ -5785,25 +6880,24 @@
      "lon": 9.19
     },
     "summary": {
-     "fastest_min": 402,
+     "fastest_min": 401,
      "min_transfers": 0,
      "direct": 5,
-     "count": 24,
-     "first": "06:30",
-     "last": "20:57",
+     "count": 14,
+     "first": "06:41",
+     "last": "21:25",
      "train_types": [
-      "Trenitalia Eurocity",
       "SNCF TER",
+      "Trenitalia Eurocity",
       "SNCF TGV INOUI",
       "Trenitalia Frecciarossa",
       "SNCF TGV Lyria",
       "SNCF Intercités de nuit",
       "Trenitalia Intercity",
-      "SBB ICE",
-      "SNCF Intercités",
-      "SBB",
-      "SBB Regionalzug",
-      "DB ICE",
+      "Italo Train",
+      "DB SNCF en coopération",
+      "SNCF Train",
+      "European Sleeper",
       "Trenitalia Regionale Veloce"
      ]
     },
@@ -5826,20 +6920,20 @@
      "lon": 9.19
     },
     "summary": {
-     "fastest_min": 284,
+     "fastest_min": 280,
      "min_transfers": 0,
      "direct": 2,
-     "count": 11,
-     "first": "08:32",
-     "last": "23:25",
+     "count": 9,
+     "first": "07:50",
+     "last": "17:23",
      "train_types": [
       "SNCF TER",
+      "SNCF TGV INOUI",
       "Trenitalia Eurocity",
       "Trenitalia Frecciarossa",
-      "SNCF TGV INOUI",
-      "SNCF Car TER",
-      "SBB",
-      "SBB Regionalzug"
+      "Italo Train",
+      "SNCF OUIGO",
+      "SNCF TGV Lyria"
      ]
     },
     "liaison": "lyon-milan",
@@ -5861,29 +6955,630 @@
      "lon": 9.19
     },
     "summary": {
-     "fastest_min": 415,
+     "fastest_min": 419,
      "min_transfers": 1,
      "direct": 0,
-     "count": 22,
-     "first": "06:57",
-     "last": "20:14",
+     "count": 14,
+     "first": "06:35",
+     "last": "15:12",
      "train_types": [
       "SNCF TER",
       "ZOU! Intermétropole",
       "Trenitalia Intercity",
       "SNCF TGV INOUI",
       "Trenitalia Regionale Veloce",
-      "Trenitalia Eurocity",
       "Trenitalia Frecciarossa",
-      "Trenitalia Regionale",
-      "SNCF OUIGO",
-      "Trenitalia Frecciabianca",
+      "DB SNCF en coopération",
       "Italo Train",
-      "SNCF Car TER"
+      "Trenitalia Frecciabianca"
      ]
     },
     "liaison": null,
     "tgvmax": null
+   }
+  ],
+  "montpellier": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Montpellier",
+     "id": "city:Q6441",
+     "country": "FR",
+     "lat": 43.61092,
+     "lon": 3.8772306
+    },
+    "summary": {
+     "fastest_min": 193,
+     "min_transfers": 0,
+     "direct": 8,
+     "count": 23,
+     "first": "06:28",
+     "last": "22:14",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF Intercités",
+      "SNCF TER",
+      "SNCF OUIGO",
+      "SNCF Intercités de nuit",
+      "Trenitalia Frecciarossa"
+     ]
+    },
+    "liaison": "paris-montpellier",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "city:TL22598"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Montpellier",
+     "id": "city:Q6441",
+     "country": "FR",
+     "lat": 43.61092,
+     "lon": 3.8772306
+    },
+    "summary": {
+     "fastest_min": 99,
+     "min_transfers": 0,
+     "direct": 9,
+     "count": 21,
+     "first": "06:20",
+     "last": "20:10",
+     "train_types": [
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "SNCF OUIGO",
+      "Renfe AVE"
+     ]
+    },
+    "liaison": "lyon-montpellier",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "city:TL22598"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Montpellier",
+     "id": "city:Q6441",
+     "country": "FR",
+     "lat": 43.61092,
+     "lon": 3.8772306
+    },
+    "summary": {
+     "fastest_min": 85,
+     "min_transfers": 0,
+     "direct": 13,
+     "count": 23,
+     "first": "05:17",
+     "last": "20:28",
+     "train_types": [
+      "SNCF TER",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "SNCF TGV INOUI",
+      "Renfe AVE",
+      "Trenitalia Frecciarossa"
+     ]
+    },
+    "liaison": "marseille-montpellier",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "city:TL22598"
+    }
+   }
+  ],
+  "munich": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Munich",
+     "id": "city:Q1726",
+     "country": "DE",
+     "lat": 48.1375,
+     "lon": 11.575
+    },
+    "summary": {
+     "fastest_min": 327,
+     "min_transfers": 0,
+     "direct": 1,
+     "count": 24,
+     "first": "07:16",
+     "last": "20:25",
+     "train_types": [
+      "DB ICE",
+      "DB SNCF en coopération",
+      "SNCF TER",
+      "DB Regional-Express",
+      "DB Intercity",
+      "SNCF Train",
+      "ÖBB Nightjet",
+      "Arverio Regional-Express",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "Go-Ahead Regional-Express",
+      "MÁV EuroNight",
+      "NS Eurocity Direct",
+      "WESTbahn",
+      "SNCB InterCity",
+      "SNCF TGV INOUI",
+      "European Sleeper",
+      "Arverio Metropolexpress"
+     ]
+    },
+    "liaison": "paris-munich",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Munich",
+     "id": "city:Q1726",
+     "country": "DE",
+     "lat": 48.1375,
+     "lon": 11.575
+    },
+    "summary": {
+     "fastest_min": 488,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 21,
+     "first": "06:04",
+     "last": "18:00",
+     "train_types": [
+      "DB SNCF en coopération",
+      "DB ICE",
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "DB Regional-Express",
+      "ÖBB Nightjet",
+      "Go-Ahead Regional-Express",
+      "Arverio Regional-Express",
+      "SÜWEX Regional-Express",
+      "Trenitalia Eurocity",
+      "Trenitalia InterCityNotte",
+      "Trenitalia Euronight",
+      "SNCF Intercités",
+      "DB EuroCity-Express",
+      "DB Intercity",
+      "MÁV EuroNight",
+      "DB Railjet",
+      "SNCF OUIGO",
+      "WESTbahn",
+      "SNCF TGV Lyria"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Munich",
+     "id": "city:Q1726",
+     "country": "DE",
+     "lat": 48.1375,
+     "lon": 11.575
+    },
+    "summary": {
+     "fastest_min": 577,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 17,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "DB ICE",
+      "DB SNCF en coopération",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "ZOU! Intermétropole",
+      "Trenitalia Euronight",
+      "Trenitalia Frecciarossa",
+      "Trenitalia Intercity",
+      "DB Railjet",
+      "Trenitalia Regionale Veloce",
+      "Trenitalia Regionale",
+      "ÖBB Nightjet",
+      "SNCF Intercités de nuit",
+      "SNCF OUIGO",
+      "SNCF TGV Lyria",
+      "DB Regional-Express",
+      "Trenitalia Eurocity",
+      "Go-Ahead Regional-Express",
+      "MÁV EuroNight"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "nantes": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Nantes",
+     "id": "city:Q12191",
+     "country": "FR",
+     "lat": 47.217224,
+     "lon": -1.5538889
+    },
+    "summary": {
+     "fastest_min": 121,
+     "min_transfers": 0,
+     "direct": 16,
+     "count": 29,
+     "first": "06:33",
+     "last": "22:52",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "paris-nantes",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "station:8748100"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Nantes",
+     "id": "city:Q12191",
+     "country": "FR",
+     "lat": 47.217224,
+     "lon": -1.5538889
+    },
+    "summary": {
+     "fastest_min": 260,
+     "min_transfers": 0,
+     "direct": 6,
+     "count": 21,
+     "first": "06:30",
+     "last": "20:04",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Intercités",
+      "Trenitalia Frecciarossa",
+      "SNCF OUIGO",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "lyon-nantes",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "station:8748100"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Nantes",
+     "id": "city:Q12191",
+     "country": "FR",
+     "lat": 47.217224,
+     "lon": -1.5538889
+    },
+    "summary": {
+     "fastest_min": 368,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 21,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "Trenitalia Frecciarossa",
+      "SNCF Intercités de nuit",
+      "DB SNCF en coopération",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "marseille-nantes",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "station:8748100"
+    }
+   }
+  ],
+  "naples": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Naples",
+     "id": "city:Q2634",
+     "country": "IT",
+     "lat": 40.835835,
+     "lon": 14.248611
+    },
+    "summary": {
+     "fastest_min": 703,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 18,
+     "first": "06:41",
+     "last": "21:25",
+     "train_types": [
+      "Trenitalia InterCityNotte",
+      "Trenitalia Eurocity",
+      "Trenitalia Frecciarossa",
+      "SNCF TER",
+      "SNCF TGV Lyria",
+      "Italo Train",
+      "Trenitalia Intercity",
+      "DB SNCF en coopération",
+      "Trenitalia Metropolitano",
+      "SNCF TGV INOUI",
+      "European Sleeper",
+      "ÖBB Nightjet",
+      "SNCF Intercités de nuit",
+      "Eurostar",
+      "SNCF Train",
+      "DB Railjet",
+      "DB ICE",
+      "MÁV EuroNight",
+      "Trenitalia Regionale Veloce"
+     ]
+    },
+    "liaison": "paris-naples",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Naples",
+     "id": "city:Q2634",
+     "country": "IT",
+     "lat": 40.835835,
+     "lon": 14.248611
+    },
+    "summary": {
+     "fastest_min": 582,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 8,
+     "first": "09:31",
+     "last": "11:40",
+     "train_types": [
+      "SNCF TER",
+      "Trenitalia InterCityNotte",
+      "Trenitalia Frecciarossa",
+      "Italo Train",
+      "SNCF TGV INOUI",
+      "Trenitalia Eurocity",
+      "ZOU! Intermétropole",
+      "Trenitalia Regionale Veloce",
+      "Trenitalia Metropolitano"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Naples",
+     "id": "city:Q2634",
+     "country": "IT",
+     "lat": 40.835835,
+     "lon": 14.248611
+    },
+    "summary": {
+     "fastest_min": 758,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 14,
+     "first": "05:57",
+     "last": "15:57",
+     "train_types": [
+      "SNCF TER",
+      "ZOU! Intermétropole",
+      "Trenitalia Intercity",
+      "Trenitalia Frecciarossa",
+      "Trenitalia Regionale Veloce",
+      "Italo Train",
+      "Trenitalia InterCityNotte",
+      "Trenitalia Regionale",
+      "SNCF TGV INOUI",
+      "Trenitalia Frecciabianca",
+      "DB SNCF en coopération",
+      "Trenitalia Metropolitano"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "nice": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Nice",
+     "id": "city:Q33959",
+     "country": "FR",
+     "lat": 43.701946,
+     "lon": 7.2683334
+    },
+    "summary": {
+     "fastest_min": 344,
+     "min_transfers": 0,
+     "direct": 7,
+     "count": 18,
+     "first": "06:08",
+     "last": "22:14",
+     "train_types": [
+      "ZOU! Intermétropole",
+      "SNCF TGV INOUI",
+      "SNCF OUIGO",
+      "SNCF Intercités de nuit",
+      "SNCF Intercités",
+      "SNCF TER",
+      "Trenitalia Frecciarossa"
+     ]
+    },
+    "liaison": "paris-nice",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "station:8775605"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Nice",
+     "id": "city:Q33959",
+     "country": "FR",
+     "lat": 43.701946,
+     "lon": 7.2683334
+    },
+    "summary": {
+     "fastest_min": 272,
+     "min_transfers": 0,
+     "direct": 2,
+     "count": 18,
+     "first": "05:45",
+     "last": "17:10",
+     "train_types": [
+      "ZOU! Intermétropole",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "SNCF OUIGO"
+     ]
+    },
+    "liaison": "lyon-nice",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "station:8775605"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Nice",
+     "id": "city:Q33959",
+     "country": "FR",
+     "lat": 43.701946,
+     "lon": 7.2683334
+    },
+    "summary": {
+     "fastest_min": 149,
+     "min_transfers": 0,
+     "direct": 20,
+     "count": 22,
+     "first": "05:57",
+     "last": "19:57",
+     "train_types": [
+      "ZOU! Intermétropole",
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF OUIGO"
+     ]
+    },
+    "liaison": "marseille-nice",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "station:8775605"
+    }
    }
   ],
   "palermo": [
@@ -5903,21 +7598,22 @@
      "lon": 13.361262
     },
     "summary": {
-     "fastest_min": 1515,
-     "min_transfers": 2,
+     "fastest_min": 1399,
+     "min_transfers": 1,
      "direct": 0,
-     "count": 8,
-     "first": "06:42",
-     "last": "15:25",
+     "count": 7,
+     "first": "06:41",
+     "last": "12:22",
      "train_types": [
       "Trenitalia InterCityNotte",
       "Trenitalia Eurocity",
-      "Trenitalia Frecciarossa",
       "SNCF TER",
+      "Trenitalia Intercity",
       "SNCF TGV INOUI",
       "SNCF TGV Lyria",
+      "Trenitalia Frecciarossa",
       "Italo Train",
-      "Trenitalia Intercity"
+      "DB SNCF en coopération"
      ]
     },
     "liaison": "paris-palerme",
@@ -5939,19 +7635,21 @@
      "lon": 13.361262
     },
     "summary": {
-     "fastest_min": 1481,
+     "fastest_min": 1351,
      "min_transfers": 2,
      "direct": 0,
      "count": 5,
-     "first": "08:32",
-     "last": "17:23",
+     "first": "09:31",
+     "last": "11:40",
      "train_types": [
       "Trenitalia InterCityNotte",
-      "Trenitalia Frecciarossa",
       "SNCF TER",
+      "SNCF TGV INOUI",
       "Italo Train",
       "Trenitalia Eurocity",
-      "SNCF TGV INOUI",
+      "Trenitalia Frecciarossa",
+      "ZOU! Intermétropole",
+      "Trenitalia Regionale Veloce",
       "Trenitalia Intercity"
      ]
     },
@@ -5974,22 +7672,23 @@
      "lon": 13.361262
     },
     "summary": {
-     "fastest_min": 1498,
+     "fastest_min": 1492,
      "min_transfers": 3,
      "direct": 0,
-     "count": 9,
-     "first": "06:57",
-     "last": "16:57",
+     "count": 8,
+     "first": "06:35",
+     "last": "14:57",
      "train_types": [
-      "Trenitalia Intercity",
-      "ZOU! Intermétropole",
-      "SNCF TER",
       "Trenitalia InterCityNotte",
-      "Trenitalia Regionale",
+      "SNCF TER",
+      "ZOU! Intermétropole",
+      "Trenitalia Intercity",
+      "SNCF TGV INOUI",
       "Trenitalia Frecciarossa",
-      "Italo Train",
+      "Trenitalia Regionale",
       "Trenitalia Regionale Veloce",
-      "SNCF TGV INOUI"
+      "DB SNCF en coopération",
+      "Italo Train"
      ]
     },
     "liaison": null,
@@ -6015,17 +7714,17 @@
     "summary": {
      "fastest_min": 114,
      "min_transfers": 0,
-     "direct": 36,
-     "count": 48,
+     "direct": 34,
+     "count": 41,
      "first": "06:04",
-     "last": "23:25",
+     "last": "21:04",
      "train_types": [
       "SNCF TGV INOUI",
       "SNCF TER",
       "Trenitalia Frecciarossa",
       "SNCF Intercités",
       "SNCF OUIGO",
-      "SNCF Car"
+      "SNCF Intercités de nuit"
      ]
     },
     "liaison": null,
@@ -6050,19 +7749,18 @@
      "lon": 2.3522222
     },
     "summary": {
-     "fastest_min": 183,
+     "fastest_min": 184,
      "min_transfers": 0,
      "direct": 19,
-     "count": 30,
-     "first": "05:14",
-     "last": "21:31",
+     "count": 31,
+     "first": "05:17",
+     "last": "21:32",
      "train_types": [
       "SNCF TGV INOUI",
-      "SNCF OUIGO",
       "SNCF TER",
+      "SNCF OUIGO",
       "Trenitalia Frecciarossa",
       "SNCF Intercités",
-      "Renfe AVE",
       "SNCF Intercités de nuit"
      ]
     },
@@ -6071,114 +7769,6 @@
      "from": "city:TL4790",
      "to": "city:TL4916"
     }
-   }
-  ],
-  "porto": [
-   {
-    "from": {
-     "name": "Paris",
-     "id": "city:Q90",
-     "country": "FR",
-     "lat": 48.856667,
-     "lon": 2.3522222
-    },
-    "to": {
-     "name": "Porto",
-     "id": "city:Q36433",
-     "country": "PT",
-     "lat": 41.15,
-     "lon": -8.610833
-    },
-    "summary": {
-     "fastest_min": 1662,
-     "min_transfers": 3,
-     "direct": 0,
-     "count": 3,
-     "first": "07:42",
-     "last": "14:42",
-     "train_types": [
-      "SNCF TGV INOUI",
-      "Renfe AVE",
-      "Renfe Intercity",
-      "Renfe Avlo",
-      "Renfe Regional",
-      "CP Regional",
-      "CP Intercidades"
-     ]
-    },
-    "liaison": "paris-porto",
-    "tgvmax": null
-   },
-   {
-    "from": {
-     "name": "Lyon",
-     "id": "city:Q456",
-     "country": "FR",
-     "lat": 45.7675,
-     "lon": 4.835
-    },
-    "to": {
-     "name": "Porto",
-     "id": "city:Q36433",
-     "country": "PT",
-     "lat": 41.15,
-     "lon": -8.610833
-    },
-    "summary": {
-     "fastest_min": 1638,
-     "min_transfers": 3,
-     "direct": 0,
-     "count": 4,
-     "first": "06:40",
-     "last": "14:35",
-     "train_types": [
-      "Renfe AVE",
-      "Renfe Intercity",
-      "SNCF TGV INOUI",
-      "Renfe Avlo",
-      "Renfe Regional",
-      "CP Regional",
-      "CP Intercidades"
-     ]
-    },
-    "liaison": null,
-    "tgvmax": null
-   },
-   {
-    "from": {
-     "name": "Marseille",
-     "id": "city:Q23482",
-     "country": "FR",
-     "lat": 43.296665,
-     "lon": 5.376389
-    },
-    "to": {
-     "name": "Porto",
-     "id": "city:Q36433",
-     "country": "PT",
-     "lat": 41.15,
-     "lon": -8.610833
-    },
-    "summary": {
-     "fastest_min": 1559,
-     "min_transfers": 2,
-     "direct": 0,
-     "count": 4,
-     "first": "08:04",
-     "last": "15:26",
-     "train_types": [
-      "Renfe AVE",
-      "Renfe Intercity",
-      "SNCF Intercités",
-      "Renfe Avlo",
-      "SNCF TGV INOUI",
-      "Renfe Regional",
-      "CP Regional",
-      "CP Intercidades"
-     ]
-    },
-    "liaison": null,
-    "tgvmax": null
    }
   ],
   "prague": [
@@ -6198,38 +7788,33 @@
      "lon": 14.421389
     },
     "summary": {
-     "fastest_min": 666,
+     "fastest_min": 664,
      "min_transfers": 1,
      "direct": 0,
-     "count": 26,
-     "first": "06:41",
-     "last": "21:23",
+     "count": 17,
+     "first": "07:16",
+     "last": "20:25",
      "train_types": [
-      "DB Fernverkehr",
       "DB SNCF en coopération",
       "DB ICE",
-      "SNCF TER",
+      "DB Railjet",
+      "DB Regional-Express",
+      "ČD InterCity",
       "DB Intercity",
       "ÖBB Nightjet",
-      "ČD Railjet",
-      "DB Regional-Express",
+      "SNCF TER",
+      "agilis Regionalbahn",
+      "DB EuroCity",
+      "ČD Rychlík",
       "European Sleeper",
-      "ČD InterCity",
-      "FlixTrain",
-      "Eurostar",
       "SNCF TGV INOUI",
-      "DB EuroNight",
-      "alex Regional-Express",
-      "metronom Regionalbahn",
-      "DB EuroCity-Express",
+      "DSB Railjet",
+      "metronom Regional-Express",
       "SNCF Train",
       "SNCB InterCity",
       "Arriva RE18",
       "National Express Regional-Express",
-      "Go-Ahead Regional-Express",
-      "agilis Regionalbahn",
-      "SNCF Tram-train",
-      "SÜWEX Regional-Express"
+      "FlixTrain"
      ]
     },
     "liaison": "paris-prague",
@@ -6251,39 +7836,32 @@
      "lon": 14.421389
     },
     "summary": {
-     "fastest_min": 800,
+     "fastest_min": 849,
      "min_transfers": 2,
      "direct": 0,
-     "count": 26,
-     "first": "06:22",
-     "last": "21:04",
+     "count": 17,
+     "first": "06:04",
+     "last": "18:00",
      "train_types": [
-      "SNCF TER",
       "SNCF TGV INOUI",
-      "DB ICE",
-      "DB Fernverkehr",
       "DB SNCF en coopération",
-      "DB EuroNight",
+      "DB ICE",
+      "DB Railjet",
       "ÖBB Nightjet",
-      "DB Intercity",
+      "SNCF TER",
       "DB Regional-Express",
-      "alex Regional-Express",
-      "DB EuroCity-Express",
-      "ČD Railjet",
-      "SNCF TGV Lyria",
-      "Trenitalia Frecciarossa",
       "ČD InterCity",
-      "Go-Ahead Regional-Express",
-      "Trenitalia Eurocity",
-      "European Sleeper",
-      "SNCF Intercités",
+      "DB EuroCity",
+      "ČD Rychlík",
+      "SNCF TGV Lyria",
+      "DB Intercity",
       "agilis Regionalbahn",
-      "WESTbahn",
-      "metronom Regionalbahn",
-      "SBB",
-      "SBB EuroCity",
-      "Trenitalia Regionale Veloce",
-      "ÖBB Railjet Xpress"
+      "European Sleeper",
+      "DSB Railjet",
+      "Trenitalia Eurocity",
+      "metronom Regional-Express",
+      "SNCF OUIGO",
+      "alex Regional-Express"
      ]
     },
     "liaison": null,
@@ -6305,48 +7883,148 @@
      "lon": 14.421389
     },
     "summary": {
-     "fastest_min": 909,
+     "fastest_min": 954,
      "min_transfers": 2,
      "direct": 0,
-     "count": 26,
-     "first": "06:03",
-     "last": "21:31",
+     "count": 17,
+     "first": "05:17",
+     "last": "21:32",
      "train_types": [
       "SNCF TGV INOUI",
-      "SNCF TER",
-      "DB ICE",
-      "DB Fernverkehr",
       "DB SNCF en coopération",
-      "DB EuroNight",
+      "DB ICE",
+      "DB Railjet",
       "ÖBB Nightjet",
-      "DB Regional-Express",
-      "ZOU! Intermétropole",
       "DB Intercity",
-      "ČD Railjet",
+      "SNCF TER",
+      "DB Regional-Express",
       "ČD InterCity",
+      "SNCF TGV Lyria",
+      "European Sleeper",
+      "DB EuroCity",
+      "ČD Rychlík",
+      "agilis Regionalbahn",
+      "Trenitalia Frecciarossa",
+      "SNCF Intercités de nuit",
+      "metronom Regional-Express",
+      "ZOU! Intermétropole",
       "Trenitalia Intercity",
       "Trenitalia Eurocity",
-      "SBB EuroCity",
-      "SNCF Intercités",
-      "European Sleeper",
-      "alex Regional-Express",
-      "SNCF TGV Lyria",
-      "SNCF Intercités de nuit",
-      "Go-Ahead Regional-Express",
-      "agilis Regionalbahn",
-      "metronom Regionalbahn",
-      "DB EuroCity-Express",
-      "SNCF OUIGO",
-      "Trenitalia Regionale Veloce",
-      "Trenitalia Regionale",
-      "Trenitalia Euronight",
-      "ÖBB Railjet Xpress",
-      "Eurostar",
-      "National Express Regional-Express"
+      "alex Regional-Express"
      ]
     },
     "liaison": null,
     "tgvmax": null
+   }
+  ],
+  "rennes": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Rennes",
+     "id": "city:Q647",
+     "country": "FR",
+     "lat": 48.114166,
+     "lon": -1.6808333
+    },
+    "summary": {
+     "fastest_min": 85,
+     "min_transfers": 0,
+     "direct": 19,
+     "count": 28,
+     "first": "06:35",
+     "last": "21:15",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "SNCF OUIGO",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "paris-rennes",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "station:8747100"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Rennes",
+     "id": "city:Q647",
+     "country": "FR",
+     "lat": 48.114166,
+     "lon": -1.6808333
+    },
+    "summary": {
+     "fastest_min": 229,
+     "min_transfers": 0,
+     "direct": 3,
+     "count": 16,
+     "first": "06:30",
+     "last": "18:04",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF Intercités",
+      "SNCF TER",
+      "SNCF OUIGO",
+      "Trenitalia Frecciarossa"
+     ]
+    },
+    "liaison": "lyon-rennes",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "station:8747100"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Rennes",
+     "id": "city:Q647",
+     "country": "FR",
+     "lat": 48.114166,
+     "lon": -1.6808333
+    },
+    "summary": {
+     "fastest_min": 339,
+     "min_transfers": 0,
+     "direct": 1,
+     "count": 17,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF OUIGO",
+      "SNCF TER",
+      "SNCF Intercités",
+      "Trenitalia Frecciarossa",
+      "SNCF Intercités de nuit"
+     ]
+    },
+    "liaison": "marseille-rennes",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "station:8747100"
+    }
    }
   ],
   "rome": [
@@ -6366,24 +8044,31 @@
      "lon": 12.482778
     },
     "summary": {
-     "fastest_min": 639,
+     "fastest_min": 614,
      "min_transfers": 1,
      "direct": 0,
-     "count": 19,
-     "first": "06:30",
-     "last": "20:57",
+     "count": 17,
+     "first": "06:41",
+     "last": "21:25",
      "train_types": [
-      "Trenitalia Eurocity",
-      "SNCF TER",
-      "Italo Train",
       "Trenitalia Frecciarossa",
-      "SNCF TGV INOUI",
+      "SNCF TER",
+      "Trenitalia Eurocity",
       "Trenitalia InterCityNotte",
-      "SNCF TGV Lyria",
+      "DB SNCF en coopération",
+      "ÖBB Nightjet",
+      "Italo Train",
       "Trenitalia Intercity",
-      "Trenitalia Regionale Veloce",
-      "SNCF Intercités de nuit",
+      "SNCF TGV INOUI",
+      "SNCF TGV Lyria",
+      "European Sleeper",
+      "DB Railjet",
       "DB ICE",
+      "MÁV EuroNight",
+      "SNCF Intercités de nuit",
+      "Trenitalia Regionale Veloce",
+      "Eurostar",
+      "SNCF Train",
       "Trenitalia Regionale"
      ]
     },
@@ -6406,21 +8091,22 @@
      "lon": 12.482778
     },
     "summary": {
-     "fastest_min": 538,
+     "fastest_min": 493,
      "min_transfers": 1,
      "direct": 0,
-     "count": 9,
-     "first": "08:32",
-     "last": "20:38",
+     "count": 7,
+     "first": "07:50",
+     "last": "11:40",
      "train_types": [
       "SNCF TER",
-      "Trenitalia Eurocity",
-      "Trenitalia Frecciarossa",
+      "SNCF TGV INOUI",
       "Italo Train",
+      "Trenitalia Eurocity",
       "Trenitalia InterCityNotte",
-      "Trenitalia Intercity",
-      "Trenitalia Regionale Veloce",
-      "SNCF TGV INOUI"
+      "Trenitalia Frecciarossa",
+      "Trenitalia Regionale",
+      "ZOU! Intermétropole",
+      "Trenitalia Regionale Veloce"
      ]
     },
     "liaison": null,
@@ -6442,26 +8128,24 @@
      "lon": 12.482778
     },
     "summary": {
-     "fastest_min": 688,
+     "fastest_min": 669,
      "min_transfers": 2,
      "direct": 0,
-     "count": 20,
-     "first": "06:57",
-     "last": "20:14",
+     "count": 12,
+     "first": "05:57",
+     "last": "15:57",
      "train_types": [
       "SNCF TER",
       "ZOU! Intermétropole",
       "Trenitalia Intercity",
-      "SNCF TGV INOUI",
-      "Trenitalia Frecciarossa",
-      "Italo Train",
       "Trenitalia Regionale Veloce",
+      "Trenitalia Frecciarossa",
       "Trenitalia Regionale",
-      "Trenitalia Eurocity",
+      "Italo Train",
+      "SNCF TGV INOUI",
       "Trenitalia InterCityNotte",
-      "SNCF Car TER",
-      "SNCF OUIGO",
-      "Trenitalia Frecciargento"
+      "Trenitalia Frecciabianca",
+      "DB SNCF en coopération"
      ]
     },
     "liaison": null,
@@ -6485,19 +8169,17 @@
      "lon": -5.995
     },
     "summary": {
-     "fastest_min": 810,
+     "fastest_min": 823,
      "min_transfers": 1,
      "direct": 0,
-     "count": 7,
-     "first": "07:42",
-     "last": "22:13",
+     "count": 4,
+     "first": "06:56",
+     "last": "22:14",
      "train_types": [
       "Renfe AVE",
       "SNCF TGV INOUI",
       "SNCF Intercités de nuit",
       "Renfe Avlo",
-      "Ouigo España",
-      "Renfe Intercity",
       "SNCF TER"
      ]
     },
@@ -6520,20 +8202,16 @@
      "lon": -5.995
     },
     "summary": {
-     "fastest_min": 786,
-     "min_transfers": 1,
+     "fastest_min": 753,
+     "min_transfers": 2,
      "direct": 0,
-     "count": 6,
-     "first": "06:40",
-     "last": "14:35",
+     "count": 3,
+     "first": "06:39",
+     "last": "08:06",
      "train_types": [
-      "Renfe AVE",
       "SNCF TGV INOUI",
-      "Renfe Avlo",
-      "SNCF TER",
-      "Renfe Regional",
-      "Renfe Intercity",
-      "Ouigo España"
+      "Renfe AVE",
+      "Renfe Avlo"
      ]
     },
     "liaison": null,
@@ -6555,22 +8233,635 @@
      "lon": -5.995
     },
     "summary": {
-     "fastest_min": 707,
+     "fastest_min": 713,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 3,
+     "first": "08:04",
+     "last": "08:22",
+     "train_types": [
+      "Renfe AVE",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "Renfe Avlo"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "strasbourg": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Strasbourg",
+     "id": "city:Q6602",
+     "country": "FR",
+     "lat": 48.573334,
+     "lon": 7.752222
+    },
+    "summary": {
+     "fastest_min": 104,
+     "min_transfers": 0,
+     "direct": 19,
+     "count": 27,
+     "first": "06:40",
+     "last": "22:12",
+     "train_types": [
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "DB SNCF en coopération",
+      "SNCF OUIGO",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "paris-strasbourg",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "station:8721202"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Strasbourg",
+     "id": "city:Q6602",
+     "country": "FR",
+     "lat": 48.573334,
+     "lon": 7.752222
+    },
+    "summary": {
+     "fastest_min": 222,
+     "min_transfers": 0,
+     "direct": 5,
+     "count": 26,
+     "first": "05:49",
+     "last": "18:18",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "DB SNCF en coopération",
+      "SNCF Intercités",
+      "SNCF OUIGO"
+     ]
+    },
+    "liaison": "lyon-strasbourg",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "station:8721202"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Strasbourg",
+     "id": "city:Q6602",
+     "country": "FR",
+     "lat": 48.573334,
+     "lon": 7.752222
+    },
+    "summary": {
+     "fastest_min": 330,
+     "min_transfers": 0,
+     "direct": 3,
+     "count": 22,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF TER",
+      "DB SNCF en coopération",
+      "Trenitalia Frecciarossa",
+      "SNCF OUIGO",
+      "SNCF Intercités",
+      "SNCF Intercités de nuit"
+     ]
+    },
+    "liaison": "marseille-strasbourg",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "station:8721202"
+    }
+   }
+  ],
+  "toulouse": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Toulouse",
+     "id": "city:Q7880",
+     "country": "FR",
+     "lat": 43.604443,
+     "lon": 1.4433334
+    },
+    "summary": {
+     "fastest_min": 274,
+     "min_transfers": 0,
+     "direct": 11,
+     "count": 13,
+     "first": "05:58",
+     "last": "22:14",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "SNCF Intercités",
+      "SNCF OUIGO",
+      "SNCF TER",
+      "SNCF Intercités de nuit"
+     ]
+    },
+    "liaison": "paris-toulouse",
+    "tgvmax": {
+     "from": "city:TL4916",
+     "to": "station:8761100"
+    }
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Toulouse",
+     "id": "city:Q7880",
+     "country": "FR",
+     "lat": 43.604443,
+     "lon": 1.4433334
+    },
+    "summary": {
+     "fastest_min": 250,
+     "min_transfers": 0,
+     "direct": 3,
+     "count": 17,
+     "first": "06:20",
+     "last": "19:04",
+     "train_types": [
+      "SNCF TER",
+      "SNCF Intercités",
+      "SNCF TGV INOUI",
+      "Renfe AVE",
+      "SNCF Intercités de nuit"
+     ]
+    },
+    "liaison": "lyon-toulouse",
+    "tgvmax": {
+     "from": "city:TL4718",
+     "to": "station:8761100"
+    }
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Toulouse",
+     "id": "city:Q7880",
+     "country": "FR",
+     "lat": 43.604443,
+     "lon": 1.4433334
+    },
+    "summary": {
+     "fastest_min": 228,
+     "min_transfers": 0,
+     "direct": 7,
+     "count": 10,
+     "first": "05:17",
+     "last": "19:25",
+     "train_types": [
+      "SNCF Intercités",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "Renfe AVE"
+     ]
+    },
+    "liaison": "marseille-toulouse",
+    "tgvmax": {
+     "from": "city:TL4790",
+     "to": "station:8761100"
+    }
+   }
+  ],
+  "venice": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Venise",
+     "id": "city:Q641",
+     "country": "IT",
+     "lat": 45.439724,
+     "lon": 12.331944
+    },
+    "summary": {
+     "fastest_min": 570,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 13,
+     "first": "06:41",
+     "last": "21:25",
+     "train_types": [
+      "Trenitalia Eurocity",
+      "Trenitalia Frecciarossa",
+      "SNCF TER",
+      "DB SNCF en coopération",
+      "Trenitalia Regionale Veloce",
+      "SNCF TGV INOUI",
+      "Trenitalia Intercity",
+      "Trenitalia InterCityNotte",
+      "Italo Train",
+      "SNCF TGV Lyria",
+      "DB ICE",
+      "ÖBB Nightjet",
+      "Trenitalia Euronight",
+      "DB Railjet",
+      "MÁV EuroNight",
+      "SNCF Intercités de nuit"
+     ]
+    },
+    "liaison": "paris-venise",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Venise",
+     "id": "city:Q641",
+     "country": "IT",
+     "lat": 45.439724,
+     "lon": 12.331944
+    },
+    "summary": {
+     "fastest_min": 449,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 9,
+     "first": "07:50",
+     "last": "14:04",
+     "train_types": [
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "Trenitalia Frecciarossa",
+      "Italo Train",
+      "Trenitalia Eurocity",
+      "Trenitalia InterCityNotte",
+      "DB SNCF en coopération",
+      "ÖBB Nightjet",
+      "SNCF OUIGO",
+      "SNCF TGV Lyria",
+      "DB Railjet",
+      "DB ICE",
+      "MÁV EuroNight"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Venise",
+     "id": "city:Q641",
+     "country": "IT",
+     "lat": 45.439724,
+     "lon": 12.331944
+    },
+    "summary": {
+     "fastest_min": 625,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 11,
+     "first": "06:35",
+     "last": "15:57",
+     "train_types": [
+      "SNCF TER",
+      "ZOU! Intermétropole",
+      "Trenitalia Intercity",
+      "Trenitalia Regionale Veloce",
+      "Italo Train",
+      "SNCF TGV INOUI",
+      "Trenitalia Frecciarossa",
+      "DB SNCF en coopération",
+      "Trenitalia Regionale",
+      "Trenitalia InterCityNotte"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "vienna": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Vienne",
+     "id": "city:Q1741",
+     "country": "AT",
+     "lat": 48.208332,
+     "lon": 16.3725
+    },
+    "summary": {
+     "fastest_min": 637,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 21,
+     "first": "06:41",
+     "last": "20:25",
+     "train_types": [
+      "DB SNCF en coopération",
+      "DB ICE",
+      "WESTbahn",
+      "SNCF TER",
+      "DB Regional-Express",
+      "ÖBB Nightjet",
+      "ÖBB Regionalzug",
+      "European Sleeper",
+      "Arriva RE18",
+      "National Express Regional-Express",
+      "DB Fernverkehr",
+      "Trenitalia Euronight",
+      "DB Intercity",
+      "MÁV EuroNight",
+      "ÖBB ICE",
+      "ÖBB Railjet Xpress",
+      "SNCF Train",
+      "NS Nightjet",
+      "SNCF TGV INOUI",
+      "Trenitalia Eurocity",
+      "Trenitalia Intercity",
+      "Bayerische Regionalbahn Regional-Express",
+      "NS Eurocity Direct",
+      "PKP Intercity EuroNight",
+      "Go-Ahead Regional-Express",
+      "DB Railjet",
+      "PKP Intercity EuroCity",
+      "SNCB InterCity"
+     ]
+    },
+    "liaison": "paris-vienne",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Vienne",
+     "id": "city:Q1741",
+     "country": "AT",
+     "lat": 48.208332,
+     "lon": 16.3725
+    },
+    "summary": {
+     "fastest_min": 792,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 14,
+     "first": "06:04",
+     "last": "18:00",
+     "train_types": [
+      "SNCF TGV INOUI",
+      "DB SNCF en coopération",
+      "DB ICE",
+      "WESTbahn",
+      "ÖBB Regionalzug",
+      "ÖBB Nightjet",
+      "ÖBB ICE",
+      "SNCF TER",
+      "DB Fernverkehr",
+      "SNCF TGV Lyria",
+      "DB Regional-Express",
+      "MÁV EuroNight",
+      "PKP Intercity EuroNight",
+      "Trenitalia Eurocity",
+      "Trenitalia InterCityNotte",
+      "Trenitalia Euronight",
+      "NS Nightjet",
+      "Go-Ahead Regional-Express"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Vienne",
+     "id": "city:Q1741",
+     "country": "AT",
+     "lat": 48.208332,
+     "lon": 16.3725
+    },
+    "summary": {
+     "fastest_min": 881,
+     "min_transfers": 2,
+     "direct": 0,
+     "count": 15,
+     "first": "05:17",
+     "last": "21:32",
+     "train_types": [
+      "DB ICE",
+      "DB SNCF en coopération",
+      "SNCF TGV INOUI",
+      "WESTbahn",
+      "ÖBB Regionalzug",
+      "SNCF TER",
+      "ÖBB ICE",
+      "ÖBB Nightjet",
+      "ZOU! Intermétropole",
+      "Trenitalia Euronight",
+      "Trenitalia Frecciarossa",
+      "DB Fernverkehr",
+      "SNCF TGV Lyria",
+      "SNCF Intercités de nuit",
+      "Trenitalia Intercity",
+      "DB Regional-Express",
+      "Trenitalia Regionale Veloce",
+      "Trenitalia Regionale",
+      "NS Nightjet",
+      "Bayerische Regionalbahn Regional-Express",
+      "ÖBB Railjet Xpress"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   }
+  ],
+  "zurich": [
+   {
+    "from": {
+     "name": "Paris",
+     "id": "city:Q90",
+     "country": "FR",
+     "lat": 48.856667,
+     "lon": 2.3522222
+    },
+    "to": {
+     "name": "Zurich",
+     "id": "city:Q72",
+     "country": "CH",
+     "lat": 47.374443,
+     "lon": 8.541111
+    },
+    "summary": {
+     "fastest_min": 244,
+     "min_transfers": 0,
+     "direct": 5,
+     "count": 16,
+     "first": "06:41",
+     "last": "22:12",
+     "train_types": [
+      "SNCF TER",
+      "SNCF TGV Lyria",
+      "DB Regional-Express",
+      "SBB ICE",
+      "DB SNCF en coopération",
+      "Trenitalia Eurocity",
+      "SBB Regionalzug",
+      "DB Intercity",
+      "SBB Intercity",
+      "ÖBB Nightjet",
+      "NS Nightjet",
+      "SNCF Car TER"
+     ]
+    },
+    "liaison": "paris-zurich",
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Lyon",
+     "id": "city:Q456",
+     "country": "FR",
+     "lat": 45.7675,
+     "lon": 4.835
+    },
+    "to": {
+     "name": "Zurich",
+     "id": "city:Q72",
+     "country": "CH",
+     "lat": 47.374443,
+     "lon": 8.541111
+    },
+    "summary": {
+     "fastest_min": 266,
      "min_transfers": 1,
      "direct": 0,
      "count": 8,
-     "first": "08:04",
-     "last": "15:26",
+     "first": "07:30",
+     "last": "18:00",
      "train_types": [
-      "Renfe AVE",
-      "SNCF Intercités",
-      "SNCF TGV INOUI",
-      "Renfe Intercity",
       "SNCF TER",
-      "Renfe Regional",
-      "Renfe Avlo",
-      "Renfe AVE Euromed",
-      "Ouigo España"
+      "SNCF TGV Lyria",
+      "Trenitalia Eurocity",
+      "SNCF TGV INOUI",
+      "DB SNCF en coopération",
+      "SBB ICE",
+      "SNCF OUIGO",
+      "ÖBB Nightjet",
+      "NS Nightjet"
+     ]
+    },
+    "liaison": null,
+    "tgvmax": null
+   },
+   {
+    "from": {
+     "name": "Marseille",
+     "id": "city:Q23482",
+     "country": "FR",
+     "lat": 43.296665,
+     "lon": 5.376389
+    },
+    "to": {
+     "name": "Zurich",
+     "id": "city:Q72",
+     "country": "CH",
+     "lat": 47.374443,
+     "lon": 8.541111
+    },
+    "summary": {
+     "fastest_min": 391,
+     "min_transfers": 1,
+     "direct": 0,
+     "count": 12,
+     "first": "06:03",
+     "last": "21:32",
+     "train_types": [
+      "SNCF TGV Lyria",
+      "SNCF TER",
+      "SNCF TGV INOUI",
+      "Trenitalia Eurocity",
+      "ZOU! Intermétropole",
+      "Trenitalia Intercity",
+      "SBB ICE",
+      "SNCF Intercités de nuit",
+      "Trenitalia Regionale Veloce",
+      "DB SNCF en coopération",
+      "SNCF OUIGO",
+      "Trenitalia Frecciarossa"
      ]
     },
     "liaison": null,
@@ -6583,19 +8874,19 @@
    "slug": "paris",
    "name": "Paris",
    "id": "city:TL4916",
-   "count": 174
+   "count": 192
   },
   {
    "slug": "lyon",
    "name": "Lyon",
    "id": "city:TL4718",
-   "count": 54
+   "count": 53
   },
   {
    "slug": "marseille",
    "name": "Marseille",
    "id": "city:TL4790",
-   "count": 54
+   "count": 52
   },
   {
    "slug": "lille",
@@ -6619,25 +8910,25 @@
    "slug": "rennes",
    "name": "Rennes",
    "id": "station:8747100",
-   "count": 32
+   "count": 35
   },
   {
    "slug": "toulouse",
    "name": "Toulouse",
    "id": "station:8761100",
-   "count": 27
+   "count": 29
   },
   {
    "slug": "strasbourg",
    "name": "Strasbourg",
    "id": "station:8721202",
-   "count": 50
+   "count": 46
   },
   {
    "slug": "montpellier",
    "name": "Montpellier",
    "id": "city:TL22598",
-   "count": 38
+   "count": 39
   },
   {
    "slug": "nice",

@@ -1,5 +1,13 @@
 import { Link } from 'react-router-dom';
 import type { Destination } from '../types';
+import { formatDuration } from '../lib/format';
+import { SEO_PAGES } from '../lib/seoPages';
+
+/** Durée depuis Paris : page de liaison /train/paris-<id>/ (journée type), sinon la valeur écrite ci-dessous */
+const durationFromParis = (d: Destination) => {
+  const summary = SEO_PAGES.liaisons.find((l) => l.slug === `paris-${d.id}`)?.summary;
+  return summary ? formatDuration(summary.fastest_min) : d.duration;
+};
 
 const DESTINATIONS_PATH = '/assets/Destinations';
 
@@ -95,7 +103,7 @@ function DestinationCard({ destination }: DestinationCardProps) {
         <div className="absolute top-4 right-4 bg-white/95 backdrop-blur px-3 py-1.5 rounded-2xl text-[11px] font-bold uppercase tracking-widest text-midnight shadow-sm flex items-center gap-1.5">
           <span className="material-symbols-outlined text-primary text-sm">schedule</span>
           <span>
-            {destination.duration}{' '}
+            {durationFromParis(destination)}{' '}
             <span className="text-slate-400">de Paris</span>
           </span>
         </div>

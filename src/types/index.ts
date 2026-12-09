@@ -90,7 +90,8 @@ export interface Guide {
   city: string;
   country: string;
   title: string;
-  subtitle: string;
+  /** Sous-titre fixe ; sur l'accueil, calculé à partir de l'itinéraire du guide (API des guides) */
+  subtitle?: string;
   image: string;
   href: string;
   duration: string;

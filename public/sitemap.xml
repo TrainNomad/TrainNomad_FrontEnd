@@ -13,22 +13,40 @@
   <url><loc>https://trainnomad.eu/conditions</loc><priority>0.3</priority></url>
   <url><loc>https://trainnomad.eu/confidentialite</loc><priority>0.3</priority></url>
   <url><loc>https://trainnomad.eu/guides/berlin</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/munich</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/vienna</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/bruxelles</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/copenhagen</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/barcelone</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/madrid</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/seville</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/angers</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/bordeaux</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/lille</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/lyon</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/marseille</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/montpellier</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/nantes</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/nice</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/paris</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/rennes</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/strasbourg</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/toulouse</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/budapest</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/dublin</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/milan</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/naples</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/palermo</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/rome</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/venice</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/amsterdam</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/krakow</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/lisbonne</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/porto</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/london</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/edinburgh</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/guides/prague</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/guides/zurich</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-londres/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-rennes/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-barcelone/</loc><priority>0.7</priority></url>
@@ -68,28 +86,38 @@
   <url><loc>https://trainnomad.eu/train/venise-ljubljana/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/ljubljana-zagreb/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/vienne-zagreb/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/zagreb-split/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/cherbourg-dublin/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-cherbourg/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/budapest-bucarest/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/copenhague-stockholm/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/copenhague-oslo/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/oslo-bergen/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/stockholm-kiruna/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-berlin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-munich/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-vienne/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-bruxelles/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-copenhague/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-madrid/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-seville/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-angers/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-lille/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-marseille/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-montpellier/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-nantes/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-nice/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-strasbourg/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-toulouse/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-budapest/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-dublin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-naples/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-palerme/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-rome/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-venise/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-amsterdam/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-lisbonne/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-porto/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-cracovie/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-edimbourg/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-prague/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-lille/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-toulouse/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-nantes/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-strasbourg/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-montpellier/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/paris-nice/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/lyon-marseille/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/lyon-lille/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/lyon-bordeaux/</loc><priority>0.7</priority></url>
@@ -155,8 +183,6 @@
   <url><loc>https://trainnomad.eu/train/birmingham-bristol/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/rennes-dublin/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/rennes-cork/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/madrid-plymouth/</loc><priority>0.7</priority></url>
-  <url><loc>https://trainnomad.eu/train/bilbao-plymouth/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/paris/</loc><priority>0.6</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/lyon/</loc><priority>0.6</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/marseille/</loc><priority>0.6</priority></url>
