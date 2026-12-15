@@ -86,6 +86,7 @@
   <url><loc>https://trainnomad.eu/train/venise-ljubljana/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/ljubljana-zagreb/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/vienne-zagreb/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/zagreb-split/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/cherbourg-dublin/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/paris-cherbourg/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/budapest-bucarest/</loc><priority>0.7</priority></url>
@@ -183,6 +184,35 @@
   <url><loc>https://trainnomad.eu/train/birmingham-bristol/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/rennes-dublin/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/train/rennes-cork/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-geneve/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-bale/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-luxembourg/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-francfort-sur-le-main/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-cologne/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-stuttgart/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-hambourg/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-rotterdam/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-anvers/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-bruges/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-turin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-florence/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-valence/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-biarritz/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/paris-annecy/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/lyon-barcelone/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/lyon-turin/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/lyon-geneve/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/lyon-bruxelles/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/marseille-barcelone/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/marseille-milan/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/marseille-genes/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/nice-milan/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/nice-genes/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/lille-londres/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/lille-bruxelles/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/strasbourg-francfort-sur-le-main/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/bruxelles-amsterdam/</loc><priority>0.7</priority></url>
+  <url><loc>https://trainnomad.eu/train/geneve-milan/</loc><priority>0.7</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/paris/</loc><priority>0.6</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/lyon/</loc><priority>0.6</priority></url>
   <url><loc>https://trainnomad.eu/tgvmax/depuis/marseille/</loc><priority>0.6</priority></url>

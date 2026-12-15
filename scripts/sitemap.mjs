@@ -49,6 +49,9 @@ try {
     '',
   ].join('\n');
   writeFileSync(new URL('../public/sitemap.xml', import.meta.url), xml);
+  // Copie sous un second nom : Google n'a jamais pu lire sitemap.xml (échec du 26/11/2026 jamais retenté),
+  // la même liste est envoyée à la Search Console sous cette nouvelle adresse.
+  writeFileSync(new URL('../public/sitemap-pages.xml', import.meta.url), xml);
   console.log(`sitemap.xml : ${urls.length} URLs (${guides.length} guides, ${seo.liaisons.length} liaisons, ${seo.tgvmax.length} villes TGVmax)`);
 } catch (err) {
   console.warn(`sitemap.xml non régénéré (${err.message}) : version existante conservée`);

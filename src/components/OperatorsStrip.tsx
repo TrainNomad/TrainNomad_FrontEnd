@@ -82,6 +82,8 @@ const OPERATORS: Record<string, { label: string; logo?: string }> = {
   IRISH_RAIL: { label: 'Irish Rail', logo: 'irish_rail.png' },
   NI_RAILWAYS: { label: 'NI Railways', logo: 'ni_railways.png' },
   IRISH_FERRIES: { label: 'Irish Ferries', logo: 'irish_ferries.svg' },
+  // Suède
+  SJ: { label: 'SJ', logo: 'sj.svg' },
   // Norvège (Go-Ahead : logo du groupe)
   VY: { label: 'Vy', logo: 'vy.png' },
   SJ_NORD: { label: 'SJ Nord', logo: 'sj_nord.png' },

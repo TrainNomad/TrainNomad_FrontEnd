@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { CONTACT_EMAIL, INSTAGRAM_URL, LINKEDIN_URL } from '../lib/siteInfo';
+import FOOTER_LIAISONS from '../lib/footerLiaisons.json';
 
 // Entrées du menu du haut (Navbar), plus la page des liaisons
 const NAV_LINKS = [
@@ -28,6 +29,32 @@ export function Footer() {
   return (
     <footer className="w-full bg-slate-950 text-white py-20">
       <div className="max-w-7xl mx-auto px-6">
+
+        {/* Liaisons les plus recherchées (src/lib/footerLiaisons.json) : liens sur toutes les pages pour les moteurs de recherche */}
+        <nav aria-label="Liaisons en train" className="mb-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+            <h5 className="font-bold text-lg">Liaisons en train</h5>
+            <Link to="/train" className="text-sm text-slate-400 underline hover:text-emerald-400 transition-colors">
+              Toutes les liaisons
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
+            {FOOTER_LIAISONS.colonnes.map((col) => (
+              <div key={col.titre}>
+                <p className="font-semibold text-slate-200 mb-4">{col.titre}</p>
+                <ul className="grid grid-cols-2 sm:grid-cols-1 gap-x-4 gap-y-2 text-sm text-slate-400">
+                  {col.liens.map(([slug, label]) => (
+                    <li key={slug}>
+                      <Link to={`/train/${slug}/`} className="hover:text-emerald-400 transition-colors">
+                        {label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </nav>
 
         <div
           className="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 mb-12"

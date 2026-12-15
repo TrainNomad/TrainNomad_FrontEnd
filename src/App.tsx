@@ -39,14 +39,14 @@ const MesVoyages = lazy(() => import('./mes-voyages/MesVoyagesApp'));
 function HomePage() {
   usePageMeta(undefined, PAGE_META['/'].description);
   return (
-    <>
+    <main>
       <HeroSection />
       <DestinationsSection />
       <GuidesSection />
       <TGVMaxSection />
       <EuropeSection />
       <FaqSection />
-    </>
+    </main>
   );
 }
 

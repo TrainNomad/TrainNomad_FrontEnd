@@ -78,6 +78,16 @@ const BY_TYPE: Record<string, string> = {
   'European Sleeper': 'european_sleeper.png',
   'Öresundståg': 'oresundstag.png', // fichiers à ajouter : le nom du train s'affiche en attendant
   'Snälltåget': 'snalltaget.png',
+  'Vy Norge': 'vy.png', // trains Vy du flux suédois (Oslo - Göteborg, Narvik)
+  Flytoget: 'flytoget.png',
+  'SJ Nord Fjerntog': 'sj_nord.png',
+  'SJ Nord Regiontog': 'sj_nord.png',
+  'Mälartåg': 'malartag.svg',
+  'Arlanda Express': 'arlanda_express.svg',
+  'Skånetrafiken': 'skanetrafiken.svg', // Pågatåg
+  'Storstockholms Lokaltrafik': 'sl.svg',
+  'Västtrafik': 'vasttrafik.svg',
+  'VR Snabbtåg': 'vr.svg',
   'LTG Link': 'ltg_link.png',
   'Vivi': 'vivi.png',
   'Elron': 'elron.png',
@@ -229,6 +239,9 @@ const BY_OPERATOR: Record<string, string> = {
   ZOU: 'zou.png',
   SKANETRAFIKEN: 'oresundstag.png',
   SNALLTAGET: 'snalltaget.png',
+  SJ_NORD: 'sj_nord.png',
+  VY: 'vy.png',
+  FLYTOGET: 'flytoget.png',
   LTG_LINK: 'ltg_link.png',
   VIVI: 'vivi.png',
   ELRON: 'elron.png',
@@ -304,6 +317,8 @@ const BY_CATEGORY: [RegExp, string][] = [
   [/^SŽ /, 'sz.svg'],
   [/^WESTbahn/, 'westbahn.png'],
   [/^Leo Express/i, 'leo_express.png'],
+  // SJ (Suède) : « SJ Snabbtåg », « SJ InterCity »... ; SJ Nord a son propre logo (BY_TYPE)
+  [/^SJ (?!Nord)/, 'sj.svg'],
   // compagnies du flux tchèque ("RegioJet Rychlík", "Arriva Osobní vlak", "GW Train Osobní vlak")
   [/^RegioJet/, 'regiojet.png'],
   [/^Arriva /, 'ns_arriva.png'],

@@ -1,0 +1,44 @@
+{
+  "_lisez-moi": "Liaisons affichées au-dessus du pied de page (Footer.tsx) et dans le HTML pré-rendu (scripts/prerender.mjs) : liens présents sur toutes les pages pour les moteurs de recherche. Chaque slug doit exister dans src/lib/seoPagesData.json.",
+  "colonnes": [
+    {
+      "titre": "En France",
+      "liens": [
+        ["paris-lyon", "Paris – Lyon"],
+        ["paris-marseille", "Paris – Marseille"],
+        ["paris-bordeaux", "Paris – Bordeaux"],
+        ["paris-lille", "Paris – Lille"],
+        ["paris-toulouse", "Paris – Toulouse"],
+        ["paris-nice", "Paris – Nice"],
+        ["paris-strasbourg", "Paris – Strasbourg"],
+        ["lyon-marseille", "Lyon – Marseille"]
+      ]
+    },
+    {
+      "titre": "Depuis Paris vers l'Europe",
+      "liens": [
+        ["paris-londres", "Paris – Londres"],
+        ["paris-barcelone", "Paris – Barcelone"],
+        ["paris-berlin", "Paris – Berlin"],
+        ["paris-amsterdam", "Paris – Amsterdam"],
+        ["paris-milan", "Paris – Milan"],
+        ["paris-vienne", "Paris – Vienne"],
+        ["paris-rome", "Paris – Rome"],
+        ["paris-dublin", "Paris – Dublin"]
+      ]
+    },
+    {
+      "titre": "En Europe",
+      "liens": [
+        ["madrid-porto", "Madrid – Porto"],
+        ["madrid-barcelone", "Madrid – Barcelone"],
+        ["berlin-prague", "Berlin – Prague"],
+        ["vienne-budapest", "Vienne – Budapest"],
+        ["amsterdam-berlin", "Amsterdam – Berlin"],
+        ["edimbourg-londres", "Édimbourg – Londres"],
+        ["rome-naples", "Rome – Naples"],
+        ["lyon-barcelone", "Lyon – Barcelone"]
+      ]
+    }
+  ]
+}

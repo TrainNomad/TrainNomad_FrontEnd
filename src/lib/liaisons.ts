@@ -139,10 +139,26 @@ export function liaisonHow(s: LiaisonSummary): string {
   return s.min_transfers === 1 ? 'avec une correspondance' : `avec ${s.min_transfers} correspondances`;
 }
 
+/** Un des trajets passe par un bateau (Holyhead–Dublin, Cherbourg–Rosslare…). */
+export function liaisonHasFerry(s: LiaisonSummary): boolean {
+  return s.train_types.some((t) => /ferr|fähre|traghetto|ferry/i.test(t));
+}
+
+/**
+ * Titre de la page d'une liaison, calqué sur les recherches les plus fréquentes
+ * (« paris dublin en train », « … durée », « … train bateau ») : les deux villes côte à côte, sans flèche.
+ */
+export function liaisonTitle(from: string, to: string, s: LiaisonSummary): string {
+  if (liaisonHasFerry(s)) return `${from} ${to} en train et ferry : durée, horaires`;
+  if (s.direct > 0) return `Train ${from} ${to} : durée, horaires, trains directs`;
+  return `Train ${from} ${to} : durée, horaires, correspondances`;
+}
+
 /** Description de la page d'une liaison (balise meta et page générée pour les moteurs de recherche). */
 export function liaisonDescription(from: string, to: string, s: LiaisonSummary): string {
   return (
-    `${from} → ${to} en train : ${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}, ` +
+    `${from} – ${to} en train${liaisonHasFerry(s) ? ' (avec une traversée en ferry)' : ''} : ` +
+    `${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}, ` +
     `premier départ à ${s.first.replace(':', 'h')}. Horaires du jour et correspondances.`
   );
 }
@@ -192,6 +208,20 @@ export function liaisonFaq(from: string, to: string, s: LiaisonSummary, journeys
         : `Non, il faut au moins ${s.min_transfers === 1 ? 'une correspondance' : `${s.min_transfers} correspondances`}` +
           (transfers.length ? `, le plus souvent à ${listFr(transfers.slice(0, 2))}.` : '.'),
   });
+
+  // Traversée en bateau : ports et compagnies tirés des trajets relevés (« paris dublin train bateau »)
+  const ferryLegs = journeys.flatMap((j) => j.trains.filter((t) => /ferr|fähre|traghetto/i.test(t.type)));
+  if (ferryLegs.length) {
+    const crossings = byFrequency(ferryLegs.map((t) => `${t.from} → ${t.to}`));
+    const companies = byFrequency(ferryLegs.map((t) => t.type).filter((t) => !/^ferry$/i.test(t)));
+    faq.push({
+      q: `Peut-on aller de ${from} à ${to} en train et bateau ?`,
+      a:
+        `Oui, le trajet combine le train et une traversée en ferry : ${listFr(crossings.slice(0, 3))}` +
+        (companies.length ? ` (${listFr(companies.slice(0, 3))})` : '') +
+        '.',
+    });
+  }
 
   faq.push({
     q: `À quelle heure part le premier train de ${from} pour ${to} ?`,

@@ -12,6 +12,7 @@ import {
   fetchDay,
   liaisonDay,
   liaisonDescription,
+  liaisonTitle,
   liaisonFaq,
   liaisonHow,
   summarize,
@@ -150,7 +151,7 @@ export default function LiaisonPage() {
   const [day, setDay] = useState<LiaisonDay | null>(null);
   const [refreshing, setRefreshing] = useState(false);
   usePageMeta(
-    page ? `Train ${page.from.name} → ${page.to.name}` : 'Liaison introuvable',
+    page ? liaisonTitle(page.from.name, page.to.name, page.summary) : 'Liaison introuvable',
     page ? liaisonDescription(page.from.name, page.to.name, page.summary) : undefined,
   );
 

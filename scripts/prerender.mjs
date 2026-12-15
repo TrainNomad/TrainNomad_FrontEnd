@@ -7,7 +7,7 @@
 // Lancé avec node --experimental-strip-types : les textes des liaisons sont ceux de l'application.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { formatDuration } from '../src/lib/format.ts';
-import { liaisonDescription, liaisonFaq, liaisonHow, summarize } from '../src/lib/liaisons.ts';
+import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTitle, summarize } from '../src/lib/liaisons.ts';
 import { TGVMAX_QUESTIONS, TGVMAX_STEPS } from '../src/lib/tgvmaxContent.ts';
 
 const SITE = 'https://trainnomad.eu';
@@ -38,6 +38,15 @@ const NAV = [
   ['/a-propos', 'À propos'],
 ];
 
+// Liaisons du pied de page de l'application (src/lib/footerLiaisons.json)
+const FOOTER_LIAISONS = JSON.parse(readFileSync(new URL('../src/lib/footerLiaisons.json', import.meta.url), 'utf8'));
+const LEGAL = [
+  ['/comment-ca-marche', 'Comment ça marche'],
+  ['/mentions-legales', 'Mentions légales'],
+  ['/confidentialite', 'Confidentialité'],
+  ['/conditions', 'Conditions'],
+];
+
 const template = readFileSync(new URL('index.html', DIST), 'utf8');
 // Le script part de la page vide produite par `vite build` : il ne se relance pas sur un dist/ déjà traité.
 if (!template.includes('<div id="root"></div>')) throw new Error('dist/index.html a déjà été traité : relancer `vite build` avant prerender');
@@ -64,6 +73,10 @@ function shell(body) {
     `<p class="text-xl font-extrabold mb-10"><a href="/">${SITE_NAME}</a></p>`,
     body,
     `<nav class="mt-10 text-sm text-slate-500">${nav}</nav>`,
+    ...FOOTER_LIAISONS.colonnes.map(
+      (col) => `<nav class="mt-4 text-sm text-slate-500">${esc(col.titre)} : ${col.liens.map(([slug, label]) => `<a class="underline" href="/train/${esc(slug)}/">${esc(label)}</a>`).join(' · ')}</nav>`,
+    ),
+    `<nav class="mt-4 text-sm text-slate-500">${LEGAL.map(([href, label]) => `<a class="underline" href="${href}">${label}</a>`).join(' · ')}</nav>`,
     '</div>',
   ].join('\n');
 }
@@ -257,7 +270,7 @@ for (const l of SEO.liaisons) {
       : '',
   ].join('\n');
   writePage(`/train/${l.slug}/`, {
-    title: `Train ${l.from.name} → ${l.to.name}`,
+    title: liaisonTitle(l.from.name, l.to.name, s),
     description: liaisonDescription(l.from.name, l.to.name, s),
     body,
     image: '/og/trajets.jpg',
