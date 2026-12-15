@@ -1,0 +1,27 @@
+name: IndexNow (Bing et autres moteurs)
+
+# Prévient Bing, Yandex, Seznam, Naver… que les pages du site ont changé (scripts/indexnow.mjs), avec toutes les
+# URL du sitemap en ligne. Google ne prend pas part à IndexNow : il lit le sitemap déclaré dans robots.txt et
+# dans la Search Console.
+# Lundi 06:30 UTC : deux heures après la reconstruction hebdomadaire (rebuild-hebdo.yml), le temps que Render
+# termine le build. Aucun secret : la clé IndexNow est publique (public/35551ff236a78678f3d5ba0b9c4cc423.txt).
+# À lancer aussi à la main après une mise en ligne : Actions > IndexNow > Run workflow.
+
+on:
+  schedule:
+    - cron: "30 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Envoyer les URL du sitemap à IndexNow
+        run: node scripts/indexnow.mjs

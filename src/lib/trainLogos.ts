@@ -12,6 +12,8 @@ const BY_TYPE: Record<string, string> = {
   'SNCF Navette': 'TER.png',
   'SNCF Intercités': 'intercites.png',
   'sncf Intercités de nuit': 'intercite de nuit sncf.png',
+  'SNCF Intercités de nuit': 'intercite de nuit sncf.png', // forme du flux actuel (Paris - Madrid via Marseille…)
+  'SNCF Train': 'sncf.png',
   'SNCF TGV Lyria': 'lyria.png',
   'SNCF ICE': 'ice.png',
   'DB SNCF en coopération': 'sncf-db-coop.png', // TGV INOUI / ICE franco-allemands (95xx)
@@ -231,7 +233,7 @@ const BY_TYPE: Record<string, string> = {
 };
 
 const BY_OPERATOR: Record<string, string> = {
-  SNCF: 'TGV InOui.png',
+  SNCF: 'sncf.png', // type SNCF inconnu : logo de la compagnie, pas celui d'un produit (INOUI)
   EUROSTAR: 'eurostar.png',
   RENFE: 'renfe.png',
   EUROPEAN_SLEEPER: 'european_sleeper.png',

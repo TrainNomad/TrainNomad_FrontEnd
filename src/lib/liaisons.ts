@@ -264,3 +264,100 @@ export function liaisonFaq(from: string, to: string, s: LiaisonSummary, journeys
   }
   return faq;
 }
+
+export interface LiaisonTip {
+  title: string;
+  text: string;
+}
+
+/** Décalage UTC d'une heure ISO (« +01:00 » → 60), en minutes. */
+const utcOffset = (iso: string) => {
+  const m = iso.match(/([+-])(\d{2}):(\d{2})$/);
+  return m ? (m[1] === '-' ? -1 : 1) * (Number(m[2]) * 60 + Number(m[3])) : 0;
+};
+const minutesBetween = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 60_000);
+
+/**
+ * « Bon à savoir » d'une liaison : gares, correspondances, changement de gare, décalage horaire, choix du train.
+ * Tout est calculé à partir des trajets relevés (aucun texte inventé) ; une rubrique sans donnée est omise.
+ * Utilisé par la page de l'application et par la page générée pour les moteurs de recherche.
+ */
+export function liaisonTips(from: string, to: string, journeys: LiaisonJourney[] = []): LiaisonTip[] {
+  if (!journeys.length) return [];
+  const tips: LiaisonTip[] = [];
+
+  // Gares de départ et d'arrivée
+  const departures = byFrequency(journeys.map((j) => j.trains[0]?.from).filter(Boolean));
+  const arrivals = byFrequency(journeys.map((j) => j.trains[j.trains.length - 1]?.to).filter(Boolean));
+  if (departures.length && arrivals.length) {
+    tips.push({
+      title: 'Gares de départ et d\'arrivée',
+      text:
+        `À ${from}, ${departures.length > 1 ? `les trains partent de ${departures.length} gares : ${listFr(departures.slice(0, 4))}` : `les trains partent de ${departures[0]}`}. ` +
+        `À ${to}, ${arrivals.length > 1 ? `ils arrivent à ${listFr(arrivals.slice(0, 4))}` : `ils arrivent à ${arrivals[0]}`}. ` +
+        'Vérifiez la gare indiquée sur votre billet.',
+    });
+  }
+
+  // Correspondances : où, combien de temps, et changements de gare dans une même ville
+  const waits: number[] = [];
+  const stationChanges = new Map<string, string>();
+  for (const j of journeys) {
+    for (let i = 1; i < j.trains.length; i++) {
+      const prev = j.trains[i - 1];
+      const next = j.trains[i];
+      waits.push(minutesBetween(prev.arrival, next.departure));
+      if (prev.to !== next.from) stationChanges.set(`${prev.to} → ${next.from}`, prev.to);
+    }
+  }
+  const hubs = byFrequency(journeys.flatMap((j) => j.trains.slice(0, -1).map((t) => t.to)));
+  if (waits.length) {
+    const min = Math.min(...waits);
+    const max = Math.max(...waits);
+    tips.push({
+      title: 'Correspondances',
+      text:
+        `Les changements de train se font le plus souvent à ${listFr(hubs.slice(0, 3))}. ` +
+        `Sur la journée relevée, l'attente en correspondance va de ${formatDuration(min)} à ${formatDuration(max)}` +
+        (min < 20 ? ' : avec moins de 20 minutes, un retard du premier train peut faire manquer le suivant.' : '.'),
+    });
+  }
+  if (stationChanges.size) {
+    tips.push({
+      title: 'Changement de gare',
+      text:
+        `Certains trajets imposent de changer de gare pendant la correspondance (${listFr([...stationChanges.keys()].slice(0, 3))}). ` +
+        'Le trajet entre les deux gares se fait à pied ou en transports en commun : prévoyez une marge.',
+    });
+  }
+
+  // Décalage horaire entre le départ et l'arrivée
+  const sample = journeys[0];
+  const shift = utcOffset(sample.arrival) - utcOffset(sample.departure);
+  if (shift !== 0) {
+    const hours = Math.abs(shift) / 60;
+    const label = hours === 1 ? 'une heure' : `${hours} heures`;
+    tips.push({
+      title: 'Décalage horaire',
+      text:
+        `${to} a ${label} ${shift < 0 ? 'de retard' : "d'avance"} sur ${from}. Les horaires sont donnés en heure locale : ` +
+        `le train de ${hFr(sample.departure)} arrive à ${hFr(sample.arrival)}, après ${formatDuration(sample.duration_min)} de trajet.`,
+    });
+  }
+
+  // Quel trajet choisir : le plus rapide, et celui avec le moins de changements s'il est différent et pas beaucoup plus long
+  const fastest = [...journeys].sort((a, b) => a.duration_min - b.duration_min)[0];
+  const simplest = [...journeys].sort((a, b) => a.transfers - b.transfers || a.duration_min - b.duration_min)[0];
+  const describe = (j: LiaisonJourney) =>
+    `départ à ${hFr(j.departure)}, ${formatDuration(j.duration_min)}, ` +
+    (j.transfers === 0 ? 'sans changement' : `${j.transfers} correspondance${j.transfers > 1 ? 's' : ''} (${listFr(j.trains.slice(0, -1).map((t) => t.to))})`);
+  tips.push({
+    title: 'Quel trajet choisir',
+    text:
+      simplest.id !== fastest.id && simplest.transfers < fastest.transfers && simplest.duration_min <= fastest.duration_min * 1.4
+        ? `Le plus rapide : ${describe(fastest)}. Le plus simple : ${describe(simplest)}.`
+        : `Le meilleur compromis de la journée : ${describe(fastest)}.`,
+  });
+
+  return tips;
+}

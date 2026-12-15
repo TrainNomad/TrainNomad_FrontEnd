@@ -12,6 +12,7 @@ import {
   fetchDay,
   liaisonDay,
   liaisonDescription,
+  liaisonTips,
   liaisonTitle,
   liaisonFaq,
   liaisonHow,
@@ -49,10 +50,13 @@ function DepartureRow({ journey }: { journey: LiaisonJourney }) {
         {journey.transfers > 0 && ` (${journey.trains.slice(0, -1).map((t) => t.to).join(', ')})`}
       </div>
       {first && (
-        <div className="flex items-center gap-2">
-          {/* La compagnie avec le type : les logos SNCF, Trenitalia et Renfe ne s'affichent que pour leurs trains */}
-          {[...new Map(journey.trains.map((t) => [t.type, t.operator])).entries()].map(([type, operator]) => (
-            <TrainLogo key={type} trainType={type} operator={operator} className="h-4" />
+        <div className="flex items-center gap-1.5">
+          {/* Les trains dans l'ordre du trajet ; un même train qui revient n'est montré qu'une fois */}
+          {[...new Map(journey.trains.map((t) => [t.type, t.operator])).entries()].map(([type, operator], i) => (
+            <span key={type} className="flex items-center gap-1.5">
+              {i > 0 && <span className="text-slate-300" aria-hidden="true">›</span>}
+              <TrainLogo trainType={type} operator={operator} className="h-5 max-w-[5.5rem]" />
+            </span>
           ))}
         </div>
       )}
@@ -206,8 +210,7 @@ export default function LiaisonPage() {
   const shownDate = day?.date ?? page.date;
   const searchDate = shownDate >= new Date().toISOString().slice(0, 10) ? shownDate : typicalDay(new Date());
   const reverse = SEO_PAGES.liaisons.find((l) => l.from.id === page.to.id && l.to.id === page.from.id);
-  // Compagnie de chaque type de train de la journée (logos de la liste des types)
-  const operatorOf = new Map(day?.journeys.flatMap((j) => j.trains.map((t) => [t.type, t.operator] as const)) ?? []);
+  const tips = liaisonTips(page.from.name, page.to.name, day?.journeys);
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -283,15 +286,21 @@ export default function LiaisonPage() {
           ) : (
             <div className="mt-4 h-40 bg-slate-100 rounded-xl animate-pulse" />
           )}
-          <div className="mt-4 flex flex-wrap gap-2">
-            {summary.train_types.map((type) => (
-              <span key={type} className="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-full px-3 py-1">
-                <TrainLogo trainType={type} operator={operatorOf.get(type)} className="h-4" textFallback={false} />
-                <span className="text-xs font-semibold text-slate-600">{type}</span>
-              </span>
-            ))}
-          </div>
         </section>
+
+        {tips.length > 0 && (
+          <section className="mx-6 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+            <h2 className="text-lg font-extrabold text-slate-900">Bon à savoir</h2>
+            <div className="mt-3 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+              {tips.map((t) => (
+                <div key={t.title}>
+                  <h3 className="font-bold text-slate-800">{t.title}</h3>
+                  <p className="mt-1 text-sm text-slate-600 leading-relaxed">{t.text}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section className="mx-6 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
           <h2 className="text-lg font-extrabold text-slate-900">Questions fréquentes</h2>

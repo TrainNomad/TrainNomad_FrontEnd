@@ -13,8 +13,11 @@ interface Props {
 /** Logo du train, ou son nom en texte si aucun logo n'est disponible. Traversée en ferry sans logo de compagnie :
  *  icône de bateau devant le nom. */
 export function TrainLogo({ trainType, operator, className = 'h-5', textFallback = true }: Props) {
-  const [failed, setFailed] = useState(false);
-  const src = trainLogo(trainType, operator);
+  // 0 : copie sans marges (public/assets/compagnies/rogne/, scripts/logos-trains.py) ; 1 : original ; 2 : aucun
+  const [attempt, setAttempt] = useState(0);
+  const original = trainLogo(trainType, operator);
+  const src = original && attempt === 0 ? original.replace('/assets/compagnies/', '/assets/compagnies/rogne/') : original;
+  const failed = attempt >= 2;
 
   if ((!src || failed) && isFerry(trainType, operator)) {
     return (
@@ -29,5 +32,5 @@ export function TrainLogo({ trainType, operator, className = 'h-5', textFallback
       <span className="text-[10px] font-extrabold uppercase tracking-wide text-slate-500">{trainType}</span>
     ) : null;
   }
-  return <img src={src} alt={trainType} title={trainType} className={`${className} object-contain`} onError={() => setFailed(true)} />;
+  return <img src={src} alt={trainType} title={trainType} className={`${className} object-contain`} onError={() => setAttempt((a) => a + 1)} />;
 }

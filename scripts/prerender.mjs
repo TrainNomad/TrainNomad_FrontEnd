@@ -7,7 +7,7 @@
 // Lancé avec node --experimental-strip-types : les textes des liaisons sont ceux de l'application.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { formatDuration } from '../src/lib/format.ts';
-import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTitle, summarize } from '../src/lib/liaisons.ts';
+import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTips, liaisonTitle, summarize } from '../src/lib/liaisons.ts';
 import { TGVMAX_QUESTIONS, TGVMAX_STEPS } from '../src/lib/tgvmaxContent.ts';
 
 const SITE = 'https://trainnomad.eu';
@@ -263,6 +263,10 @@ for (const l of SEO.liaisons) {
     p(`Trains : ${s.train_types.join(', ')}.`),
     rows ? h2(`Les trains du ${dateFr(day.date)}`) + `<ul class="text-slate-600 mb-4">${rows}</ul>` : '',
     l.guide ? `<p class="text-lg text-slate-600 mb-4"><a class="underline" href="/guides/${esc(l.guide)}">Guide de ${esc(l.to.name)}</a></p>` : '',
+    (() => {
+      const tips = liaisonTips(l.from.name, l.to.name, day?.journeys);
+      return tips.length ? h2('Bon à savoir') + tips.map((t) => `<h3 class="font-bold mt-4">${esc(t.title)}</h3>` + p(t.text)).join('') : '';
+    })(),
     h2('Questions fréquentes') + faq.map(({ q, a }) => `<h3 class="font-bold mt-4">${esc(q)}</h3>` + p(a)).join(''),
     others.length
       ? h2('Autres liaisons') +
