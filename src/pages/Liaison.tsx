@@ -6,6 +6,7 @@ import { legPath, type LatLng } from '../lib/traces';
 import { isTrainLeg, type Journey } from '../types/api';
 import { API_BASE_URL } from '../config';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { useNoindex, useTrailingSlash } from '../hooks/useSeoGuards';
 import { estimateCarbon, formatKg } from '../lib/carbon';
 import { formatDate, formatDuration, formatTime } from '../lib/format';
 import {
@@ -16,6 +17,8 @@ import {
   liaisonTitle,
   liaisonFaq,
   liaisonHow,
+  splitJourneys,
+  surveyDateFr,
   summarize,
   typicalDay,
   LIAISON_MAX_AGE_DAYS,
@@ -158,6 +161,8 @@ export default function LiaisonPage() {
     page ? liaisonTitle(page.from.name, page.to.name, page.summary, day?.journeys) : 'Liaison introuvable',
     page ? liaisonDescription(page.from.name, page.to.name, page.summary, day?.journeys) : undefined,
   );
+  useNoindex(!page);
+  useTrailingSlash(!!page);
 
   useEffect(() => {
     if (!page) return;
@@ -274,15 +279,36 @@ export default function LiaisonPage() {
             {refreshing && <span className="text-xs font-semibold text-slate-400">Mise à jour des horaires…</span>}
           </div>
           <p className="text-xs text-slate-500 mt-1">
-            Une journée de semaine type, relevée dans les horaires des compagnies. Les horaires d'un autre jour peuvent
-            différer : la recherche donne ceux de la date choisie.
+            Une journée de semaine type, relevée dans les horaires des compagnies
+            {day && <> le {surveyDateFr(day.built_at)}</>}. Les horaires d'un autre jour peuvent différer : la
+            recherche donne ceux de la date choisie.
           </p>
           {day ? (
-            <ul className="mt-2 divide-y divide-slate-100">
-              {day.journeys.map((j) => (
-                <DepartureRow key={j.id} journey={j} />
-              ))}
-            </ul>
+            (() => {
+              const { main, slow } = splitJourneys(day.journeys);
+              return (
+                <>
+                  <ul className="mt-2 divide-y divide-slate-100">
+                    {main.map((j) => (
+                      <DepartureRow key={j.id} journey={j} />
+                    ))}
+                  </ul>
+                  {slow.length > 0 && (
+                    <details className="mt-4 rounded-xl border border-slate-200 px-4 py-2">
+                      <summary className="cursor-pointer text-sm font-bold text-slate-700">
+                        {slow.length} itinéraire{slow.length > 1 ? 's' : ''} plus long{slow.length > 1 ? 's' : ''} (autres trains ou
+                        traversées)
+                      </summary>
+                      <ul className="mt-2 divide-y divide-slate-100">
+                        {slow.map((j) => (
+                          <DepartureRow key={j.id} journey={j} />
+                        ))}
+                      </ul>
+                    </details>
+                  )}
+                </>
+              );
+            })()
           ) : (
             <div className="mt-4 h-40 bg-slate-100 rounded-xl animate-pulse" />
           )}

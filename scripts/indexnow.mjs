@@ -7,7 +7,7 @@ const SITE = 'https://trainnomad.eu';
 
 let urls = process.argv.slice(2);
 if (!urls.length) {
-  const xml = await (await fetch(`${SITE}/sitemap.xml`)).text();
+  const xml = await (await fetch(`${SITE}/sitemap-pages.xml`)).text();
   urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 }
 const key = await fetch(`${SITE}/${KEY}.txt`);

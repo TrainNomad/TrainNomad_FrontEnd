@@ -34,25 +34,41 @@ try {
   const urls = [
     ...PAGES,
     ...guides.map((g) => [`/guides/${g.slug}`, '0.7']),
-    ...seo.liaisons.map((l) => [`/train/${l.slug}/`, '0.7']),
+    ...seo.liaisons.map((l) => [`/train/${l.slug}/`, '0.7', liaisonDate(l.slug)]),
     ...seo.tgvmax.map((c) => [`/tgvmax/depuis/${c.slug}/`, '0.6']),
   ];
+  // lastmod d'une liaison : date du relevé des horaires (public/liaisons/<slug>.json, écrit par seo-pages.mjs)
+  function liaisonDate(slug) {
+    const file = new URL(`../public/liaisons/${slug}.json`, import.meta.url);
+    if (!existsSync(file)) return null;
+    const builtAt = JSON.parse(readFileSync(file, 'utf8')).built_at;
+    return typeof builtAt === 'string' ? builtAt.slice(0, 10) : null;
+  }
   const cartesFile = new URL('../src/lib/cartes.json', import.meta.url);
   const cartes = existsSync(cartesFile) ? JSON.parse(readFileSync(cartesFile, 'utf8')).cities.filter((c) => !hidden(c)).flatMap((c) => c.maps) : [];
   const images = { '/train': cartes.filter((m) => m.image).map((m) => `${SITE}/cartes/${m.image}.webp`) };
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
-    ...urls.map(([path, priority]) => `  <url><loc>${SITE}${path}</loc><priority>${priority}</priority>${(images[path] ?? [])
+    ...urls.map(([path, priority, lastmod]) => `  <url><loc>${SITE}${path}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}<priority>${priority}</priority>${(images[path] ?? [])
       .map((img) => `<image:image><image:loc>${img}</image:loc></image:image>`)
       .join('')}</url>`),
     '</urlset>',
     '',
   ].join('\n');
-  writeFileSync(new URL('../public/sitemap.xml', import.meta.url), xml);
-  // Copie sous un second nom : Google n'a jamais pu lire sitemap.xml (échec du 26/11/2026 jamais retenté),
-  // la même liste est envoyée à la Search Console sous cette nouvelle adresse.
+  // La liste est dans sitemap-pages.xml (adresse envoyée à la Search Console). sitemap.xml n'en est plus une
+  // copie (Google voyait chaque URL deux fois) mais un index qui pointe vers elle, pour l'ancienne déclaration.
   writeFileSync(new URL('../public/sitemap-pages.xml', import.meta.url), xml);
+  writeFileSync(
+    new URL('../public/sitemap.xml', import.meta.url),
+    [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+      `  <sitemap><loc>${SITE}/sitemap-pages.xml</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></sitemap>`,
+      '</sitemapindex>',
+      '',
+    ].join('\n'),
+  );
   console.log(`sitemap.xml : ${urls.length} URLs (${guides.length} guides, ${seo.liaisons.length} liaisons, ${seo.tgvmax.length} villes TGVmax)`);
 } catch (err) {
   console.warn(`sitemap.xml non régénéré (${err.message}) : version existante conservée`);

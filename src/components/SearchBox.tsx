@@ -197,7 +197,7 @@ export default function SearchBox() {
                 <button
                   onClick={handleSearch}
                   disabled={!isSearchEnabled}
-                  className="bg-midnight hover:bg-primary text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-all duration-300 shadow-md hover:-translate-y-[2px] disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:translate-y-0 w-full h-full min-h-[56px] min-w-[140px] px-5"
+                  className="bg-midnight hover:bg-primary text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-all duration-300 shadow-md hover:-translate-y-[2px] disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:translate-y-0 w-full h-full min-h-[56px] min-w-[140px] px-5"
                 >
                   <span className="text-sm font-bold">Rechercher</span>
                   <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
@@ -250,7 +250,7 @@ export default function SearchBox() {
                 <button
                   onClick={handleCarteSearch}
                   disabled={!isCarteEnabled}
-                  className="bg-midnight hover:bg-primary text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-all duration-300 shadow-md hover:-translate-y-[2px] disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:translate-y-0 w-full h-full min-h-[56px] min-w-[140px] px-5"
+                  className="bg-midnight hover:bg-primary text-white font-bold rounded-xl flex items-center justify-center gap-2 transition-all duration-300 shadow-md hover:-translate-y-[2px] disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:translate-y-0 w-full h-full min-h-[56px] min-w-[140px] px-5"
                 >
                   <span className="text-sm font-bold">Explorer</span>
                   <span className="material-symbols-outlined text-[20px]">explore</span>

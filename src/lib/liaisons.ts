@@ -444,3 +444,23 @@ export function liaisonTips(from: string, to: string, journeys: LiaisonJourney[]
 
   return tips;
 }
+
+/**
+ * Trajets d'une journée séparés en deux : ceux comparables au plus rapide, et les itinéraires beaucoup plus
+ * longs (plus du double du plus rapide et au moins 2 h de plus : TER Paris – Bordeaux de 7 h contre 2 h en TGV,
+ * ferry pour Londres), présentés à part comme alternatives.
+ */
+export function splitJourneys(journeys: LiaisonJourney[]): { main: LiaisonJourney[]; slow: LiaisonJourney[] } {
+  if (!journeys.length) return { main: [], slow: [] };
+  const fastest = Math.min(...journeys.map((j) => j.duration_min));
+  const limit = Math.max(fastest * 2, fastest + 120);
+  return {
+    main: journeys.filter((j) => j.duration_min <= limit),
+    slow: journeys.filter((j) => j.duration_min > limit),
+  };
+}
+
+/** "2026-12-15T04:12:00Z" -> "15 décembre 2026" (date du relevé des horaires) */
+export function surveyDateFr(iso: string): string {
+  return new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' });
+}

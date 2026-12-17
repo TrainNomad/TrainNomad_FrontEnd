@@ -97,11 +97,12 @@ export function AutocompleteInput({
           type="text"
           autoComplete="off"
           placeholder={placeholder}
+          aria-label={`${label} : ${placeholder}`}
           value={displayValue}
           onChange={handleChange}
           onKeyDown={handleKeyDown}
           onBlur={ac.handleBlur}
-          className={`w-full bg-transparent border-none p-0 focus:ring-0 text-midnight font-bold placeholder:text-slate-300 outline-none ${
+          className={`w-full bg-transparent border-none p-0 focus:ring-0 text-midnight font-bold placeholder:text-slate-500 outline-none ${
             compact ? 'text-base' : 'text-lg'
           }`}
         />

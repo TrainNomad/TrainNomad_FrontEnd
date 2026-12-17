@@ -226,6 +226,539 @@ services:
       - type: rewrite
         source: /guides/zurich
         destination: /guides/zurich/index.html
+      # >>> redirections sans / final (scripts/render-redirects.mjs)
+      - type: redirect
+        source: /train/paris-londres
+        destination: /train/paris-londres/
+      - type: redirect
+        source: /train/paris-rennes
+        destination: /train/paris-rennes/
+      - type: redirect
+        source: /train/paris-barcelone
+        destination: /train/paris-barcelone/
+      - type: redirect
+        source: /train/paris-lyon
+        destination: /train/paris-lyon/
+      - type: redirect
+        source: /train/paris-milan
+        destination: /train/paris-milan/
+      - type: redirect
+        source: /train/paris-bordeaux
+        destination: /train/paris-bordeaux/
+      - type: redirect
+        source: /train/madrid-porto
+        destination: /train/madrid-porto/
+      - type: redirect
+        source: /train/madrid-barcelone
+        destination: /train/madrid-barcelone/
+      - type: redirect
+        source: /train/madrid-seville
+        destination: /train/madrid-seville/
+      - type: redirect
+        source: /train/madrid-lisbonne
+        destination: /train/madrid-lisbonne/
+      - type: redirect
+        source: /train/lyon-milan
+        destination: /train/lyon-milan/
+      - type: redirect
+        source: /train/londres-amsterdam
+        destination: /train/londres-amsterdam/
+      - type: redirect
+        source: /train/berlin-bruxelles
+        destination: /train/berlin-bruxelles/
+      - type: redirect
+        source: /train/berlin-prague
+        destination: /train/berlin-prague/
+      - type: redirect
+        source: /train/edimbourg-londres
+        destination: /train/edimbourg-londres/
+      - type: redirect
+        source: /train/rome-palerme
+        destination: /train/rome-palerme/
+      - type: redirect
+        source: /train/rome-milan
+        destination: /train/rome-milan/
+      - type: redirect
+        source: /train/rome-naples
+        destination: /train/rome-naples/
+      - type: redirect
+        source: /train/milan-venise
+        destination: /train/milan-venise/
+      - type: redirect
+        source: /train/naples-bari
+        destination: /train/naples-bari/
+      - type: redirect
+        source: /train/porto-lisbonne
+        destination: /train/porto-lisbonne/
+      - type: redirect
+        source: /train/paris-zurich
+        destination: /train/paris-zurich/
+      - type: redirect
+        source: /train/zurich-munich
+        destination: /train/zurich-munich/
+      - type: redirect
+        source: /train/madrid-malaga
+        destination: /train/madrid-malaga/
+      - type: redirect
+        source: /train/marseille-bordeaux
+        destination: /train/marseille-bordeaux/
+      - type: redirect
+        source: /train/berlin-munich
+        destination: /train/berlin-munich/
+      - type: redirect
+        source: /train/berlin-hambourg
+        destination: /train/berlin-hambourg/
+      - type: redirect
+        source: /train/amsterdam-berlin
+        destination: /train/amsterdam-berlin/
+      - type: redirect
+        source: /train/vienne-prague
+        destination: /train/vienne-prague/
+      - type: redirect
+        source: /train/hambourg-copenhague
+        destination: /train/hambourg-copenhague/
+      - type: redirect
+        source: /train/londres-bristol
+        destination: /train/londres-bristol/
+      - type: redirect
+        source: /train/vienne-budapest
+        destination: /train/vienne-budapest/
+      - type: redirect
+        source: /train/berlin-varsovie
+        destination: /train/berlin-varsovie/
+      - type: redirect
+        source: /train/varsovie-cracovie
+        destination: /train/varsovie-cracovie/
+      - type: redirect
+        source: /train/londres-dublin
+        destination: /train/londres-dublin/
+      - type: redirect
+        source: /train/dublin-cork
+        destination: /train/dublin-cork/
+      - type: redirect
+        source: /train/venise-ljubljana
+        destination: /train/venise-ljubljana/
+      - type: redirect
+        source: /train/ljubljana-zagreb
+        destination: /train/ljubljana-zagreb/
+      - type: redirect
+        source: /train/vienne-zagreb
+        destination: /train/vienne-zagreb/
+      - type: redirect
+        source: /train/zagreb-split
+        destination: /train/zagreb-split/
+      - type: redirect
+        source: /train/cherbourg-dublin
+        destination: /train/cherbourg-dublin/
+      - type: redirect
+        source: /train/paris-cherbourg
+        destination: /train/paris-cherbourg/
+      - type: redirect
+        source: /train/budapest-bucarest
+        destination: /train/budapest-bucarest/
+      - type: redirect
+        source: /train/copenhague-stockholm
+        destination: /train/copenhague-stockholm/
+      - type: redirect
+        source: /train/copenhague-oslo
+        destination: /train/copenhague-oslo/
+      - type: redirect
+        source: /train/oslo-bergen
+        destination: /train/oslo-bergen/
+      - type: redirect
+        source: /train/stockholm-kiruna
+        destination: /train/stockholm-kiruna/
+      - type: redirect
+        source: /train/paris-berlin
+        destination: /train/paris-berlin/
+      - type: redirect
+        source: /train/paris-munich
+        destination: /train/paris-munich/
+      - type: redirect
+        source: /train/paris-vienne
+        destination: /train/paris-vienne/
+      - type: redirect
+        source: /train/paris-bruxelles
+        destination: /train/paris-bruxelles/
+      - type: redirect
+        source: /train/paris-copenhague
+        destination: /train/paris-copenhague/
+      - type: redirect
+        source: /train/paris-madrid
+        destination: /train/paris-madrid/
+      - type: redirect
+        source: /train/paris-seville
+        destination: /train/paris-seville/
+      - type: redirect
+        source: /train/paris-angers
+        destination: /train/paris-angers/
+      - type: redirect
+        source: /train/paris-lille
+        destination: /train/paris-lille/
+      - type: redirect
+        source: /train/paris-marseille
+        destination: /train/paris-marseille/
+      - type: redirect
+        source: /train/paris-montpellier
+        destination: /train/paris-montpellier/
+      - type: redirect
+        source: /train/paris-nantes
+        destination: /train/paris-nantes/
+      - type: redirect
+        source: /train/paris-nice
+        destination: /train/paris-nice/
+      - type: redirect
+        source: /train/paris-strasbourg
+        destination: /train/paris-strasbourg/
+      - type: redirect
+        source: /train/paris-toulouse
+        destination: /train/paris-toulouse/
+      - type: redirect
+        source: /train/paris-budapest
+        destination: /train/paris-budapest/
+      - type: redirect
+        source: /train/paris-dublin
+        destination: /train/paris-dublin/
+      - type: redirect
+        source: /train/paris-naples
+        destination: /train/paris-naples/
+      - type: redirect
+        source: /train/paris-palerme
+        destination: /train/paris-palerme/
+      - type: redirect
+        source: /train/paris-rome
+        destination: /train/paris-rome/
+      - type: redirect
+        source: /train/paris-venise
+        destination: /train/paris-venise/
+      - type: redirect
+        source: /train/paris-amsterdam
+        destination: /train/paris-amsterdam/
+      - type: redirect
+        source: /train/paris-cracovie
+        destination: /train/paris-cracovie/
+      - type: redirect
+        source: /train/paris-edimbourg
+        destination: /train/paris-edimbourg/
+      - type: redirect
+        source: /train/paris-prague
+        destination: /train/paris-prague/
+      - type: redirect
+        source: /train/lyon-marseille
+        destination: /train/lyon-marseille/
+      - type: redirect
+        source: /train/lyon-lille
+        destination: /train/lyon-lille/
+      - type: redirect
+        source: /train/lyon-bordeaux
+        destination: /train/lyon-bordeaux/
+      - type: redirect
+        source: /train/lyon-toulouse
+        destination: /train/lyon-toulouse/
+      - type: redirect
+        source: /train/lyon-nantes
+        destination: /train/lyon-nantes/
+      - type: redirect
+        source: /train/lyon-strasbourg
+        destination: /train/lyon-strasbourg/
+      - type: redirect
+        source: /train/lyon-montpellier
+        destination: /train/lyon-montpellier/
+      - type: redirect
+        source: /train/lyon-nice
+        destination: /train/lyon-nice/
+      - type: redirect
+        source: /train/lyon-rennes
+        destination: /train/lyon-rennes/
+      - type: redirect
+        source: /train/marseille-lille
+        destination: /train/marseille-lille/
+      - type: redirect
+        source: /train/marseille-toulouse
+        destination: /train/marseille-toulouse/
+      - type: redirect
+        source: /train/marseille-nantes
+        destination: /train/marseille-nantes/
+      - type: redirect
+        source: /train/marseille-strasbourg
+        destination: /train/marseille-strasbourg/
+      - type: redirect
+        source: /train/marseille-montpellier
+        destination: /train/marseille-montpellier/
+      - type: redirect
+        source: /train/marseille-nice
+        destination: /train/marseille-nice/
+      - type: redirect
+        source: /train/marseille-rennes
+        destination: /train/marseille-rennes/
+      - type: redirect
+        source: /train/lille-bordeaux
+        destination: /train/lille-bordeaux/
+      - type: redirect
+        source: /train/lille-toulouse
+        destination: /train/lille-toulouse/
+      - type: redirect
+        source: /train/lille-nantes
+        destination: /train/lille-nantes/
+      - type: redirect
+        source: /train/lille-strasbourg
+        destination: /train/lille-strasbourg/
+      - type: redirect
+        source: /train/lille-montpellier
+        destination: /train/lille-montpellier/
+      - type: redirect
+        source: /train/lille-nice
+        destination: /train/lille-nice/
+      - type: redirect
+        source: /train/lille-rennes
+        destination: /train/lille-rennes/
+      - type: redirect
+        source: /train/bordeaux-toulouse
+        destination: /train/bordeaux-toulouse/
+      - type: redirect
+        source: /train/bordeaux-nantes
+        destination: /train/bordeaux-nantes/
+      - type: redirect
+        source: /train/bordeaux-strasbourg
+        destination: /train/bordeaux-strasbourg/
+      - type: redirect
+        source: /train/bordeaux-montpellier
+        destination: /train/bordeaux-montpellier/
+      - type: redirect
+        source: /train/bordeaux-nice
+        destination: /train/bordeaux-nice/
+      - type: redirect
+        source: /train/bordeaux-rennes
+        destination: /train/bordeaux-rennes/
+      - type: redirect
+        source: /train/toulouse-nantes
+        destination: /train/toulouse-nantes/
+      - type: redirect
+        source: /train/toulouse-strasbourg
+        destination: /train/toulouse-strasbourg/
+      - type: redirect
+        source: /train/toulouse-montpellier
+        destination: /train/toulouse-montpellier/
+      - type: redirect
+        source: /train/toulouse-nice
+        destination: /train/toulouse-nice/
+      - type: redirect
+        source: /train/toulouse-rennes
+        destination: /train/toulouse-rennes/
+      - type: redirect
+        source: /train/nantes-strasbourg
+        destination: /train/nantes-strasbourg/
+      - type: redirect
+        source: /train/nantes-montpellier
+        destination: /train/nantes-montpellier/
+      - type: redirect
+        source: /train/nantes-nice
+        destination: /train/nantes-nice/
+      - type: redirect
+        source: /train/nantes-rennes
+        destination: /train/nantes-rennes/
+      - type: redirect
+        source: /train/strasbourg-montpellier
+        destination: /train/strasbourg-montpellier/
+      - type: redirect
+        source: /train/strasbourg-nice
+        destination: /train/strasbourg-nice/
+      - type: redirect
+        source: /train/strasbourg-rennes
+        destination: /train/strasbourg-rennes/
+      - type: redirect
+        source: /train/montpellier-nice
+        destination: /train/montpellier-nice/
+      - type: redirect
+        source: /train/montpellier-rennes
+        destination: /train/montpellier-rennes/
+      - type: redirect
+        source: /train/nice-rennes
+        destination: /train/nice-rennes/
+      - type: redirect
+        source: /train/edimbourg-glasgow
+        destination: /train/edimbourg-glasgow/
+      - type: redirect
+        source: /train/edimbourg-inverness
+        destination: /train/edimbourg-inverness/
+      - type: redirect
+        source: /train/londres-birmingham
+        destination: /train/londres-birmingham/
+      - type: redirect
+        source: /train/londres-liverpool
+        destination: /train/londres-liverpool/
+      - type: redirect
+        source: /train/londres-leeds
+        destination: /train/londres-leeds/
+      - type: redirect
+        source: /train/londres-york
+        destination: /train/londres-york/
+      - type: redirect
+        source: /train/londres-newcastle
+        destination: /train/londres-newcastle/
+      - type: redirect
+        source: /train/londres-oxford
+        destination: /train/londres-oxford/
+      - type: redirect
+        source: /train/londres-cambridge
+        destination: /train/londres-cambridge/
+      - type: redirect
+        source: /train/londres-bath
+        destination: /train/londres-bath/
+      - type: redirect
+        source: /train/londres-brighton
+        destination: /train/londres-brighton/
+      - type: redirect
+        source: /train/londres-sheffield
+        destination: /train/londres-sheffield/
+      - type: redirect
+        source: /train/londres-nottingham
+        destination: /train/londres-nottingham/
+      - type: redirect
+        source: /train/manchester-liverpool
+        destination: /train/manchester-liverpool/
+      - type: redirect
+        source: /train/manchester-leeds
+        destination: /train/manchester-leeds/
+      - type: redirect
+        source: /train/manchester-birmingham
+        destination: /train/manchester-birmingham/
+      - type: redirect
+        source: /train/leeds-york
+        destination: /train/leeds-york/
+      - type: redirect
+        source: /train/york-newcastle
+        destination: /train/york-newcastle/
+      - type: redirect
+        source: /train/birmingham-bristol
+        destination: /train/birmingham-bristol/
+      - type: redirect
+        source: /train/rennes-dublin
+        destination: /train/rennes-dublin/
+      - type: redirect
+        source: /train/rennes-cork
+        destination: /train/rennes-cork/
+      - type: redirect
+        source: /train/paris-geneve
+        destination: /train/paris-geneve/
+      - type: redirect
+        source: /train/paris-bale
+        destination: /train/paris-bale/
+      - type: redirect
+        source: /train/paris-luxembourg
+        destination: /train/paris-luxembourg/
+      - type: redirect
+        source: /train/paris-francfort-sur-le-main
+        destination: /train/paris-francfort-sur-le-main/
+      - type: redirect
+        source: /train/paris-cologne
+        destination: /train/paris-cologne/
+      - type: redirect
+        source: /train/paris-stuttgart
+        destination: /train/paris-stuttgart/
+      - type: redirect
+        source: /train/paris-hambourg
+        destination: /train/paris-hambourg/
+      - type: redirect
+        source: /train/paris-rotterdam
+        destination: /train/paris-rotterdam/
+      - type: redirect
+        source: /train/paris-anvers
+        destination: /train/paris-anvers/
+      - type: redirect
+        source: /train/paris-bruges
+        destination: /train/paris-bruges/
+      - type: redirect
+        source: /train/paris-turin
+        destination: /train/paris-turin/
+      - type: redirect
+        source: /train/paris-florence
+        destination: /train/paris-florence/
+      - type: redirect
+        source: /train/paris-valence
+        destination: /train/paris-valence/
+      - type: redirect
+        source: /train/paris-biarritz
+        destination: /train/paris-biarritz/
+      - type: redirect
+        source: /train/paris-annecy
+        destination: /train/paris-annecy/
+      - type: redirect
+        source: /train/lyon-barcelone
+        destination: /train/lyon-barcelone/
+      - type: redirect
+        source: /train/lyon-turin
+        destination: /train/lyon-turin/
+      - type: redirect
+        source: /train/lyon-geneve
+        destination: /train/lyon-geneve/
+      - type: redirect
+        source: /train/lyon-bruxelles
+        destination: /train/lyon-bruxelles/
+      - type: redirect
+        source: /train/marseille-barcelone
+        destination: /train/marseille-barcelone/
+      - type: redirect
+        source: /train/marseille-milan
+        destination: /train/marseille-milan/
+      - type: redirect
+        source: /train/marseille-genes
+        destination: /train/marseille-genes/
+      - type: redirect
+        source: /train/nice-milan
+        destination: /train/nice-milan/
+      - type: redirect
+        source: /train/nice-genes
+        destination: /train/nice-genes/
+      - type: redirect
+        source: /train/lille-londres
+        destination: /train/lille-londres/
+      - type: redirect
+        source: /train/lille-bruxelles
+        destination: /train/lille-bruxelles/
+      - type: redirect
+        source: /train/strasbourg-francfort-sur-le-main
+        destination: /train/strasbourg-francfort-sur-le-main/
+      - type: redirect
+        source: /train/bruxelles-amsterdam
+        destination: /train/bruxelles-amsterdam/
+      - type: redirect
+        source: /train/geneve-milan
+        destination: /train/geneve-milan/
+      - type: redirect
+        source: /tgvmax/depuis/paris
+        destination: /tgvmax/depuis/paris/
+      - type: redirect
+        source: /tgvmax/depuis/lyon
+        destination: /tgvmax/depuis/lyon/
+      - type: redirect
+        source: /tgvmax/depuis/marseille
+        destination: /tgvmax/depuis/marseille/
+      - type: redirect
+        source: /tgvmax/depuis/lille
+        destination: /tgvmax/depuis/lille/
+      - type: redirect
+        source: /tgvmax/depuis/bordeaux
+        destination: /tgvmax/depuis/bordeaux/
+      - type: redirect
+        source: /tgvmax/depuis/nantes
+        destination: /tgvmax/depuis/nantes/
+      - type: redirect
+        source: /tgvmax/depuis/rennes
+        destination: /tgvmax/depuis/rennes/
+      - type: redirect
+        source: /tgvmax/depuis/toulouse
+        destination: /tgvmax/depuis/toulouse/
+      - type: redirect
+        source: /tgvmax/depuis/strasbourg
+        destination: /tgvmax/depuis/strasbourg/
+      - type: redirect
+        source: /tgvmax/depuis/montpellier
+        destination: /tgvmax/depuis/montpellier/
+      - type: redirect
+        source: /tgvmax/depuis/nice
+        destination: /tgvmax/depuis/nice/
+      # <<< redirections sans / final
       # Tout le reste (résultats de recherche, anciennes adresses, pages inconnues) : l'application
       - type: rewrite
         source: /*

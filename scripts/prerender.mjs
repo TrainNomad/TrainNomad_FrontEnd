@@ -8,7 +8,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { formatDuration } from '../src/lib/format.ts';
 import { guideTitle } from '../src/lib/guideTitle.ts';
-import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTips, liaisonTitle, summarize } from '../src/lib/liaisons.ts';
+import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTips, liaisonTitle, splitJourneys, summarize, surveyDateFr } from '../src/lib/liaisons.ts';
 import { TGVMAX_QUESTIONS, TGVMAX_STEPS } from '../src/lib/tgvmaxContent.ts';
 import { MAX_JEUNE_URL, SIM_FAQ, SIM_INTRO, SIM_SECTIONS } from '../src/lib/simulateurTgvmax.ts';
 
@@ -264,13 +264,15 @@ for (const l of SEO.liaisons) {
     // relevé absent : la page garde le résumé
   }
   const { summary: s } = l;
-  const rows = (day?.journeys ?? [])
-    .map((j) => {
-      const how = j.transfers === 0 ? 'direct' : `${j.transfers} correspondance${j.transfers > 1 ? 's' : ''}`;
-      const trains = [...new Set(j.trains.map((t) => t.type))].join(', ');
-      return `<li>${hhmm(j.departure)} → ${hhmm(j.arrival)} · ${esc(formatDuration(j.duration_min))} · ${esc(how)} · ${esc(trains)}</li>`;
-    })
-    .join('');
+  const row = (j) => {
+    const how = j.transfers === 0 ? 'direct' : `${j.transfers} correspondance${j.transfers > 1 ? 's' : ''}`;
+    const trains = [...new Set(j.trains.map((t) => t.type))].join(', ');
+    return `<li>${hhmm(j.departure)} → ${hhmm(j.arrival)} · ${esc(formatDuration(j.duration_min))} · ${esc(how)} · ${esc(trains)}</li>`;
+  };
+  // Trajets comparables au plus rapide d'abord, itinéraires beaucoup plus longs à part (comme la page de l'application)
+  const { main, slow } = splitJourneys(day?.journeys ?? []);
+  const rows = main.map(row).join('');
+  const slowRows = slow.map(row).join('');
   const others = SEO.liaisons.filter((o) => o.slug !== l.slug && (o.from.id === l.from.id || o.to.id === l.to.id));
   // Mêmes questions que la page de l'application (src/pages/Liaison.tsx), calculées sur la même journée
   const faq = liaisonFaq(l.from.name, l.to.name, (day && summarize(day.journeys)) || s, day?.journeys);
@@ -278,7 +280,12 @@ for (const l of SEO.liaisons) {
     h1(`Train ${l.from.name} → ${l.to.name}`),
     p(`${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}. Premier départ à ${s.first}, dernier à ${s.last}.`),
     p(`Trains : ${s.train_types.join(', ')}.`),
-    rows ? h2(`Les trains du ${dateFr(day.date)}`) + `<ul class="text-slate-600 mb-4">${rows}</ul>` : '',
+    rows
+      ? h2(`Les trains du ${dateFr(day.date)}`) +
+        p(`Horaires relevés le ${surveyDateFr(day.built_at)} dans les données des compagnies.`) +
+        `<ul class="text-slate-600 mb-4">${rows}</ul>` +
+        (slowRows ? h2('Itinéraires plus longs') + `<ul class="text-slate-600 mb-4">${slowRows}</ul>` : '')
+      : '',
     l.guide ? `<p class="text-lg text-slate-600 mb-4"><a class="underline" href="/guides/${esc(l.guide)}">Guide de ${esc(l.to.name)}</a></p>` : '',
     (() => {
       const tips = liaisonTips(l.from.name, l.to.name, day?.journeys);

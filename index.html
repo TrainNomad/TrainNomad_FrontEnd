@@ -30,14 +30,17 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Nom du site affiché par Google dans les résultats de recherche -->
+    <!-- Nom du site affiché par Google dans les résultats de recherche ; variantes tapées par les internautes (« train nomade ») -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": "https://trainnomad.eu/#website",
         "name": "TrainNomad",
-        "alternateName": "TrainNomad.eu",
-        "url": "https://trainnomad.eu/"
+        "alternateName": ["TrainNomad.eu", "Train Nomad", "Train Nomade"],
+        "url": "https://trainnomad.eu/",
+        "inLanguage": "fr",
+        "publisher": { "@id": "https://trainnomad.eu/#organization" }
       }
     </script>
     <!-- Logo et réseaux de TrainNomad pour Google (même adresse LinkedIn que src/lib/siteInfo.ts) -->
@@ -45,7 +48,9 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://trainnomad.eu/#organization",
         "name": "TrainNomad",
+        "alternateName": ["TrainNomad.eu", "Train Nomad", "Train Nomade"],
         "url": "https://trainnomad.eu/",
         "logo": "https://trainnomad.eu/icon-192.png",
         "sameAs": ["https://www.linkedin.com/company/trainnomad", "https://www.instagram.com/trainnomad.eu/"]

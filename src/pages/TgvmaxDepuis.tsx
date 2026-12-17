@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { TGVMAX_API_URL } from '../config';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { useNoindex, useTrailingSlash } from '../hooks/useSeoGuards';
 import { formatDateShort, formatDuration } from '../lib/format';
 import { maxCityPath, SEO_PAGES, tripsPath } from '../lib/seoPages';
 import { addDays, fetchMaxFrom, MAX_DAYS, type MaxFrom } from '../lib/tgvmaxDepuis';
@@ -39,6 +40,8 @@ export default function TgvmaxDepuisPage() {
       ? `Où partir avec TGVmax depuis ${city.name} ? Les destinations directes avec des places MAX JEUNE et MAX SENIOR dans les ${MAX_DAYS} prochains jours, mises à jour chaque matin.`
       : undefined,
   );
+  useNoindex(!city);
+  useTrailingSlash(!!city);
 
   useEffect(() => {
     if (!city) return;
