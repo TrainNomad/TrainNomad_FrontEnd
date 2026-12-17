@@ -50,6 +50,13 @@ export default function TGVMaxPage() {
                 <span className="material-symbols-outlined text-lg">explore</span>
                 Pas d'idée de destination ? Explorer la carte TGVmax
               </Link>
+              <Link
+                to="/tgvmax/simulateur"
+                className="mt-2 flex items-center justify-center gap-2 text-sm font-bold text-brand hover:text-brand-dark transition-colors"
+              >
+                <span className="material-symbols-outlined text-lg">calendar_month</span>
+                Simulateur TGVmax : les jours avec des places sur 30 jours
+              </Link>
               {/* Pages par ville (src/lib/seoPages.json) */}
               {SEO_PAGES.tgvmax.length > 0 && (
                 <p className="mt-3 text-center text-sm text-slate-500">

@@ -14,6 +14,8 @@ import { useNetwork } from '../network/NetworkContext';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import { formatDate, formatTime } from '../lib/format';
 import { track } from '../lib/analytics';
+import { applyExplorerFilters, explorerFiltersFromParams, writeExplorerFilters } from '../lib/explorerFilters';
+import type { ExplorerFilterValue } from '../lib/explorerFilters';
 
 // Téléphone : hauteur occupée en haut de la carte par la recherche repliée (marges comprises),
 // et hauteur de la feuille réduite (poignée + titre de la liste).
@@ -43,6 +45,12 @@ export default function Explorer() {
   const [origin, setOrigin]             = useState<Place | null>(null);
   const [date, setDate]                 = useState('');
   const [error, setError]               = useState<string | null>(null);
+  // Filtres de la carte (bouton « Filtres » de la légende), gardés dans l'adresse. ?direct=1 : lien du simulateur
+  // TGVmax, qui ouvre la carte sur les mêmes destinations directes que son calendrier.
+  const [filters, setFilters] = useState<ExplorerFilterValue>(() => explorerFiltersFromParams(new URLSearchParams(window.location.search)));
+  const filtersRef = useRef(filters);
+  filtersRef.current = filters;
+  const lastSearch = useRef<{ from: string; day: string; time?: string } | null>(null);
   // Durée de trajet maximale affichée (curseur de la carte), en minutes
   const [maxDuration, setMaxDuration]   = useState(0);
 
@@ -54,7 +62,8 @@ export default function Explorer() {
 
   // ── API calls ──────────────────────────────────────────────────────────────
 
-  const runSearch = useCallback(async (from: string, day: string, time?: string) => {
+  const runSearch = useCallback(async (from: string, day: string, time?: string, transfers = filters.transfers) => {
+    lastSearch.current = { from, day, time };
     setLoading(true);
     setDestinations([]);
     setSelected(null);
@@ -68,13 +77,14 @@ export default function Explorer() {
         from,
         date: day,
         time,
-        maxTransfers: network.explorerMaxTransfers,
+        maxTransfers: Math.min(transfers, network.explorerMaxTransfers),
       });
       // L'API renvoie la gare / ville d'origine résolue, avec ses coordonnées
       setOrigin(data.from);
       setDate(data.date);
       // adresse de la recherche (lue au chargement de la page) : un lien copié ou partagé la rouvre
       const params = new URLSearchParams({ from: data.from.id, date: data.date });
+      writeExplorerFilters(params, { ...filtersRef.current, transfers });
       window.history.replaceState({}, '', `${window.location.pathname}?${params.toString()}`);
       setDestinations(data.destinations);
       setMaxDuration(defaultMaxDuration(data.destinations));
@@ -90,7 +100,21 @@ export default function Explorer() {
     } finally {
       setLoading(false);
     }
-  }, [api, network.id, network.explorerMaxTransfers]);
+  }, [api, network.id, network.explorerMaxTransfers, filters.transfers]);
+
+  // Changement de filtre : les correspondances relancent la recherche (calcul de l'API), les autres trient sur place
+  const changeFilters = useCallback((next: ExplorerFilterValue) => {
+    const transfersChanged = next.transfers !== filtersRef.current.transfers;
+    filtersRef.current = next;
+    setFilters(next);
+    const params = new URLSearchParams(window.location.search);
+    writeExplorerFilters(params, next);
+    window.history.replaceState({}, '', `${window.location.pathname}?${params.toString()}`);
+    if (transfersChanged && lastSearch.current) {
+      const { from, day, time } = lastSearch.current;
+      runSearch(from, day, time, next.transfers);
+    }
+  }, [runSearch]);
 
   const handleSearch = useCallback(
     ({ station, origin: from, date: day, time }: ExplorerSearchPayload) => {
@@ -101,7 +125,11 @@ export default function Explorer() {
   );
 
   // Arrivée depuis la page d'accueil : /explorer?from=city:Q90&date=2026-09-17
+  // Une seule fois, au chargement : runSearch change avec le filtre « directs », qui relance lui-même la recherche
+  const initialSearch = useRef(false);
   useEffect(() => {
+    if (initialSearch.current) return;
+    initialSearch.current = true;
     const params = new URLSearchParams(window.location.search);
     const from = params.get('from');
     if (from) runSearch(from, params.get('date') || '', params.get('time') || undefined);
@@ -120,7 +148,7 @@ export default function Explorer() {
         date: date || selected.departure.slice(0, 10),
         time: formatTime(selected.departure),
         limit: 5,
-        maxTransfers: network.explorerMaxTransfers,
+        maxTransfers: Math.min(filters.transfers, network.explorerMaxTransfers),
       })
       .then(({ journeys }) => {
         if (cancelled) return;
@@ -133,7 +161,7 @@ export default function Explorer() {
     return () => {
       cancelled = true;
     };
-  }, [api, selected, origin, date, network.explorerMaxTransfers]);
+  }, [api, selected, origin, date, network.explorerMaxTransfers, filters.transfers]);
 
   // Mémorisé : un nouvel objet à chaque rendu relançait le recadrage de la carte
   // (par exemple à chaque clic sur une destination).
@@ -147,9 +175,11 @@ export default function Explorer() {
 
   // La carte suit le curseur immédiatement ; la liste (des milliers de lignes) avec un léger différé
   const listMaxDuration = useDeferredValue(maxDuration);
+  // Grandes villes et heure d'arrivée : tri local des destinations reçues
+  const kept = useMemo(() => applyExplorerFilters(destinations, filters, date), [destinations, filters, date]);
   const listed = useMemo(
-    () => destinations.filter((d) => d.duration_min <= listMaxDuration),
-    [destinations, listMaxDuration],
+    () => kept.filter((d) => d.duration_min <= listMaxDuration),
+    [kept, listMaxDuration],
   );
   const durationFilter = useMemo<DurationFilter | null>(
     () =>
@@ -157,12 +187,12 @@ export default function Explorer() {
         ? null
         : {
             value: maxDuration,
-            limit: maxDurationLimit(destinations),
+            limit: maxDurationLimit(kept.length ? kept : destinations),
             onChange: setMaxDuration,
-            shown: destinations.reduce((n, d) => n + (d.duration_min <= maxDuration ? 1 : 0), 0),
-            total: destinations.length,
+            shown: kept.reduce((n, d) => n + (d.duration_min <= maxDuration ? 1 : 0), 0),
+            total: kept.length,
           },
-    [destinations, maxDuration],
+    [destinations, kept, maxDuration],
   );
 
   // Choisir une ville (sur la carte ou dans la liste) affiche son détail dans la feuille,
@@ -200,7 +230,8 @@ export default function Explorer() {
       <div ref={pageRef} className="relative h-[calc(100dvh-5rem-1px)] bg-slate-50 overflow-hidden">
         <div className="absolute inset-0 flex z-0">
           <ExplorerMap
-            destinations={destinations}
+            destinations={kept}
+            filters={{ value: filters, onChange: changeFilters }}
             selected={selected}
             journey={journey}
             originCoords={originCoords}
@@ -255,7 +286,7 @@ export default function Explorer() {
           <BottomSheet snap={sheetSnap} onSnapChange={setSheetSnap} heights={sheetHeights}>
             <DestinationPanel
               destinations={listed}
-              total={destinations.length}
+              total={kept.length}
               scaleMax={listMaxDuration}
               selected={selected}
               loading={loading}
@@ -286,7 +317,8 @@ export default function Explorer() {
       <div className="flex flex-row flex-1 min-h-0 relative px-4 pb-4 gap-4 z-10">
         <div className="flex-1 flex bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm relative z-0">
           <ExplorerMap
-            destinations={destinations}
+            destinations={kept}
+            filters={{ value: filters, onChange: changeFilters }}
             selected={selected}
             journey={journey}
             originCoords={originCoords}
@@ -300,7 +332,7 @@ export default function Explorer() {
         <div className="w-[400px] flex-shrink-0 flex bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm relative z-10">
           <DestinationPanel
             destinations={listed}
-            total={destinations.length}
+            total={kept.length}
             scaleMax={listMaxDuration}
             selected={selected}
             loading={loading}

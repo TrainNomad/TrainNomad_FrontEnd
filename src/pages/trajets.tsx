@@ -97,8 +97,10 @@ export default function Trajets() {
       return next;
     });
 
+  // TGVmax, « Direct » : le changement de siège (deux billets MAX dans le même train) compte comme direct.
+  // L'API le compte comme une correspondance : on lui demande jusqu'à une correspondance, applyFilters trie ensuite.
   const filterParams = (f: JourneyFilterValue) => ({
-    maxTransfers: f.maxTransfers ?? undefined,
+    maxTransfers: f.maxTransfers === 0 && network.id === 'tgvmax' ? 1 : f.maxTransfers ?? undefined,
     trainTypes: f.trainTypes,
     noLongWait: f.noLongWait,
   });

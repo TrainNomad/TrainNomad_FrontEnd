@@ -11,6 +11,7 @@ const PAGES = [
   ['/trajets', '0.9'],
   ['/explorer', '0.9'],
   ['/tgvmax', '0.9'],
+  ['/tgvmax/simulateur', '0.8'],
   ['/tgvmax/explorer', '0.8'],
   ['/guides', '0.9'],
   ['/train', '0.8'],

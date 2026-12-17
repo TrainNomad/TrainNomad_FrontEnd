@@ -1,6 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useGuideDetail } from '../hooks/useGuides';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { guideTitle } from '../lib/guideTitle';
 import PhotoSpots from '../components/PhotoSpots';
 import { CountryFlag } from '../components/CountryFlag';
 import { ShareButton } from '../components/ShareButton';
@@ -17,7 +18,7 @@ const STEP_COLORS: Record<string, string> = {
 export default function GuideDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const { guide, loading, error } = useGuideDetail(slug);
-  usePageMeta(guide ? `Guide ${guide.name}` : 'Guides de voyage en train', guide?.description);
+  usePageMeta(guide ? guideTitle(guide) : 'Guides de voyage en train', guide?.description);
 
   if (loading) {
     return (

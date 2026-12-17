@@ -34,7 +34,7 @@ export default function TgvmaxDepuisPage() {
   const [progress, setProgress] = useState<number | null>(0);
   const [period, setPeriod] = useState<Period>('all');
   usePageMeta(
-    city ? `TGVmax depuis ${city.name}` : 'Page TGVmax introuvable',
+    city ? `TGVmax depuis ${city.name} : destinations avec places MAX JEUNE` : 'Page TGVmax introuvable',
     city
       ? `Où partir avec TGVmax depuis ${city.name} ? Les destinations directes avec des places MAX JEUNE et MAX SENIOR dans les ${MAX_DAYS} prochains jours, mises à jour chaque matin.`
       : undefined,

@@ -1,6 +1,9 @@
 import SearchBox from './SearchBox';
 import { OperatorsStrip } from './OperatorsStrip';
 
+// Les trois mots de la roue du titre (dans l'ordre d'apparition)
+const WHEEL_WORDS = ['nomade.', 'sans frontières.', 'correspondances comprises.'];
+
 export function HeroSection() {
   return (
     // Marges réduites sur mobile : le bouton « Rechercher » doit apparaître dès le premier écran
@@ -14,8 +17,18 @@ export function HeroSection() {
         </div> */}
 
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 md:mb-8 leading-[1.1] max-w-5xl mx-auto">
-          L'Europe en train,{' '}
-          <span className="text-[#1d7a5a]">correspondances comprises.</span>
+          L'Europe en train,
+          <br />
+          {/* Roue de mots : les trois sont dans le HTML (lus par Google), une seule est visible à la fois */}
+          <span className="word-wheel text-[#1d7a5a]">
+            <span className="word-wheel__drum">
+              {WHEEL_WORDS.map((w, i) => (
+                <span key={w} className="word-wheel__face" style={{ '--i': i } as React.CSSProperties}>
+                  {w}
+                </span>
+              ))}
+            </span>
+          </span>
         </h1>
 
         <p className="text-slate-500 text-base sm:text-lg md:text-xl max-w-3xl mx-auto mb-8 md:mb-16 leading-relaxed">

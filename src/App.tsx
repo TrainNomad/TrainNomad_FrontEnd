@@ -33,6 +33,7 @@ const Voyage = lazy(() => import('./pages/Voyage'));
 const LiaisonsPage = lazy(() => import('./pages/Liaisons'));
 const LiaisonPage = lazy(() => import('./pages/Liaison'));
 const TgvmaxDepuisPage = lazy(() => import('./pages/TgvmaxDepuis'));
+const TgvmaxSimulateurPage = lazy(() => import('./pages/TgvmaxSimulateur'));
 // Espace personnel « Mes voyages » : module autonome (src/mes-voyages), avec ses propres routes
 const MesVoyages = lazy(() => import('./mes-voyages/MesVoyagesApp'));
 
@@ -85,6 +86,7 @@ export default function App() {
           {/* Pages générées chaque semaine (scripts/seo-pages.mjs) : le titre est posé par la page elle-même */}
           <Route path="/train" element={<Page path="/train"><LiaisonsPage /></Page>} />
           <Route path="/train/:slug" element={<LiaisonPage />} />
+          <Route path="/tgvmax/simulateur" element={<Page path="/tgvmax/simulateur"><NetworkScope network="tgvmax"><TgvmaxSimulateurPage /></NetworkScope></Page>} />
           <Route path="/tgvmax/depuis/:slug" element={<NetworkScope network="tgvmax"><TgvmaxDepuisPage /></NetworkScope>} />
           <Route path="/guides" element={<Page path="/guides"><GuidesPage /></Page>} />
           {/* le titre est posé par la page elle-même, avec le nom de la ville */}

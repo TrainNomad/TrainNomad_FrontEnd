@@ -7,8 +7,10 @@
 // Lancé avec node --experimental-strip-types : les textes des liaisons sont ceux de l'application.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { formatDuration } from '../src/lib/format.ts';
+import { guideTitle } from '../src/lib/guideTitle.ts';
 import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTips, liaisonTitle, summarize } from '../src/lib/liaisons.ts';
 import { TGVMAX_QUESTIONS, TGVMAX_STEPS } from '../src/lib/tgvmaxContent.ts';
+import { MAX_JEUNE_URL, SIM_FAQ, SIM_INTRO, SIM_SECTIONS } from '../src/lib/simulateurTgvmax.ts';
 
 const SITE = 'https://trainnomad.eu';
 const SITE_NAME = 'TrainNomad.eu';
@@ -96,7 +98,7 @@ const list = (items) =>
  * site déjà présente dans index.html. Toutes font 1200 x 630, comme le déclarent og:image:width / height.
  */
 function writePage(path, { title, description, body, jsonLd, image }) {
-  const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME} · L'Europe en train`;
+  const fullTitle = title ? `${title} · ${SITE_NAME}` : 'TrainNomad : trajets en train en Europe, correspondances et TGVmax';
   const url = SITE + path;
   let html = template.replace(/<title>[^<]*<\/title>/, `<title>${esc(fullTitle)}</title>`);
   html = setTag(html, '<meta name="description"', 'content', description);
@@ -191,7 +193,7 @@ for (const [path, page] of Object.entries(PAGES)) {
     if (SEO.tgvmax.length) {
       body += h2('Places MAX au départ des grandes villes') + `<ul class="text-slate-600 mb-4">${SEO.tgvmax
         .map((c) => `<li><a class="font-semibold underline" href="/tgvmax/depuis/${esc(c.slug)}/">TGVmax depuis ${esc(c.name)}</a></li>`)
-        .join('')}</ul>` + `<p class="text-lg text-slate-600 mb-4">Pas d'idée de destination ? La <a class="font-semibold underline" href="/tgvmax/explorer">carte TGVmax</a> montre toutes les destinations ouvertes un jour donné depuis votre gare.</p>`;
+        .join('')}</ul>` + `<p class="text-lg text-slate-600 mb-4">Pas d'idée de destination ? La <a class="font-semibold underline" href="/tgvmax/explorer">carte TGVmax</a> montre toutes les destinations ouvertes un jour donné depuis votre gare. Pour voir les meilleurs jours sur un mois, utilisez le <a class="font-semibold underline" href="/tgvmax/simulateur">simulateur TGVmax</a>.</p>`;
     }
     body += h2('Avant de chercher votre place') +
       TGVMAX_QUESTIONS.map((q) => `<h3 class="font-bold mt-6 mb-2">${esc(q.question)}</h3>${p(q.answer)}`).join('') +
@@ -200,6 +202,21 @@ for (const [path, page] of Object.entries(PAGES)) {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: TGVMAX_QUESTIONS.map((q) => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: q.answer } })),
+    };
+  }
+  // /tgvmax/simulateur : textes et questions de src/lib/simulateurTgvmax.ts (le calendrier se calcule dans le navigateur)
+  if (path === '/tgvmax/simulateur') {
+    body += SIM_INTRO.map(p).join('') +
+      SIM_SECTIONS.map((s) => h2(s.title) + p(s.text)).join('') +
+      h2('Pas encore abonné ?') +
+      `<p class="text-lg text-slate-600 mb-4">L'abonnement MAX JEUNE (16-27 ans) se souscrit auprès de SNCF Voyageurs, sur <a class="font-semibold underline" href="${MAX_JEUNE_URL}" rel="noopener">SNCF Connect</a>.</p>` +
+      h2('Questions fréquentes') + SIM_FAQ.map((q) => `<h3 class="font-bold mt-6 mb-2">${esc(q.question)}</h3>${p(q.answer)}`).join('') +
+      `<p class="text-lg text-slate-600 mb-4">Voir aussi : <a class="font-semibold underline" href="/tgvmax">rechercher un trajet TGVmax</a> · <a class="font-semibold underline" href="/tgvmax/explorer">la carte TGVmax</a>.</p>` +
+      p('Site indépendant, sans lien avec SNCF Voyageurs. TGVmax, MAX JEUNE et MAX SENIOR sont des marques de SNCF Voyageurs.');
+    jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: SIM_FAQ.map((q) => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: q.answer } })),
     };
   }
   // Accueil : questions fréquentes (src/lib/faq.json), en texte et en données structurées FAQPage
@@ -225,7 +242,7 @@ for (const { slug } of guides) {
     // image produite par scripts/og-images.py ; guide ajouté depuis : aperçu général du site
     const image = existsSync(new URL(`og/guides/${slug}.jpg`, DIST)) ? `/og/guides/${slug}.jpg` : undefined;
     if (!image) console.warn(`prerender : pas d'image d'aperçu pour le guide ${slug} (python scripts/og-images.py)`);
-    writePage(`/guides/${slug}`, { title: `Guide ${g.name}`, description: g.description, body: guideBody(g), image });
+    writePage(`/guides/${slug}`, { title: guideTitle(g), description: g.description, body: guideBody(g), image });
     count++;
   } catch (err) {
     console.warn(`prerender : guide ${slug} ignoré (${err.message})`);
@@ -258,7 +275,7 @@ for (const l of SEO.liaisons) {
   // Mêmes questions que la page de l'application (src/pages/Liaison.tsx), calculées sur la même journée
   const faq = liaisonFaq(l.from.name, l.to.name, (day && summarize(day.journeys)) || s, day?.journeys);
   const body = [
-    h1(`${l.from.name} → ${l.to.name} en train`),
+    h1(`Train ${l.from.name} → ${l.to.name}`),
     p(`${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}. Premier départ à ${s.first}, dernier à ${s.last}.`),
     p(`Trains : ${s.train_types.join(', ')}.`),
     rows ? h2(`Les trains du ${dateFr(day.date)}`) + `<ul class="text-slate-600 mb-4">${rows}</ul>` : '',
@@ -274,8 +291,8 @@ for (const l of SEO.liaisons) {
       : '',
   ].join('\n');
   writePage(`/train/${l.slug}/`, {
-    title: liaisonTitle(l.from.name, l.to.name, s),
-    description: liaisonDescription(l.from.name, l.to.name, s),
+    title: liaisonTitle(l.from.name, l.to.name, s, day?.journeys),
+    description: liaisonDescription(l.from.name, l.to.name, s, day?.journeys),
     body,
     image: '/og/trajets.jpg',
     jsonLd: {
@@ -305,7 +322,7 @@ for (const c of SEO.tgvmax) {
     p('Site indépendant, sans lien avec SNCF Voyageurs. TGVmax, MAX JEUNE et MAX SENIOR sont des marques de SNCF Voyageurs.'),
   ].join('\n');
   writePage(`/tgvmax/depuis/${c.slug}/`, {
-    title: `TGVmax depuis ${c.name}`,
+    title: `TGVmax depuis ${c.name} : destinations avec places MAX JEUNE`,
     description: `Où partir avec TGVmax depuis ${c.name} ? Les destinations directes avec des places MAX JEUNE et MAX SENIOR dans les 30 prochains jours, mises à jour chaque matin.`,
     body,
     image: '/og/tgvmax.jpg',

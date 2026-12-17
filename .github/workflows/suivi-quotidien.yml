@@ -1,0 +1,26 @@
+# Suivi quotidien : chiffres de la veille (Umami, Search Console, données TGVmax) ajoutés au tableur Google Sheets.
+# Voir scripts/suivi-quotidien.mjs pour les secrets et variables à créer.
+name: Suivi quotidien
+
+on:
+  schedule:
+    - cron: '15 5 * * *' # 6h15 à Paris l'hiver, 7h15 l'été (GitHub peut retarder l'exécution)
+  workflow_dispatch:
+
+jobs:
+  suivi:
+    runs-on: ubuntu-latest
+    if: vars.SUIVI_SHEET_ID != ''
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ajouter la journée au tableur
+        env:
+          UMAMI_API_KEY: ${{ secrets.UMAMI_API_KEY }}
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          SUIVI_SHEET_ID: ${{ vars.SUIVI_SHEET_ID }}
+          UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}
+          GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:trainnomad.eu' }}
+        run: node scripts/suivi-quotidien.mjs

@@ -10,6 +10,7 @@ import { config as maptilerConfig } from '@maptiler/sdk';
 maptilerConfig.telemetry = false;
 import { MapLegend } from './MapLegend';
 import type { DurationFilter } from './MapLegend';
+import type { ExplorerFilterControl } from './ExplorerFiltersPanel';
 import { DURATION_COLORS, durationBucket, getDurationColor, formatDuration } from '../types/explorer';
 import type { Destination, OriginCoords } from '../types/explorer';
 import type { Journey } from '../types/api';
@@ -31,6 +32,8 @@ interface Props {
    * en dessous sont affichées, et l'échelle de couleurs est découpée sur cette durée.
    */
   durationFilter: DurationFilter | null;
+  /** Filtres de la carte (bouton « Filtres » de la légende) */
+  filters?: ExplorerFilterControl;
   /**
    * Téléphone : zones de la carte recouvertes par la recherche (haut) et la feuille (bas), en pixels.
    * Les points sont cadrés dans l'espace restant ; la légende et le bouton passent sous la recherche.
@@ -136,7 +139,7 @@ function applyDurationScale(entries: MarkerEntry[], maxDuration: number) {
   }
 }
 
-interface InnerProps extends Omit<Props, 'durationFilter'> {
+interface InnerProps extends Omit<Props, 'durationFilter' | 'filters'> {
   maxDuration: number;
   points: LatLngTuple[];
   mapRef: React.MutableRefObject<LeafletMap | null>;
@@ -398,6 +401,7 @@ export function ExplorerMap({
   searched,
   onSelect,
   durationFilter,
+  filters,
   insets,
 }: Props) {
   const { network } = useNetwork();
@@ -446,7 +450,7 @@ export function ExplorerMap({
             style={{ top: insets.top }}
           >
             <div className="flex-1 min-w-0 flex pointer-events-auto">
-              <MapLegend filter={durationFilter} compact />
+              <MapLegend filter={durationFilter} compact filters={filters} />
             </div>
             <button
               type="button"
@@ -474,7 +478,7 @@ export function ExplorerMap({
           )}
 
           {/* Legend sits outside the MapContainer so it's above the Leaflet z-index stack */}
-          {durationFilter && <MapLegend filter={durationFilter} />}
+          {durationFilter && <MapLegend filter={durationFilter} filters={filters} />}
         </>
       )}
 

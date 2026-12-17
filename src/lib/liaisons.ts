@@ -139,27 +139,92 @@ export function liaisonHow(s: LiaisonSummary): string {
   return s.min_transfers === 1 ? 'avec une correspondance' : `avec ${s.min_transfers} correspondances`;
 }
 
-/** Un des trajets passe par un bateau (Holyhead–Dublin, Cherbourg–Rosslare…). */
+/**
+ * Le bateau fait partie du trajet : au moins un trajet passe par un ferry et aucun train direct ne fait la liaison
+ * (Paris – Dublin). Paris – Londres a aussi des trajets par Cherbourg ou Caen, mais l'Eurostar direct : pas de
+ * « train et ferry » dans son titre.
+ */
 export function liaisonHasFerry(s: LiaisonSummary): boolean {
-  return s.train_types.some((t) => /ferr|fähre|traghetto|ferry/i.test(t));
+  return s.direct === 0 && s.train_types.some((t) => /ferr|fähre|traghetto|ferry/i.test(t));
 }
 
 /**
- * Titre de la page d'une liaison, calqué sur les recherches les plus fréquentes
- * (« paris dublin en train », « … durée », « … train bateau ») : les deux villes côte à côte, sans flèche.
+ * Noms de trains que les voyageurs tapent dans les recherches (« tgv paris bordeaux », « ouigo paris bordeaux ») :
+ * les produits grandes lignes reconnaissables, sans le nom de la compagnie. Les trains régionaux et les types
+ * peu parlants (« DB SNCF en coopération », « NS IC15 ») ne sont pas repris.
  */
-export function liaisonTitle(from: string, to: string, s: LiaisonSummary): string {
-  if (liaisonHasFerry(s)) return `${from} ${to} en train et ferry : durée, horaires`;
-  if (s.direct > 0) return `Train ${from} ${to} : durée, horaires, trains directs`;
-  return `Train ${from} ${to} : durée, horaires, correspondances`;
+const PRODUCTS: [RegExp, string][] = [
+  [/TGV INOUI$/, 'TGV INOUI'],
+  [/OUIGO/, 'OUIGO'],
+  [/TGV Lyria$/, 'TGV Lyria'],
+  [/Intercités de nuit$/i, 'Intercités de nuit'],
+  [/Intercités$/, 'Intercités'],
+  [/^Eurostar$/, 'Eurostar'],
+  [/(^| )ICE$/, 'ICE'],
+  [/Frecciarossa$/, 'Frecciarossa'],
+  [/^Italo/, 'Italo'],
+  [/ AVE$/, 'AVE'],
+  [/ Avlo$/, 'Avlo'],
+  [/Railjet( Xpress)?$/, 'Railjet'],
+  [/Nightjet$/, 'Nightjet'],
+  [/^European Sleeper$/, 'European Sleeper'],
+  [/Alfa Pendular$/, 'Alfa Pendular'],
+  [/^Lumo$/, 'Lumo'],
+  [/^LNER$/, 'LNER'],
+  [/^Avanti West Coast$/, 'Avanti West Coast'],
+  [/^SJ Snabbtåg$/, 'SJ Snabbtåg'],
+  [/^FlixTrain$/, 'FlixTrain'],
+  [/^RegioJet$/, 'RegioJet'],
+  [/ EuroCity$/, 'EuroCity'],
+];
+
+/**
+ * Produits grandes lignes de la liaison, du plus présent au moins présent, sans doublon. Avec les trajets de la
+ * journée : seulement ceux des trajets les plus simples (Paris – Londres : l'Eurostar, pas le TGV INOUI des
+ * trajets par Cherbourg et le ferry).
+ */
+export function liaisonProducts(s: LiaisonSummary, journeys: LiaisonJourney[] = []): string[] {
+  const out: string[] = [];
+  const minTransfers = Math.min(...journeys.map((j) => j.transfers));
+  const types = journeys.length
+    ? byFrequency(journeys.filter((j) => j.transfers === minTransfers).flatMap((j) => j.trains.map((t) => t.type)))
+    : s.train_types;
+  for (const type of types) {
+    const label = PRODUCTS.find(([re]) => re.test(type))?.[1];
+    if (label && !out.includes(label)) out.push(label);
+  }
+  return out;
+}
+
+/** Au-delà, Google coupe le titre (le suffixe « · TrainNomad.eu » s'ajoute encore derrière). */
+const TITLE_MAX = 70;
+
+/**
+ * Titre de la page d'une liaison, avec les mots des recherches : « train paris bordeaux », « temps de trajet »,
+ * « horaires » et les noms de trains (« tgv », « ouigo »). Trop long : un nom de train en moins, puis aucun.
+ * Avec une traversée en ferry : « … en train et ferry » (« paris dublin en train », « … train bateau »).
+ */
+export function liaisonTitle(from: string, to: string, s: LiaisonSummary, journeys?: LiaisonJourney[]): string {
+  if (liaisonHasFerry(s)) return `${from} ${to} en train et ferry : temps de trajet, horaires`;
+  const base = `Train ${from} ${to} : temps de trajet, horaires`;
+  const products = liaisonProducts(s, journeys);
+  for (const n of [2, 1]) {
+    if (products.length < 1) break;
+    const title = `${base}, ${listFr(products.slice(0, n))}`;
+    if (title.length <= TITLE_MAX) return title;
+  }
+  return `${base}, ${s.direct > 0 ? 'trains directs' : 'correspondances'}`;
 }
 
 /** Description de la page d'une liaison (balise meta et page générée pour les moteurs de recherche). */
-export function liaisonDescription(from: string, to: string, s: LiaisonSummary): string {
+export function liaisonDescription(from: string, to: string, s: LiaisonSummary, journeys?: LiaisonJourney[]): string {
+  const products = liaisonProducts(s, journeys).slice(0, 3);
   return (
     `${from} – ${to} en train${liaisonHasFerry(s) ? ' (avec une traversée en ferry)' : ''} : ` +
     `${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}, ` +
-    `premier départ à ${s.first.replace(':', 'h')}. Horaires du jour et correspondances.`
+    `premier départ à ${s.first.replace(':', 'h')}. ` +
+    (products.length ? `${listFr(products)}. ` : '') +
+    'Horaires, gares et où acheter son billet.'
   );
 }
 
@@ -240,6 +305,24 @@ export function liaisonFaq(from: string, to: string, s: LiaisonSummary, journeys
   faq.push({
     q: `Quels trains relient ${from} et ${to} ?`,
     a: `${listFr(s.train_types.slice(0, 5))}.`,
+  });
+
+  // Recherches « billet de train paris londres », « prix », « pas cher » : TrainNomad ne vend pas de billets et
+  // n'a pas les prix. Réponses sans chiffre, avec ce qu'on sait (les trains les plus fréquents de la liaison).
+  const sellers = s.train_types.filter((t) => !/ferr|fähre|traghetto|bus|car\b/i.test(t)).slice(0, 3);
+  faq.push({
+    q: `Où acheter un billet de train ${from} ${to} ?`,
+    a:
+      `TrainNomad ne vend pas de billets. Le billet s'achète auprès des compagnies qui font circuler les trains` +
+      (sellers.length ? ` (${listFr(sellers)})` : '') +
+      ` ou sur une plateforme de réservation. « Voir les trajets et réserver » ouvre la recherche à la date de votre choix, avec les liens de réservation de chaque trajet.`,
+  });
+  faq.push({
+    q: `Combien coûte le train de ${from} à ${to} ?`,
+    a:
+      `TrainNomad n'affiche pas les prix : ils dépendent de la date, de l'heure de départ et du train, et c'est le vendeur ` +
+      `qui les donne au moment de réserver. Pour trouver un billet moins cher, comparez plusieurs départs de la journée` +
+      (s.direct > 0 && s.count > s.direct ? ', directs et avec correspondance.' : '.'),
   });
 
   // Train de nuit : un train de nuit (couchettes, voitures-lits) qui part le soir et arrive le lendemain matin,

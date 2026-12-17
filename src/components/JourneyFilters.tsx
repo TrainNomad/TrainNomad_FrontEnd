@@ -55,7 +55,10 @@ export function writeFiltersToParams(params: URLSearchParams, f: JourneyFilterVa
 export function applyFilters(journeys: Journey[], f: JourneyFilterValue): Journey[] {
   return journeys.filter(
     (j) =>
-      (f.maxTransfers === null || j.transfers <= f.maxTransfers) &&
+      (f.maxTransfers === null ||
+        j.transfers <= f.maxTransfers ||
+        // changement de siège (TGVmax) : même train, compté comme direct
+        (f.maxTransfers === 0 && (j.seat_changes ?? 0) === j.transfers)) &&
       (f.trainTypes.length === 0 || j.train_types.every((t) => f.trainTypes.includes(t))) &&
       (!f.noLongWait || !j.long_wait) &&
       (!f.interrailOnly || isPassCompatible(j)),

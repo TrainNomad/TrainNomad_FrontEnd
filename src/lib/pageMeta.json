@@ -20,7 +20,7 @@
     ]
   },
   "/explorer": {
-    "title": "Explorer l'Europe en train",
+    "title": "Carte des trains en Europe : où aller depuis votre gare",
     "image": "/og/explorer.jpg",
     "description": "Choisissez une gare de départ et découvrez sur une carte toutes les destinations accessibles en train, classées par durée de trajet.",
     "heading": "Explorer l'Europe en train",
@@ -29,7 +29,7 @@
     ]
   },
   "/tgvmax": {
-    "title": "Places TGVmax disponibles",
+    "title": "TGVmax : places MAX JEUNE et MAX SENIOR disponibles sur une carte",
     "image": "/og/tgvmax.jpg",
     "description": "Repérez les trains TGV INOUI et Intercités avec des places MAX JEUNE / MAX SENIOR disponibles. Site indépendant, données SNCF Voyageurs.",
     "heading": "Les places TGVmax disponibles",
@@ -50,6 +50,13 @@
     "description": "Repérez les trains TGV INOUI et Intercités avec des places MAX JEUNE / MAX SENIOR disponibles. Site indépendant, données SNCF Voyageurs.",
     "prerender": false
   },
+  "/tgvmax/simulateur": {
+    "title": "Simulateur TGVmax : calendrier des places MAX JEUNE",
+    "image": "/og/tgvmax.jpg",
+    "description": "Calendrier des places MAX JEUNE et MAX SENIOR sur 30 jours, pour un trajet ou toutes les destinations d'une gare, changement de siège compris. Gratuit, sans compte.",
+    "heading": "Simulateur TGVmax",
+    "intro": []
+  },
   "/tgvmax/explorer": {
     "title": "Où partir avec TGVmax ?",
     "image": "/og/tgvmax.jpg",
@@ -60,7 +67,7 @@
     ]
   },
   "/train": {
-    "title": "Liaisons en train en Europe",
+    "title": "Trajets en train en Europe : temps de trajet et horaires par liaison",
     "description": "Les grandes liaisons européennes en train : durée, trains directs, correspondances et horaires d'une journée type, relevés chaque semaine.",
     "heading": "L'Europe en train, ligne par ligne",
     "intro": [

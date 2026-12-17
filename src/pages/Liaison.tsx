@@ -155,8 +155,8 @@ export default function LiaisonPage() {
   const [day, setDay] = useState<LiaisonDay | null>(null);
   const [refreshing, setRefreshing] = useState(false);
   usePageMeta(
-    page ? liaisonTitle(page.from.name, page.to.name, page.summary) : 'Liaison introuvable',
-    page ? liaisonDescription(page.from.name, page.to.name, page.summary) : undefined,
+    page ? liaisonTitle(page.from.name, page.to.name, page.summary, day?.journeys) : 'Liaison introuvable',
+    page ? liaisonDescription(page.from.name, page.to.name, page.summary, day?.journeys) : undefined,
   );
 
   useEffect(() => {
@@ -219,7 +219,7 @@ export default function LiaisonPage() {
           <div className="flex-1 min-w-0">
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-white/70">Liaison en train</p>
             <h1 className="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.05]">
-              {page.from.name} → {page.to.name}
+              Train {page.from.name} → {page.to.name}
             </h1>
             <p className="mt-4 text-lg text-white/90 max-w-2xl">
               {formatDuration(summary.fastest_min)} au plus rapide, {liaisonHow(summary)}.

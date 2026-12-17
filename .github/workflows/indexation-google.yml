@@ -1,0 +1,24 @@
+# Agent d'indexation Google : renvoie le sitemap, contrôle l'indexation de chaque page et liste les pages
+# à demander à la main dans la Search Console. Voir scripts/indexation-google.mjs.
+name: Indexation Google
+
+on:
+  schedule:
+    - cron: '30 5 * * *' # 6h30 à Paris l'hiver (GitHub peut retarder l'exécution)
+  workflow_dispatch:
+
+jobs:
+  indexation:
+    runs-on: ubuntu-latest
+    if: vars.SUIVI_SHEET_ID != ''
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sitemap, inspection des pages, tableur
+        env:
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          SUIVI_SHEET_ID: ${{ vars.SUIVI_SHEET_ID }}
+          GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:trainnomad.eu' }}
+        run: node scripts/indexation-google.mjs

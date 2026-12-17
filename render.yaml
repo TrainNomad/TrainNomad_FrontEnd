@@ -93,6 +93,9 @@ services:
         source: /tgvmax/explorer
         destination: /tgvmax/explorer/index.html
       - type: rewrite
+        source: /tgvmax/simulateur
+        destination: /tgvmax/simulateur/index.html
+      - type: rewrite
         source: /guides
         destination: /guides/index.html
       # Liste des liaisons. Les pages de chaque liaison (/train/paris-londres/) et TGVmax par ville
