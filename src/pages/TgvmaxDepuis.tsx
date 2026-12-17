@@ -6,6 +6,7 @@ import { useNoindex, useTrailingSlash } from '../hooks/useSeoGuards';
 import { formatDateShort, formatDuration } from '../lib/format';
 import { maxCityPath, SEO_PAGES, tripsPath } from '../lib/seoPages';
 import { addDays, fetchMaxFrom, MAX_DAYS, type MaxFrom } from '../lib/tgvmaxDepuis';
+import { tgvmaxFaq } from '../lib/tgvmaxFaq';
 
 type Period = 'all' | 'today' | 'weekend';
 
@@ -162,6 +163,20 @@ export default function TgvmaxDepuisPage() {
             <div className="mt-4 h-40 bg-slate-100 rounded-xl animate-pulse" />
           )}
         </section>
+
+        {data && tgvmaxFaq(city.name, data).length > 0 && (
+          <section className="mx-6 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+            <h2 className="text-lg font-extrabold text-slate-900">Questions fréquentes</h2>
+            <dl className="mt-3 divide-y divide-slate-100">
+              {tgvmaxFaq(city.name, data).map(({ q, a }) => (
+                <div key={q} className="py-3">
+                  <dt className="font-bold text-slate-800">{q}</dt>
+                  <dd className="mt-1 text-sm text-slate-600">{a}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
 
         <section className="mx-6">
           <h2 className="text-sm font-extrabold text-slate-900">Depuis une autre ville</h2>

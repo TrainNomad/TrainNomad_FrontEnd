@@ -88,7 +88,11 @@
     "description": "TrainNomad est un site indépendant et gratuit pour préparer un voyage en train en Europe, créé et développé par Goulven Robin.",
     "heading": "À propos de TrainNomad",
     "intro": [
-      "TrainNomad est un site indépendant, gratuit et sans inscription, créé et développé par Goulven Robin. Né autour de l'abonnement TGVmax, il s'est élargi aux trajets en train à travers l'Europe, avec de véritables correspondances entre compagnies."
+      "TrainNomad est un site indépendant, gratuit et sans inscription, créé et développé en solo par Goulven Robin, étudiant ingénieur aux Arts et Métiers à Angers.",
+      "Le projet est né autour de l'abonnement TGVmax : après de nombreux trajets en France avec cet abonnement, il manquait une carte qui montre d'un coup d'œil toutes les destinations disponibles. TrainNomad s'est ensuite élargi aux trajets en train à travers l'Europe, avec de véritables correspondances entre compagnies.",
+      "Trois principes guident le site : la durabilité (le train est le mode de transport le plus sobre sur les longues distances), l'accessibilité (des informations ferroviaires claires pour tous les voyageurs) et l'indépendance (un site gratuit, sans inscription et sans lien avec les opérateurs, construit sur des données ouvertes).",
+      "TrainNomad assemble les horaires ouverts publiés par les compagnies ferroviaires européennes, mis à jour chaque semaine, et les disponibilités TGVmax publiées chaque matin par SNCF Voyageurs. Le site ne vend pas de billets : la réservation se fait auprès des compagnies ou de plateformes de réservation, et certains liens sont des liens partenaires. Le détail du calcul est expliqué dans « Comment ça marche ».",
+      "Contact : contact@trainnomad.eu."
     ]
   },
   "/comment-ca-marche": {

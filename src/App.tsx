@@ -7,7 +7,7 @@ import { HeroSection } from './components/HeroSection';
 import { DestinationsSection } from './components/DestinationsSection';
 import { GuidesSection } from './components/GuidesSection';
 import { TGVMaxSection } from './components/TGVMaxSection';
-import { EuropeSection } from './components/EuropeSection';
+import { WhenVisible } from './components/ui/WhenVisible';
 import { FaqSection } from './components/FaqSection';
 import { NetworkScope } from './network/NetworkContext';
 import { usePageMeta } from './hooks/usePageMeta';
@@ -36,6 +36,8 @@ const TgvmaxDepuisPage = lazy(() => import('./pages/TgvmaxDepuis'));
 const TgvmaxSimulateurPage = lazy(() => import('./pages/TgvmaxSimulateur'));
 // Espace personnel « Mes voyages » : module autonome (src/mes-voyages), avec ses propres routes
 const MesVoyages = lazy(() => import('./mes-voyages/MesVoyagesApp'));
+// Globe de l'accueil (d3-geo, topojson, tracés) : chargé seulement quand on fait défiler jusqu'à lui
+const EuropeSection = lazy(() => import('./components/EuropeSection').then((m) => ({ default: m.EuropeSection })));
 
 function HomePage() {
   usePageMeta(undefined, PAGE_META['/'].description);
@@ -45,7 +47,11 @@ function HomePage() {
       <DestinationsSection />
       <GuidesSection />
       <TGVMaxSection />
-      <EuropeSection />
+      <WhenVisible minHeight={720} className="bg-slate-950">
+        <Suspense fallback={<div className="min-h-[720px] bg-slate-950" />}>
+          <EuropeSection />
+        </Suspense>
+      </WhenVisible>
       <FaqSection />
     </main>
   );

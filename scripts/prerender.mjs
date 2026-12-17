@@ -11,6 +11,7 @@ import { guideTitle } from '../src/lib/guideTitle.ts';
 import { liaisonDescription, liaisonFaq, liaisonHow, liaisonTips, liaisonTitle, splitJourneys, summarize, surveyDateFr } from '../src/lib/liaisons.ts';
 import { TGVMAX_QUESTIONS, TGVMAX_STEPS } from '../src/lib/tgvmaxContent.ts';
 import { MAX_JEUNE_URL, SIM_FAQ, SIM_INTRO, SIM_SECTIONS } from '../src/lib/simulateurTgvmax.ts';
+import { tgvmaxFaq } from '../src/lib/tgvmaxFaq.ts';
 
 const SITE = 'https://trainnomad.eu';
 const SITE_NAME = 'TrainNomad.eu';
@@ -228,6 +229,29 @@ for (const [path, page] of Object.entries(PAGES)) {
       mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
     };
   }
+  // À propos : lien vers le détail du fonctionnement, et le créateur du site en données structurées (Person),
+  // relié à l'Organization déclarée dans index.html (@id). Faits repris de la page (src/pages/about.tsx).
+  if (path === '/a-propos') {
+    body += `<p class="text-lg text-slate-600 mb-4">Voir aussi : <a class="font-semibold underline" href="/comment-ca-marche">Comment ça marche</a> · <a class="font-semibold underline" href="/mentions-legales">mentions légales et sources des données</a>.</p>`;
+    body = body.replace('</h1>', `</h1><p class="text-lg text-slate-600 mb-4">Créé et développé par <a class="font-semibold underline" href="https://www.linkedin.com/in/goulvenrobin/" rel="me noopener" title="Goulven Robin sur LinkedIn">Goulven Robin</a></p>`);
+    jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      url: 'https://trainnomad.eu/a-propos',
+      inLanguage: 'fr',
+      about: { '@id': 'https://trainnomad.eu/#organization' },
+      mainEntity: {
+        '@type': 'Person',
+        '@id': 'https://trainnomad.eu/a-propos#goulven-robin',
+        name: 'Goulven Robin',
+        url: 'https://trainnomad.eu/a-propos',
+        sameAs: ['https://www.linkedin.com/in/goulvenrobin/'],
+        description: 'Créateur et développeur de TrainNomad',
+        image: 'https://trainnomad.eu/assets/about/goulven_robin_v2.webp',
+        affiliation: { '@type': 'CollegeOrUniversity', name: 'Arts et Métiers (campus d\'Angers)' },
+      },
+    };
+  }
   writePage(path, { title: page.title, description: page.description, body, jsonLd, image });
   count++;
 }
@@ -273,6 +297,7 @@ for (const l of SEO.liaisons) {
   const { main, slow } = splitJourneys(day?.journeys ?? []);
   const rows = main.map(row).join('');
   const slowRows = slow.map(row).join('');
+  const reverse = SEO.liaisons.find((o) => o.from.id === l.to.id && o.to.id === l.from.id);
   const others = SEO.liaisons.filter((o) => o.slug !== l.slug && (o.from.id === l.from.id || o.to.id === l.to.id));
   // Mêmes questions que la page de l'application (src/pages/Liaison.tsx), calculées sur la même journée
   const faq = liaisonFaq(l.from.name, l.to.name, (day && summarize(day.journeys)) || s, day?.journeys);
@@ -280,6 +305,17 @@ for (const l of SEO.liaisons) {
     h1(`Train ${l.from.name} → ${l.to.name}`),
     p(`${formatDuration(s.fastest_min)} au plus rapide, ${liaisonHow(s)}. Premier départ à ${s.first}, dernier à ${s.last}.`),
     p(`Trains : ${s.train_types.join(', ')}.`),
+    // Résumé en tableau, comme les quatre cases en tête de la page de l'application
+    `<table class="text-slate-600 mb-4"><tbody>` +
+      [
+        ['Trajet le plus rapide', formatDuration(s.fastest_min)],
+        s.direct > 0 ? ['Trains directs', `${s.direct} par jour`] : ['Correspondances', `${s.min_transfers} au minimum`],
+        ['Trajets dans la journée', String(s.count)],
+        ['Premier et dernier départ', `${s.first} – ${s.last}`],
+      ]
+        .map(([k, v]) => `<tr><th scope="row" class="text-left pr-4">${esc(k)}</th><td>${esc(v)}</td></tr>`)
+        .join('') +
+      `</tbody></table>`,
     rows
       ? h2(`Les trains du ${dateFr(day.date)}`) +
         p(`Horaires relevés le ${surveyDateFr(day.built_at)} dans les données des compagnies.`) +
@@ -292,6 +328,9 @@ for (const l of SEO.liaisons) {
       return tips.length ? h2('Bon à savoir') + tips.map((t) => `<h3 class="font-bold mt-4">${esc(t.title)}</h3>` + p(t.text)).join('') : '';
     })(),
     h2('Questions fréquentes') + faq.map(({ q, a }) => `<h3 class="font-bold mt-4">${esc(q)}</h3>` + p(a)).join(''),
+    reverse
+      ? `<p class="text-lg text-slate-600 mb-4">Dans l'autre sens : <a class="font-semibold underline" href="/train/${esc(reverse.slug)}/">train ${esc(reverse.from.name)} → ${esc(reverse.to.name)}</a></p>`
+      : '',
     others.length
       ? h2('Autres liaisons') +
         `<ul class="text-slate-600 mb-4">${others.map((o) => `<li><a class="underline" href="/train/${esc(o.slug)}/">${esc(o.from.name)} → ${esc(o.to.name)}</a></li>`).join('')}</ul>`
@@ -322,10 +361,13 @@ for (const c of SEO.tgvmax) {
     .slice(0, 60)
     .map((d) => `<li>${esc(d.name)} — direct en ${esc(formatDuration(d.min_duration))}, places ${d.dates.length} jour${d.dates.length > 1 ? 's' : ''} sur ${data.days}</li>`)
     .join('');
+  const faq = tgvmaxFaq(c.name, data);
   const body = [
     h1(`Où partir avec TGVmax depuis ${c.name} ?`),
     p(`Les destinations en train direct avec des places MAX JEUNE et MAX SENIOR à 0 € au départ de ${c.name}, jour par jour, d'après les données ouvertes de SNCF Voyageurs mises à jour chaque matin.`),
     rows ? h2(`Relevé du ${dateFr(data.start)}`) + `<ul class="text-slate-600 mb-4">${rows}</ul>` : '',
+    faq.length ? h2('Questions fréquentes') + faq.map(({ q, a }) => `<h3 class="font-bold mt-4">${esc(q)}</h3>` + p(a)).join('') : '',
+    `<p class="text-lg text-slate-600 mb-4">Voir aussi : <a class="font-semibold underline" href="/tgvmax/simulateur">le simulateur TGVmax</a> · <a class="font-semibold underline" href="/tgvmax/explorer">la carte TGVmax</a> · ${SEO.tgvmax.filter((o) => o.slug !== c.slug).map((o) => `<a class="underline" href="/tgvmax/depuis/${esc(o.slug)}/">depuis ${esc(o.name)}</a>`).join(' · ')}</p>`,
     p('Site indépendant, sans lien avec SNCF Voyageurs. TGVmax, MAX JEUNE et MAX SENIOR sont des marques de SNCF Voyageurs.'),
   ].join('\n');
   writePage(`/tgvmax/depuis/${c.slug}/`, {
@@ -333,6 +375,13 @@ for (const c of SEO.tgvmax) {
     description: `Où partir avec TGVmax depuis ${c.name} ? Les destinations directes avec des places MAX JEUNE et MAX SENIOR dans les 30 prochains jours, mises à jour chaque matin.`,
     body,
     image: '/og/tgvmax.jpg',
+    jsonLd: faq.length
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+        }
+      : undefined,
   });
   count++;
 }

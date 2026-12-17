@@ -1,17 +1,62 @@
 // src/pages/About.tsx
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { API_BASE_URL } from '../config';
+import { FOUNDER_LINKEDIN_URL } from '../lib/siteInfo';
 
-/** Statistiques de compilation du réseau, renvoyées par /health de l'API de routage. */
+/** Chiffres du réseau renvoyés par /health de l'API de routage, à jour à chaque import des horaires. */
 interface NetworkStats {
-  cities: number;
+  operators: number;
   stops: number;
   trips: number;
-  routes: number;
+  loadedAt?: string;
+  validTo?: string;
 }
 
-const formatCount = (n: number) => n.toLocaleString('fr-FR');
+/** 26 686 -> « 26K+ » : arrondi au millier inférieur, pour ne jamais annoncer plus que le réel */
+const formatK = (n: number) => (n >= 1000 ? `${Math.floor(n / 1000)}K+` : String(n));
+const formatDay = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+/** Nombre qui défile de 0 à sa valeur quand il apparaît à l'écran (fixe si l'utilisateur limite les animations). */
+function CountUp({ value, format }: { value: number; format: (n: number) => string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      setShown(value);
+      return;
+    }
+    let frame = 0;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        const start = performance.now();
+        const duration = 1600;
+        const tick = (now: number) => {
+          const t = Math.min(1, (now - start) / duration);
+          setShown(Math.round(value * (1 - Math.pow(1 - t, 3))));
+          if (t < 1) frame = requestAnimationFrame(tick);
+        };
+        frame = requestAnimationFrame(tick);
+      },
+      { threshold: 0.4 },
+    );
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, [value]);
+  return (
+    <span ref={ref} aria-label={format(value)}>
+      <span aria-hidden="true">{format(shown)}</span>
+    </span>
+  );
+}
 
 export default function AboutPage() {
   const [stats, setStats] = useState<NetworkStats | null>(null);
@@ -21,7 +66,15 @@ export default function AboutPage() {
     fetch(`${API_BASE_URL}/health`, { signal: controller.signal })
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (data?.build?.stops) setStats(data.build);
+        if (!data?.build?.stops) return;
+        const operators = new Set((data.operators ?? []).map((o: { id: string }) => o.id)).size;
+        setStats({
+          operators,
+          stops: data.build.stops,
+          trips: data.build.trips,
+          loadedAt: data.built_at?.slice(0, 10),
+          validTo: data.valid_to,
+        });
       })
       .catch(() => {
         // API injoignable : la section des chiffres n'est pas affichée
@@ -38,7 +91,16 @@ export default function AboutPage() {
             À propos de <span className="text-[#1d7a5a]">TrainNomad</span>
           </h1>
           <p className="text-xl text-slate-700 max-w-2xl mx-auto font-semibold mb-6">
-            Créé et développé par Goulven Robin
+            Créé et développé par{' '}
+            <a
+              href={FOUNDER_LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer me"
+              title="Goulven Robin sur LinkedIn"
+              className="text-[#1d7a5a] underline decoration-2 underline-offset-4 hover:text-midnight"
+            >
+              Goulven Robin
+            </a>
           </p>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed text-justify">
             À 24 ans, entre mes racines bretonnes et ma conviction que le voyage de demain doit simplifier notre façon de traverser les frontières, j'ai imaginé TrainNomad. Un outil que j'ai développé de zéro en solo, de la conception initiale jusqu'à l'expérience utilisateur finale.
@@ -72,23 +134,32 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* STATS SECTION (Centré) : chiffres du réseau chargé par l'API, à jour à chaque import des horaires */}
+      {/* CHIFFRES DU RÉSEAU (Centré) : lus dans l'API, animés à l'apparition */}
       {stats && (
         <section className="py-16 bg-white border-y border-slate-100">
           <div className="max-w-4xl mx-auto px-6">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
               {[
-                { value: stats.cities, label: 'Villes desservies' },
-                { value: stats.stops, label: 'Gares référencées' },
-                { value: stats.trips, label: 'Circulations de trains' },
-                { value: stats.routes, label: 'Lignes' },
+                ...(stats.operators > 0
+                  ? [{ value: stats.operators, format: String, label: 'Compagnies ferroviaires', note: 'de la SNCF à RegioJet' }]
+                  : []),
+                { value: stats.stops, format: formatK, label: 'Gares référencées', note: 'dans toute l’Europe' },
+                { value: stats.trips, format: formatK, label: 'Circulations de trains', note: 'chargées dans le calcul' },
               ].map((stat) => (
                 <div key={stat.label} className="p-4">
-                  <div className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-2">{formatCount(stat.value)}</div>
-                  <div className="text-xs md:text-sm font-semibold text-slate-500 uppercase tracking-wider">{stat.label}</div>
+                  <div className="text-4xl md:text-5xl font-extrabold text-[#1d7a5a] mb-2 tabular-nums">
+                    <CountUp value={stat.value} format={stat.format} />
+                  </div>
+                  <div className="text-xs md:text-sm font-bold text-slate-700 uppercase tracking-wider">{stat.label}</div>
+                  <div className="text-sm text-slate-500 mt-1">{stat.note}</div>
                 </div>
               ))}
             </div>
+            {stats.loadedAt && stats.validTo && (
+              <p className="text-center text-sm text-slate-500 mt-8">
+                Horaires mis à jour le {formatDay(stats.loadedAt)}, valables jusqu'au {formatDay(stats.validTo)}.
+              </p>
+            )}
           </div>
         </section>
       )}
@@ -137,6 +208,33 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* FONCTIONNEMENT (Centré) : résumé, le détail est sur /comment-ca-marche */}
+      <section className="py-16 bg-white border-b border-slate-100">
+        <div className="max-w-3xl mx-auto px-6">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-slate-900 text-center">Comment fonctionne TrainNomad</h2>
+          <div className="space-y-4 text-lg text-slate-600 leading-relaxed">
+            <p>
+              TrainNomad assemble les horaires ouverts publiés par les compagnies ferroviaires européennes, mis à jour
+              chaque semaine, et les disponibilités TGVmax publiées chaque matin par SNCF Voyageurs. Les sources et leurs
+              licences sont détaillées dans les{' '}
+              <Link to="/mentions-legales" className="font-semibold text-[#1d7a5a] underline">mentions légales</Link>.
+            </p>
+            <p>
+              Le site ne vend pas de billets : la réservation se fait auprès des compagnies ou de plateformes de
+              réservation, et certains liens sont des liens partenaires.
+            </p>
+            <p>
+              Le calcul des trajets, des correspondances et des places TGVmax est expliqué page par page dans{' '}
+              <Link to="/comment-ca-marche" className="font-semibold text-[#1d7a5a] underline">Comment ça marche</Link>.
+            </p>
+            <p>
+              Une question, une erreur dans un horaire ?{' '}
+              <a href="mailto:contact@trainnomad.eu" className="font-semibold text-[#1d7a5a] underline">contact@trainnomad.eu</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* PROJECT ORIGIN / VISION (Centré) */}
       <section className="py-20 bg-white">
         <div className="max-w-3xl mx-auto px-6 text-center">
@@ -154,7 +252,7 @@ export default function AboutPage() {
               Alors, ouvrez votre livre, savourez un café avec une généreuse madeleine, et apprêtez-vous à voyager autrement. Bon voyage !
             </p>
             <p className="text-slate-400 italic text-sm pt-4">
-              Dernière mise à jour : septembre 2026
+              Dernière mise à jour : décembre 2026
             </p>
           </div>
         </div>
